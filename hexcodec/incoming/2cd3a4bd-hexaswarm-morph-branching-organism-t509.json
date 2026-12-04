@@ -1,0 +1,4471 @@
+{
+  "schemaVersion": "hexaswarm-morph-v1",
+  "capturedAt": "2026-12-03T01:41:03.562Z",
+  "label": "Branching Organism @ tick 509",
+  "seed": 42064,
+  "targetId": "branching-organism",
+  "tick": 509,
+  "time": 16.762600000023934,
+  "nextNodeSeq": 22,
+  "selectedNodeId": "M001",
+  "config": {
+    "dimensionWeights": {
+      "D1": 1,
+      "D2": 1,
+      "D3": 1,
+      "D4": 1
+    },
+    "growthRate": 1,
+    "animationAmplitude": 1,
+    "colorMode": "gp",
+    "cycleConfig": {
+      "cycles": [
+        {
+          "id": "C1",
+          "label": "Cycle A",
+          "modulus": 5,
+          "offset": 0
+        },
+        {
+          "id": "C2",
+          "label": "Cycle B",
+          "modulus": 7,
+          "offset": 0
+        },
+        {
+          "id": "C3",
+          "label": "Cycle C",
+          "modulus": 12,
+          "offset": 0
+        }
+      ],
+      "congruenceWindow": 1
+    },
+    "geometricExpression": "natural-phyllotaxis",
+    "geometricInfluence": 0.45,
+    "referenceColor": {
+      "enabled": false,
+      "rgb": [
+        0.78,
+        0.52,
+        0.34
+      ],
+      "strength": 0.65,
+      "label": "Terracotta Ochre"
+    }
+  },
+  "metrics": {
+    "nodeCount": 21,
+    "maxDepthReached": 3,
+    "activeBonds": 48,
+    "emergentSpaceCoherence": 0.8121263655571909,
+    "genotypeMutations": 0,
+    "phenotypeFeedbackEvents": 0,
+    "repairsCompleted": 0,
+    "avgStrain": 0.3749404207415802,
+    "dimensionActivity": {
+      "D1": 0.1663448614304119,
+      "D2": 0.7087301587306468,
+      "D3": 0.46495571428571414,
+      "D4": 0.8666666666666666,
+      "D5": 0.8121263655571909
+    },
+    "selectionSummary": {
+      "include": 21,
+      "unresolved": 0,
+      "exclude": 0,
+      "stableNodes": 10,
+      "alternatingNodes": 11,
+      "cycleFingerprint": "4/5·5/7·5/12",
+      "roundPeriod": 420,
+      "roundPosition": 89
+    }
+  },
+  "causalInterventions": [],
+  "ledger": {
+    "seq": 21,
+    "entries": [
+      {
+        "seq": 1,
+        "tick": 0,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M001",
+        "canonicalAddress": "D1_MOV:MAR.46.1 | C2.T3.B1 | 12°18'24\".36 | SAG.H10",
+        "parentId": null,
+        "cause": "primitive-genesis",
+        "summary": "D1 spawned basal-root (depth 0, H#46, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 2,
+        "tick": 8,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M002",
+        "canonicalAddress": "D1_MOV:JUP.62.2 | C3.T1.B1 | 15°39'45\".53 | CAP.H11",
+        "parentId": "M001",
+        "cause": "movement-apical-ascent",
+        "summary": "D1 spawned primary-trunk (depth 1, H#62, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 3,
+        "tick": 8,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M003",
+        "canonicalAddress": "D3_BEI:SAT.11.3 | C6.T5.B3 | 20°04'16\".64 | CAP.H12",
+        "parentId": "M001",
+        "cause": "being-root-anchoring",
+        "summary": "D3 spawned buttress-root (depth 1, H#11, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 4,
+        "tick": 8,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M004",
+        "canonicalAddress": "D3_BEI:URA.15.4 | C3.T5.B3 | 25°47'13\".75 | CAP.H01",
+        "parentId": "M001",
+        "cause": "being-root-anchoring",
+        "summary": "D3 spawned buttress-root (depth 1, H#15, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 5,
+        "tick": 8,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M005",
+        "canonicalAddress": "D3_BEI:NEP.07.5 | C5.T4.B3 | 00°05'02\".86 | CAP.H02",
+        "parentId": "M001",
+        "cause": "being-root-anchoring",
+        "summary": "D3 spawned buttress-root (depth 1, H#7, N2→H#2)",
+        "delta": null
+      },
+      {
+        "seq": 6,
+        "tick": 20,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M006",
+        "canonicalAddress": "D2_EVO:URA.55.3 | C5.T5.B2 | 21°14'43\".87 | PIS.H12",
+        "parentId": "M002",
+        "cause": "evolution-phyllotaxis-bifurcation",
+        "summary": "D2 spawned bough-branch (depth 2, H#55, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 7,
+        "tick": 26,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M007",
+        "canonicalAddress": "D4_DES:NEP.32.4 | C6.T5.B4 | 26°25'44\".98 | PIS.H01",
+        "parentId": "M002",
+        "cause": "evolution-phyllotaxis-bifurcation",
+        "summary": "D4 spawned bough-branch (depth 2, H#32, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 8,
+        "tick": 32,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M008",
+        "canonicalAddress": "D2_EVO:PLU.16.5 | C4.T4.B2 | 01°15'29\".09 | PIS.H02",
+        "parentId": "M002",
+        "cause": "evolution-phyllotaxis-bifurcation",
+        "summary": "D2 spawned bough-branch (depth 2, H#16, N2→H#64)",
+        "delta": null
+      },
+      {
+        "seq": 9,
+        "tick": 34,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M009",
+        "canonicalAddress": "D2_EVO:ERT.46.5 | C3.T1.B2 | 05°46'59\".49 | PIS.H02",
+        "parentId": "M007",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#46, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 10,
+        "tick": 36,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M010",
+        "canonicalAddress": "D2_EVO:SUN.36.4 | C1.T1.B2 | 00°21'57\".38 | PIS.H01",
+        "parentId": "M006",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#36, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 11,
+        "tick": 38,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M011",
+        "canonicalAddress": "D4_DES:SUN.15.6 | C4.T3.B4 | 06°19'16\".20 | PIS.H03",
+        "parentId": "M002",
+        "cause": "evolution-phyllotaxis-bifurcation",
+        "summary": "D4 spawned bough-branch (depth 2, H#15, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 12,
+        "tick": 42,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M012",
+        "canonicalAddress": "D2_EVO:MOO.28.6 | C3.T3.B2 | 10°50'24\".60 | PIS.H03",
+        "parentId": "M007",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#28, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 13,
+        "tick": 44,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M013",
+        "canonicalAddress": "D2_EVO:ERT.49.5 | C1.T3.B2 | 05°25'22\".49 | PIS.H02",
+        "parentId": "M006",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#49, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 14,
+        "tick": 48,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M014",
+        "canonicalAddress": "D2_EVO:MOO.02.6 | C5.T5.B2 | 10°50'14\".60 | PIS.H03",
+        "parentId": "M008",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#2, N2→H#2)",
+        "delta": null
+      },
+      {
+        "seq": 15,
+        "tick": 50,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M015",
+        "canonicalAddress": "D2_EVO:NND.50.1 | C3.T3.B2 | 15°54'23\".71 | PIS.H04",
+        "parentId": "M007",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#50, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 16,
+        "tick": 52,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M016",
+        "canonicalAddress": "D2_EVO:MOO.30.6 | C1.T3.B2 | 10°29'21\".60 | PIS.H03",
+        "parentId": "M006",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#30, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 17,
+        "tick": 54,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M017",
+        "canonicalAddress": "D2_EVO:NND.62.1 | C5.T1.B2 | 15°54'37\".71 | PIS.H04",
+        "parentId": "M011",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#62, N2→H#1)",
+        "delta": null
+      },
+      {
+        "seq": 18,
+        "tick": 56,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M018",
+        "canonicalAddress": "D2_EVO:NND.45.1 | C5.T1.B2 | 15°54'45\".71 | PIS.H04",
+        "parentId": "M008",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#45, N2→H#64)",
+        "delta": null
+      },
+      {
+        "seq": 19,
+        "tick": 62,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M019",
+        "canonicalAddress": "D2_EVO:SND.39.2 | C5.T5.B2 | 20°58'04\".82 | PIS.H05",
+        "parentId": "M011",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#39, N2→H#63)",
+        "delta": null
+      },
+      {
+        "seq": 20,
+        "tick": 64,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M020",
+        "canonicalAddress": "D2_EVO:SND.35.2 | C5.T1.B2 | 20°58'44\".82 | PIS.H05",
+        "parentId": "M008",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#35, N2→H#64)",
+        "delta": null
+      },
+      {
+        "seq": 21,
+        "tick": 70,
+        "eventType": "NODE_GENESIS",
+        "nodeId": "M021",
+        "canonicalAddress": "D2_EVO:MER.52.3 | C5.T5.B2 | 25°02'03\".93 | PIS.H06",
+        "parentId": "M011",
+        "cause": "evolution-canopy-differentiation",
+        "summary": "D2 spawned canopy-bud (depth 3, H#52, N2→H#63)",
+        "delta": null
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "M001",
+      "parentId": null,
+      "childIds": [
+        "M002",
+        "M003",
+        "M004",
+        "M005"
+      ],
+      "depth": 0,
+      "branchSlot": 0,
+      "dimensionId": "D1",
+      "canonicalAddress": {
+        "planetary": 7,
+        "planetCode": "MAR",
+        "dimension": "D1",
+        "dimensionCode": "MOV",
+        "gate": 46,
+        "line": 1,
+        "color": 2,
+        "tone": 3,
+        "base": 1,
+        "degree": 12,
+        "minute": 18,
+        "second": 24,
+        "arc": 36,
+        "zodiac": 8,
+        "zodiacCode": "SAG",
+        "house": 10
+      },
+      "addressString": "D1_MOV:MAR.46.1 | C2.T3.B1 | 12°18'24\".36 | SAG.H10",
+      "role": "basal-root",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 6,
+        "changingMask": 0,
+        "cadence": 4,
+        "lastGenoTick": 508,
+        "generation": 1,
+        "kleinState": {
+          "relation": "repair-scaffold",
+          "intensity": 0.648,
+          "direction": [
+            0.028772843268310942,
+            0.97306823007609,
+            0.22871454502685828
+          ],
+          "contextSignature": "0:6|0:12|2:7|2:4|2:2",
+          "atoBits": "110010",
+          "houseId": "clinging",
+          "houseRow": 6,
+          "movingLineCount": 3
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.85,
+          "D2_morphogenB": 0.15,
+          "D3_density": 1,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7721411764705882
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 3,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "x"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 0,
+            "address": "D1_MOV:MAR.46.1 | C2.T3.B1 | 12°18'24\".36 | SAG.H10",
+            "role": "basal-root",
+            "event": "primitive-genesis"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0.08,
+          0
+        ],
+        "localDir": [
+          0,
+          1,
+          0
+        ],
+        "baseLength": 0.42,
+        "baseRadius": 0.2,
+        "growthProgress": 1,
+        "currentLength": 0.49139999999999995,
+        "currentRadius": 0.168,
+        "jointAxis": [
+          0,
+          0,
+          1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.01722845964929534,
+        "jointPhase": 1.8,
+        "jointAmp": 0.08,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.0076547861486029375,
+        "crowding": 0,
+        "curvature": 0.031011227368731614,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M002",
+      "parentId": "M001",
+      "childIds": [
+        "M006",
+        "M007",
+        "M008",
+        "M011"
+      ],
+      "depth": 1,
+      "branchSlot": 0,
+      "dimensionId": "D1",
+      "canonicalAddress": {
+        "planetary": 8,
+        "planetCode": "JUP",
+        "dimension": "D1",
+        "dimensionCode": "MOV",
+        "gate": 62,
+        "line": 2,
+        "color": 3,
+        "tone": 1,
+        "base": 1,
+        "degree": 15,
+        "minute": 39,
+        "second": 45,
+        "arc": 53,
+        "zodiac": 9,
+        "zodiacCode": "CAP",
+        "house": 11
+      },
+      "addressString": "D1_MOV:JUP.62.2 | C3.T1.B1 | 15°39'45\".53 | CAP.H11",
+      "role": "primary-trunk",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 12,
+        "changingMask": 0,
+        "cadence": 6,
+        "lastGenoTick": 506,
+        "generation": 2,
+        "kleinState": {
+          "relation": "repair-scaffold",
+          "intensity": 0.609,
+          "direction": [
+            0.03824963670871985,
+            0.9951634113954776,
+            0.09048066042733288
+          ],
+          "contextSignature": "0:12|0:6|1:13|3:14|1:8|3:4",
+          "atoBits": "111010",
+          "houseId": "clinging",
+          "houseRow": 7,
+          "movingLineCount": 2
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999993,
+          "D2_morphogenB": 0.28333333333333555,
+          "D3_density": 0.955,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.7915789473684209
+        },
+        "selectionCounts": {
+          "include": 2,
+          "unresolved": 3,
+          "exclude": 3
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 2,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sin",
+                "a": {
+                  "kind": "var",
+                  "name": "morphB"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 8,
+            "address": "D1_MOV:JUP.62.2 | C3.T1.B1 | 15°39'45\".53 | CAP.H11",
+            "role": "primary-trunk",
+            "event": "movement-apical-ascent"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.04,
+          1,
+          -0.02
+        ],
+        "baseLength": 0.62,
+        "baseRadius": 0.16,
+        "growthProgress": 1,
+        "currentLength": 0.527,
+        "currentRadius": 0.1344,
+        "jointAxis": [
+          0,
+          0,
+          1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.01106114293529648,
+        "jointPhase": 2.7,
+        "jointAmp": 0.04,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.22,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.006847476729152303,
+        "crowding": 0,
+        "curvature": 0.019910057283533664,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M003",
+      "parentId": "M001",
+      "childIds": [],
+      "depth": 1,
+      "branchSlot": 1,
+      "dimensionId": "D3",
+      "canonicalAddress": {
+        "planetary": 9,
+        "planetCode": "SAT",
+        "dimension": "D3",
+        "dimensionCode": "BEI",
+        "gate": 11,
+        "line": 3,
+        "color": 6,
+        "tone": 5,
+        "base": 3,
+        "degree": 20,
+        "minute": 4,
+        "second": 16,
+        "arc": 64,
+        "zodiac": 9,
+        "zodiacCode": "CAP",
+        "house": 12
+      },
+      "addressString": "D3_BEI:SAT.11.3 | C6.T5.B3 | 20°04'16\".64 | CAP.H12",
+      "role": "buttress-root",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 7,
+        "changingMask": 0,
+        "cadence": 6,
+        "lastGenoTick": 506,
+        "generation": 2,
+        "kleinState": {
+          "relation": "fuse-bridge",
+          "intensity": 0.409,
+          "direction": [
+            0.013949631692690798,
+            0.9999026991540919,
+            0
+          ],
+          "contextSignature": "2:7|0:6",
+          "atoBits": "111110",
+          "houseId": "creative",
+          "houseRow": 2,
+          "movingLineCount": 1
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999993,
+          "D2_morphogenB": 0.28333333333333555,
+          "D3_density": 0.955,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7404307692307692
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 3,
+          "exclude": 2
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 2,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "mod",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "add",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "x"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "abs",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 8,
+            "address": "D3_BEI:SAT.11.3 | C6.T5.B3 | 20°04'16\".64 | CAP.H12",
+            "role": "buttress-root",
+            "event": "being-root-anchoring"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0.07368487952023081,
+          -0.02,
+          0.031153467384692043
+        ],
+        "localDir": [
+          0.7829018449024523,
+          -0.22,
+          0.33100559096235294
+        ],
+        "baseLength": 0.44,
+        "baseRadius": 0.11,
+        "growthProgress": 1,
+        "currentLength": 0.5147999999999999,
+        "currentRadius": 0.1298,
+        "jointAxis": [
+          0,
+          0,
+          1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.002357559196385418,
+        "jointPhase": 3.6,
+        "jointAmp": 0.01,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.12,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.001028246917352881,
+        "crowding": 0,
+        "curvature": 0.004243606553493752,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M004",
+      "parentId": "M001",
+      "childIds": [],
+      "depth": 1,
+      "branchSlot": 2,
+      "dimensionId": "D3",
+      "canonicalAddress": {
+        "planetary": 10,
+        "planetCode": "URA",
+        "dimension": "D3",
+        "dimensionCode": "BEI",
+        "gate": 15,
+        "line": 4,
+        "color": 3,
+        "tone": 5,
+        "base": 3,
+        "degree": 25,
+        "minute": 47,
+        "second": 13,
+        "arc": 75,
+        "zodiac": 9,
+        "zodiacCode": "CAP",
+        "house": 1
+      },
+      "addressString": "D3_BEI:URA.15.4 | C3.T5.B3 | 25°47'13\".75 | CAP.H01",
+      "role": "buttress-root",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 4,
+        "changingMask": 0,
+        "cadence": 6,
+        "lastGenoTick": 506,
+        "generation": 2,
+        "kleinState": {
+          "relation": "repair-scaffold",
+          "intensity": 0.58,
+          "direction": [
+            0.013949631692690798,
+            0.9999026991540919,
+            0
+          ],
+          "contextSignature": "2:4|0:6",
+          "atoBits": "111101",
+          "houseId": "clinging",
+          "houseRow": 8,
+          "movingLineCount": 1
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999993,
+          "D2_morphogenB": 0.28333333333333555,
+          "D3_density": 0.955,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.835
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 3,
+          "exclude": 2
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 2,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "x"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "unary",
+                "op": "tanh",
+                "a": {
+                  "kind": "var",
+                  "name": "morphB"
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 8,
+            "address": "D3_BEI:URA.15.4 | C3.T5.B3 | 25°47'13\".75 | CAP.H01",
+            "role": "buttress-root",
+            "event": "being-root-anchoring"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          -0.06382213393122865,
+          -0.02,
+          0.048236243846969604
+        ],
+        "localDir": [
+          -0.6781101730193044,
+          -0.22,
+          0.512510090874052
+        ],
+        "baseLength": 0.44,
+        "baseRadius": 0.11,
+        "growthProgress": 1,
+        "currentLength": 0.374,
+        "currentRadius": 0.0924,
+        "jointAxis": [
+          0,
+          0,
+          1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.0009888519135527816,
+        "jointPhase": 4.5,
+        "jointAmp": 0.01,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.00038674633134541957,
+        "crowding": 0,
+        "curvature": 0.001779933444395007,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M005",
+      "parentId": "M001",
+      "childIds": [],
+      "depth": 1,
+      "branchSlot": 3,
+      "dimensionId": "D3",
+      "canonicalAddress": {
+        "planetary": 11,
+        "planetCode": "NEP",
+        "dimension": "D3",
+        "dimensionCode": "BEI",
+        "gate": 7,
+        "line": 5,
+        "color": 5,
+        "tone": 4,
+        "base": 3,
+        "degree": 0,
+        "minute": 5,
+        "second": 2,
+        "arc": 86,
+        "zodiac": 9,
+        "zodiacCode": "CAP",
+        "house": 2
+      },
+      "addressString": "D3_BEI:NEP.07.5 | C5.T4.B3 | 00°05'02\".86 | CAP.H02",
+      "role": "buttress-root",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 2,
+        "changingMask": 0,
+        "cadence": 6,
+        "lastGenoTick": 506,
+        "generation": 2,
+        "kleinState": {
+          "relation": "mirror-stabilize",
+          "intensity": 0.523,
+          "direction": [
+            0.010960832987990084,
+            0.999939928265798,
+            0
+          ],
+          "contextSignature": "2:2|0:6",
+          "atoBits": "111011",
+          "houseId": "keepingStill",
+          "houseRow": 6,
+          "movingLineCount": 1
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999993,
+          "D2_morphogenB": 0.28333333333333555,
+          "D3_density": 0.955,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7157333333333333
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 3,
+          "exclude": 2
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 2,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.25
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "x"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.172
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 8,
+            "address": "D3_BEI:NEP.07.5 | C5.T4.B3 | 00°05'02\".86 | CAP.H02",
+            "role": "buttress-root",
+            "event": "being-root-anchoring"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          -0.009862745589002148,
+          -0.02,
+          -0.07938971123166161
+        ],
+        "localDir": [
+          -0.10479167188314782,
+          -0.22,
+          -0.8435156818364046
+        ],
+        "baseLength": 0.44,
+        "baseRadius": 0.11,
+        "growthProgress": 1,
+        "currentLength": 0.5147999999999999,
+        "currentRadius": 0.0924,
+        "jointAxis": [
+          0,
+          0,
+          1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.0022957673364050616,
+        "jointPhase": 5.4,
+        "jointAmp": 0.01,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.0010939289788264746,
+        "crowding": 0,
+        "curvature": 0.004132381205529111,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M006",
+      "parentId": "M002",
+      "childIds": [
+        "M010",
+        "M013",
+        "M016"
+      ],
+      "depth": 2,
+      "branchSlot": 0,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 10,
+        "planetCode": "URA",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 55,
+        "line": 3,
+        "color": 5,
+        "tone": 5,
+        "base": 2,
+        "degree": 21,
+        "minute": 14,
+        "second": 43,
+        "arc": 87,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 12
+      },
+      "addressString": "D2_EVO:URA.55.3 | C5.T5.B2 | 21°14'43\".87 | PIS.H12",
+      "role": "bough-branch",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 13,
+        "changingMask": 0,
+        "cadence": 8,
+        "lastGenoTick": 508,
+        "generation": 3,
+        "kleinState": {
+          "relation": "carve-cavity",
+          "intensity": 0.652,
+          "direction": [
+            0.051015223849085724,
+            0.996778218511933,
+            0.06189208378948533
+          ],
+          "contextSignature": "1:13|0:12|1:5|1:29|1:45",
+          "atoBits": "000110",
+          "houseId": "arousing",
+          "houseRow": 5,
+          "movingLineCount": 4
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999986,
+          "D2_morphogenB": 0.5500000000000639,
+          "D3_density": 0.9099999999999999,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.728
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 5,
+          "exclude": 0
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 3,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "toneNorm"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "mod",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sin",
+                "a": {
+                  "kind": "var",
+                  "name": "morphB"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.561
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 20,
+            "address": "D2_EVO:URA.55.3 | C5.T5.B2 | 21°14'43\".87 | PIS.H12",
+            "role": "bough-branch",
+            "event": "evolution-phyllotaxis-bifurcation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.40860571480785896,
+          0.8394097691957434,
+          0.3583749561633842
+        ],
+        "baseLength": 0.56,
+        "baseRadius": 0.105,
+        "growthProgress": 1,
+        "currentLength": 0.47600000000000003,
+        "currentRadius": 0.12389999999999998,
+        "jointAxis": [
+          -0.6593846719714731,
+          0,
+          0.751805729140895
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.011133671081771912,
+        "jointPhase": 6.3,
+        "jointAmp": 0.07,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.48474304051131456,
+        "crowding": 1,
+        "curvature": 0.02004060794718944,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M007",
+      "parentId": "M002",
+      "childIds": [
+        "M009",
+        "M012",
+        "M015"
+      ],
+      "depth": 2,
+      "branchSlot": 1,
+      "dimensionId": "D4",
+      "canonicalAddress": {
+        "planetary": 11,
+        "planetCode": "NEP",
+        "dimension": "D4",
+        "dimensionCode": "DES",
+        "gate": 32,
+        "line": 4,
+        "color": 6,
+        "tone": 5,
+        "base": 4,
+        "degree": 26,
+        "minute": 25,
+        "second": 44,
+        "arc": 98,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 1
+      },
+      "addressString": "D4_DES:NEP.32.4 | C6.T5.B4 | 26°25'44\".98 | PIS.H01",
+      "role": "bough-branch",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 14,
+        "changingMask": 0,
+        "cadence": 8,
+        "lastGenoTick": 506,
+        "generation": 3,
+        "kleinState": {
+          "relation": "bifurcate-arc",
+          "intensity": 0.769,
+          "direction": [
+            -0.09497556788991242,
+            0.995373340754071,
+            -0.014544896701888412
+          ],
+          "contextSignature": "3:14|0:12|1:6|1:30|1:46",
+          "atoBits": "000101",
+          "houseId": "abysmal",
+          "houseRow": 7,
+          "movingLineCount": 4
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999986,
+          "D2_morphogenB": 0.550000000000063,
+          "D3_density": 0.9099999999999999,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.7257142857142856
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 1,
+          "exclude": 3
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 3,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "sub",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sin",
+                "a": {
+                  "kind": "var",
+                  "name": "morphB"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 26,
+            "address": "D4_DES:NEP.32.4 | C6.T5.B4 | 26°25'44\".98 | PIS.H01",
+            "role": "bough-branch",
+            "event": "evolution-phyllotaxis-bifurcation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.6095874598439146,
+          0.7926091279263427,
+          0.013187081894275504
+        ],
+        "baseLength": 0.52,
+        "baseRadius": 0.105,
+        "growthProgress": 1,
+        "currentLength": 0.6083999999999999,
+        "currentRadius": 0.08819999999999999,
+        "jointAxis": [
+          -0.021627737139953376,
+          0,
+          -0.9997660931368922
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.000013757815362028766,
+        "jointPhase": 7.2,
+        "jointAmp": 0.07,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.4827470482305145,
+        "crowding": 1,
+        "curvature": 0.00002476406765165178,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M008",
+      "parentId": "M002",
+      "childIds": [
+        "M014",
+        "M018",
+        "M020"
+      ],
+      "depth": 2,
+      "branchSlot": 2,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 12,
+        "planetCode": "PLU",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 16,
+        "line": 5,
+        "color": 4,
+        "tone": 4,
+        "base": 2,
+        "degree": 1,
+        "minute": 15,
+        "second": 29,
+        "arc": 9,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 2
+      },
+      "addressString": "D2_EVO:PLU.16.5 | C4.T4.B2 | 01°15'29\".09 | PIS.H02",
+      "role": "bough-branch",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 8,
+        "changingMask": 0,
+        "cadence": 8,
+        "lastGenoTick": 504,
+        "generation": 3,
+        "kleinState": {
+          "relation": "differentiate-bud",
+          "intensity": 0.595,
+          "direction": [
+            0.09290082269619991,
+            0.9917648117953283,
+            -0.08815892029140412
+          ],
+          "contextSignature": "1:8|0:12|1:0|1:24|1:40",
+          "atoBits": "000011",
+          "houseId": "receptive",
+          "houseRow": 3,
+          "movingLineCount": 4
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999986,
+          "D2_morphogenB": 0.5500000000000622,
+          "D3_density": 0.9099999999999999,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.723076923076923
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 4,
+          "exclude": 0
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 3,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.076
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.096
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sin",
+                "a": {
+                  "kind": "var",
+                  "name": "morphB"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 32,
+            "address": "D2_EVO:PLU.16.5 | C4.T4.B2 | 01°15'29\".09 | PIS.H02",
+            "role": "bough-branch",
+            "event": "evolution-phyllotaxis-bifurcation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.4855430999067489,
+          0.7405956179614468,
+          -0.4645062203988744
+        ],
+        "baseLength": 0.48000000000000004,
+        "baseRadius": 0.105,
+        "growthProgress": 1,
+        "currentLength": 0.40800000000000003,
+        "currentRadius": 0.08819999999999999,
+        "jointAxis": [
+          0.6912799125199218,
+          0,
+          0.7225870760997938
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.007650667040089772,
+        "jointPhase": 8.1,
+        "jointAmp": 0.07,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.48629753977138757,
+        "crowding": 1,
+        "curvature": 0.01377120067216159,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M009",
+      "parentId": "M007",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 0,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 1,
+        "planetCode": "ERT",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 46,
+        "line": 5,
+        "color": 3,
+        "tone": 1,
+        "base": 2,
+        "degree": 5,
+        "minute": 46,
+        "second": 59,
+        "arc": 49,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 2
+      },
+      "addressString": "D2_EVO:ERT.46.5 | C3.T1.B2 | 05°46'59\".49 | PIS.H02",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 6,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 504,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008799,
+          "D3_density": 0.865,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7572000000000001
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 4,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-160dc5",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "unary",
+                "op": "cos",
+                "a": {
+                  "kind": "const",
+                  "value": 0.834
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "add",
+                "a": {
+                  "kind": "var",
+                  "name": "symmetry"
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "min",
+                  "a": {
+                    "kind": "var",
+                    "name": "morphA"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mod",
+                "a": {
+                  "kind": "var",
+                  "name": "toneNorm"
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "min",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "toneNorm"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 34,
+            "address": "D2_EVO:ERT.46.5 | C3.T1.B2 | 05°46'59\".49 | PIS.H02",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.5585395807035846,
+          0.6528920562357658,
+          0.5116302372726786
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.3276,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.675463180551151,
+          0,
+          0.7373937155412454
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.017918604870310086,
+        "jointPhase": 9,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.490980306265,
+        "crowding": 1,
+        "curvature": 0.032253488766558154,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M010",
+      "parentId": "M006",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 0,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 0,
+        "planetCode": "SUN",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 36,
+        "line": 4,
+        "color": 1,
+        "tone": 1,
+        "base": 2,
+        "degree": 0,
+        "minute": 21,
+        "second": 57,
+        "arc": 38,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 1
+      },
+      "addressString": "D2_EVO:SUN.36.4 | C1.T1.B2 | 00°21'57\".38 | PIS.H01",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 5,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 506,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008977,
+          "D3_density": 0.865,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7569454545454546
+        },
+        "selectionCounts": {
+          "include": 1,
+          "unresolved": 7,
+          "exclude": 0
+        },
+        "colorGenome": {
+          "id": "gp-a3c67e",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "max",
+                "a": {
+                  "kind": "var",
+                  "name": "ny"
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.531
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mod",
+                "a": {
+                  "kind": "binary",
+                  "op": "sub",
+                  "a": {
+                    "kind": "var",
+                    "name": "toneNorm"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.635
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "dist"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "var",
+                  "name": "nz"
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "add",
+                  "a": {
+                    "kind": "var",
+                    "name": "baseNorm"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "x"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 36,
+            "address": "D2_EVO:SUN.36.4 | C1.T1.B2 | 00°21'57\".38 | PIS.H01",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.7692074978939828,
+          0.6389990807377414,
+          0
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.28319999999999995,
+        "jointAxis": [
+          0,
+          0,
+          -1
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.01795378240602455,
+        "jointPhase": 9.9,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.48914345444150514,
+        "crowding": 1,
+        "curvature": 0.03231680833084419,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M011",
+      "parentId": "M002",
+      "childIds": [
+        "M017",
+        "M019",
+        "M021"
+      ],
+      "depth": 2,
+      "branchSlot": 3,
+      "dimensionId": "D4",
+      "canonicalAddress": {
+        "planetary": 0,
+        "planetCode": "SUN",
+        "dimension": "D4",
+        "dimensionCode": "DES",
+        "gate": 15,
+        "line": 6,
+        "color": 4,
+        "tone": 3,
+        "base": 4,
+        "degree": 6,
+        "minute": 19,
+        "second": 16,
+        "arc": 20,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 3
+      },
+      "addressString": "D4_DES:SUN.15.6 | C4.T3.B4 | 06°19'16\".20 | PIS.H03",
+      "role": "bough-branch",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 4,
+        "changingMask": 0,
+        "cadence": 8,
+        "lastGenoTick": 502,
+        "generation": 3,
+        "kleinState": {
+          "relation": "differentiate-bud",
+          "intensity": 0.572,
+          "direction": [
+            -0.012622832097324295,
+            0.9922173689148438,
+            0.12387637762522784
+          ],
+          "contextSignature": "3:4|0:12|1:12|1:20|1:36",
+          "atoBits": "001111",
+          "houseId": "receptive",
+          "houseRow": 5,
+          "movingLineCount": 2
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.8499999999999986,
+          "D2_morphogenB": 0.5500000000000613,
+          "D3_density": 0.9099999999999999,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.736
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 4,
+          "exclude": 0
+        },
+        "colorGenome": {
+          "id": "gp-71fa49",
+          "generation": 3,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.16
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.114
+              },
+              "b": {
+                "kind": "var",
+                "name": "nz"
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.304
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.367
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 38,
+            "address": "D4_DES:SUN.15.6 | C4.T3.B4 | 06°19'16\".20 | PIS.H03",
+            "role": "bough-branch",
+            "event": "evolution-phyllotaxis-bifurcation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.048061760469582146,
+          0.6837113241803303,
+          0.7281681758825662
+        ],
+        "baseLength": 0.44000000000000006,
+        "baseRadius": 0.105,
+        "growthProgress": 1,
+        "currentLength": 0.37400000000000005,
+        "currentRadius": 0.08819999999999999,
+        "jointAxis": [
+          -0.9978288501792466,
+          0,
+          -0.06586035036319378
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.0053142778989751244,
+        "jointPhase": 10.8,
+        "jointAmp": 0.07,
+        "sdfPrimitive": "capsule",
+        "csgOp": "smoothUnion",
+        "blendK": 0.18666666666666665,
+        "material": {
+          "roughness": 0.72,
+          "metalness": 0.02,
+          "clearcoat": 0.08,
+          "transmission": 0
+        },
+        "strain": 0.48208151996722626,
+        "crowding": 1,
+        "curvature": 0.009565700218155225,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M012",
+      "parentId": "M007",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 1,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 2,
+        "planetCode": "MOO",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 28,
+        "line": 6,
+        "color": 3,
+        "tone": 3,
+        "base": 2,
+        "degree": 10,
+        "minute": 50,
+        "second": 24,
+        "arc": 60,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 3
+      },
+      "addressString": "D2_EVO:MOO.28.6 | C3.T3.B2 | 10°50'24\".60 | PIS.H03",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 30,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 502,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008585,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.7429333333333333
+        },
+        "selectionCounts": {
+          "include": 5,
+          "unresolved": 0,
+          "exclude": 3
+        },
+        "colorGenome": {
+          "id": "gp-559425",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "unary",
+                "op": "abs",
+                "a": {
+                  "kind": "binary",
+                  "op": "sub",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "var",
+                  "name": "ny"
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "cos",
+                  "a": {
+                    "kind": "var",
+                    "name": "toneNorm"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "min",
+                "a": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "var",
+                    "name": "nz"
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 42,
+            "address": "D2_EVO:MOO.28.6 | C3.T3.B2 | 10°50'24\".60 | PIS.H03",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.1670636860793022,
+          0.6528920562357658,
+          -0.7387974605382925
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.3276,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          -0.9753733187046665,
+          0,
+          0.22056039798441854
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.05077438433201395,
+        "jointPhase": 11.700000000000001,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.36,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.5070590005507644,
+        "crowding": 1,
+        "curvature": 0.09139389179762511,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M013",
+      "parentId": "M006",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 1,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 1,
+        "planetCode": "ERT",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 49,
+        "line": 5,
+        "color": 1,
+        "tone": 3,
+        "base": 2,
+        "degree": 5,
+        "minute": 25,
+        "second": 22,
+        "arc": 49,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 2
+      },
+      "addressString": "D2_EVO:ERT.49.5 | C1.T3.B2 | 05°25'22\".49 | PIS.H02",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 29,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 504,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008731,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.7408
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 3,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-affb58",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "max",
+                "a": {
+                  "kind": "binary",
+                  "op": "add",
+                  "a": {
+                    "kind": "var",
+                    "name": "colorNorm"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "strain"
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "sin",
+                  "a": {
+                    "kind": "var",
+                    "name": "ny"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sin",
+                "a": {
+                  "kind": "binary",
+                  "op": "max",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.168
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mul",
+                "a": {
+                  "kind": "binary",
+                  "op": "avg",
+                  "a": {
+                    "kind": "var",
+                    "name": "nz"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "strain"
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "sin",
+                  "a": {
+                    "kind": "const",
+                    "value": 1.26
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 44,
+            "address": "D2_EVO:ERT.49.5 | C1.T3.B2 | 05°25'22\".49 | PIS.H02",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.38167223202531725,
+          0.6389990807377414,
+          0.6678371673672663
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.28319999999999995,
+        "jointAxis": [
+          0.8682145834456126,
+          0,
+          0.49618891270599885
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.04108473895253928,
+        "jointPhase": 12.6,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.29333333333333333,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.49764056269763035,
+        "crowding": 1,
+        "curvature": 0.0739525301145707,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M014",
+      "parentId": "M008",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 0,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 2,
+        "planetCode": "MOO",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 2,
+        "line": 6,
+        "color": 5,
+        "tone": 5,
+        "base": 2,
+        "degree": 10,
+        "minute": 50,
+        "second": 14,
+        "arc": 60,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 3
+      },
+      "addressString": "D2_EVO:MOO.02.6 | C5.T5.B2 | 10°50'14\".60 | PIS.H03",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 0,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 508,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008123,
+          "D3_density": 0.865,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.7490285714285715
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 2,
+          "exclude": 3
+        },
+        "colorGenome": {
+          "id": "gp-a8892f",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "wave",
+                "a": {
+                  "kind": "var",
+                  "name": "y"
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "add",
+                  "a": {
+                    "kind": "var",
+                    "name": "strain"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "complexity"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.622
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "var",
+                    "name": "ny"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sq",
+                "a": {
+                  "kind": "unary",
+                  "op": "cos",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 48,
+            "address": "D2_EVO:MOO.02.6 | C5.T5.B2 | 10°50'14\".60 | PIS.H03",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.05484166889311581,
+          0.7792049505771234,
+          -0.624365306810941
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          -0.9961646088358407,
+          0,
+          -0.0874989834394464
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.018247754060633052,
+        "jointPhase": 13.5,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.22,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.49121148451802893,
+        "crowding": 1,
+        "curvature": 0.032845957309139494,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M015",
+      "parentId": "M007",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 2,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 3,
+        "planetCode": "NND",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 50,
+        "line": 1,
+        "color": 3,
+        "tone": 3,
+        "base": 2,
+        "degree": 15,
+        "minute": 54,
+        "second": 23,
+        "arc": 71,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 4
+      },
+      "addressString": "D2_EVO:NND.50.1 | C3.T3.B2 | 15°54'23\".71 | PIS.H04",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 46,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 500,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000008233,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.7072
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 3,
+          "exclude": 2
+        },
+        "colorGenome": {
+          "id": "gp-57060f",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "unary",
+                "op": "tanh",
+                "a": {
+                  "kind": "binary",
+                  "op": "wave",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.931
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 1.061
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "binary",
+                  "op": "wave",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.269
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "dist"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mul",
+                "a": {
+                  "kind": "unary",
+                  "op": "inv",
+                  "a": {
+                    "kind": "var",
+                    "name": "baseNorm"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "nz"
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 50,
+            "address": "D2_EVO:NND.50.1 | C3.T3.B2 | 15°54'23\".71 | PIS.H04",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.7243298782002754,
+          0.6528920562357658,
+          0.22153598003621858
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.3276,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.2924756724298697,
+          0,
+          -0.9562729636650278
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.014641707343926693,
+        "jointPhase": 14.4,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.48659714543624544,
+        "crowding": 1,
+        "curvature": 0.026355073219068048,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M016",
+      "parentId": "M006",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 2,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 2,
+        "planetCode": "MOO",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 30,
+        "line": 6,
+        "color": 1,
+        "tone": 3,
+        "base": 2,
+        "degree": 10,
+        "minute": 29,
+        "second": 21,
+        "arc": 60,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 3
+      },
+      "addressString": "D2_EVO:MOO.30.6 | C1.T3.B2 | 10°29'21\".60 | PIS.H03",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 45,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 502,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.950000000000833,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.6646399999999999
+        },
+        "selectionCounts": {
+          "include": 2,
+          "unresolved": 3,
+          "exclude": 3
+        },
+        "colorGenome": {
+          "id": "gp-8dc53b",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "min",
+                "a": {
+                  "kind": "binary",
+                  "op": "min",
+                  "a": {
+                    "kind": "var",
+                    "name": "y"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": -0.142
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "strain"
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "min",
+                "a": {
+                  "kind": "const",
+                  "value": 0.811
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "sub",
+                  "a": {
+                    "kind": "var",
+                    "name": "morphB"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphB"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "binary",
+                  "op": "min",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.451
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "wave",
+                  "a": {
+                    "kind": "var",
+                    "name": "z"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.938
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 52,
+            "address": "D2_EVO:MOO.30.6 | C1.T3.B2 | 10°29'21\".60 | PIS.H03",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.39044443825655506,
+          0.6389990807377414,
+          -0.6627467958812361
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.28319999999999995,
+        "jointAxis": [
+          -0.8615969003107405,
+          0,
+          0.5075931258152773
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.008229669129222706,
+        "jointPhase": 15.3,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.22,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.48336421688164166,
+        "crowding": 1,
+        "curvature": 0.01481340443260087,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M017",
+      "parentId": "M011",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 0,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 3,
+        "planetCode": "NND",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 62,
+        "line": 1,
+        "color": 5,
+        "tone": 1,
+        "base": 2,
+        "degree": 15,
+        "minute": 54,
+        "second": 37,
+        "arc": 71,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 4
+      },
+      "addressString": "D2_EVO:NND.62.1 | C5.T1.B2 | 15°54'37\".71 | PIS.H04",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 12,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 504,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000007555,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.64
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 4,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-9f9de6",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.914
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "symmetry"
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "cos",
+                  "a": {
+                    "kind": "var",
+                    "name": "morphB"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "add",
+                "a": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "x"
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "toneNorm"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "unary",
+                "op": "cos",
+                "a": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "dist"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 54,
+            "address": "D2_EVO:NND.62.1 | C5.T1.B2 | 15°54'37\".71 | PIS.H04",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.46079628965906827,
+          0.6528920562357658,
+          0.6011644885891628
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.7936678638491527,
+          0,
+          -0.6083513145322552
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.008926672466566534,
+        "jointPhase": 16.2,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.22,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.4874886733032894,
+        "crowding": 1,
+        "curvature": 0.01606801043981976,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M018",
+      "parentId": "M008",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 1,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 3,
+        "planetCode": "NND",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 45,
+        "line": 1,
+        "color": 5,
+        "tone": 1,
+        "base": 2,
+        "degree": 15,
+        "minute": 54,
+        "second": 45,
+        "arc": 71,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 4
+      },
+      "addressString": "D2_EVO:NND.45.1 | C5.T1.B2 | 15°54'45\".71 | PIS.H04",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 24,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 506,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000007617,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.5872
+        },
+        "selectionCounts": {
+          "include": 4,
+          "unresolved": 4,
+          "exclude": 0
+        },
+        "colorGenome": {
+          "id": "gp-52d0d5",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "unary",
+                "op": "inv",
+                "a": {
+                  "kind": "var",
+                  "name": "y"
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "wave",
+                "a": {
+                  "kind": "binary",
+                  "op": "sub",
+                  "a": {
+                    "kind": "var",
+                    "name": "dist"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 1.156
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "cos",
+                  "a": {
+                    "kind": "var",
+                    "name": "ny"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mul",
+                "a": {
+                  "kind": "binary",
+                  "op": "wave",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.057
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "min",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.185
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "dist"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 56,
+            "address": "D2_EVO:NND.45.1 | C5.T1.B2 | 15°54'45\".71 | PIS.H04",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.5148712367116958,
+          0.7792049505771234,
+          0.357417479431367
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.570253727593246,
+          0,
+          -0.8214686154479719
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.0432118653540742,
+        "jointPhase": 17.1,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.29333333333333333,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.5098309769175299,
+        "crowding": 1,
+        "curvature": 0.07778135763733357,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M019",
+      "parentId": "M011",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 1,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 4,
+        "planetCode": "SND",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 39,
+        "line": 2,
+        "color": 5,
+        "tone": 5,
+        "base": 2,
+        "degree": 20,
+        "minute": 58,
+        "second": 4,
+        "arc": 82,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 5
+      },
+      "addressString": "D2_EVO:SND.39.2 | C5.T5.B2 | 20°58'04\".82 | PIS.H05",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 20,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 502,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000006826,
+          "D3_density": 0.865,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.5408
+        },
+        "selectionCounts": {
+          "include": 3,
+          "unresolved": 4,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-6e3dc2",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "unary",
+                "op": "sq",
+                "a": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "var",
+                    "name": "yangRatio"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.582
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "binary",
+                  "op": "max",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.569
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.932
+                  }
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "ny"
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "unary",
+                "op": "cos",
+                "a": {
+                  "kind": "binary",
+                  "op": "sub",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "morphA"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 62,
+            "address": "D2_EVO:SND.39.2 | C5.T5.B2 | 20°58'04\".82 | PIS.H05",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.7505817859876264,
+          0.6528920562357658,
+          0.1017789047291173
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.13437028872220905,
+          0,
+          0.9909311911069861
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.049927527381394,
+        "jointPhase": 18,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.29333333333333333,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.5082575652127779,
+        "crowding": 1,
+        "curvature": 0.0898695492865092,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M020",
+      "parentId": "M008",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 2,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 4,
+        "planetCode": "SND",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 35,
+        "line": 2,
+        "color": 5,
+        "tone": 1,
+        "base": 2,
+        "degree": 20,
+        "minute": 58,
+        "second": 44,
+        "arc": 82,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 5
+      },
+      "addressString": "D2_EVO:SND.35.2 | C5.T1.B2 | 20°58'44\".82 | PIS.H05",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 40,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 504,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000006792,
+          "D3_density": 0.865,
+          "D4_symmetry": 1,
+          "D5_coherence": 0.52
+        },
+        "selectionCounts": {
+          "include": 1,
+          "unresolved": 5,
+          "exclude": 2
+        },
+        "colorGenome": {
+          "id": "gp-8290db",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "avg",
+                "a": {
+                  "kind": "var",
+                  "name": "depth"
+                },
+                "b": {
+                  "kind": "var",
+                  "name": "dist"
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "unary",
+                "op": "abs",
+                "a": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "mod",
+                "a": {
+                  "kind": "unary",
+                  "op": "tanh",
+                  "a": {
+                    "kind": "var",
+                    "name": "nz"
+                  }
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mod",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.403
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "complexity"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 64,
+            "address": "D2_EVO:SND.35.2 | C5.T1.B2 | 20°58'44\".82 | PIS.H05",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          -0.5657884671482546,
+          0.7792049505771234,
+          0.2696721258086031
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          0.4302574547137687,
+          0,
+          0.9027062216819098
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": 0.013413065885206422,
+        "jointPhase": 18.900000000000002,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.486341810335879,
+        "crowding": 1,
+        "curvature": 0.02414351859337156,
+        "lastFeedbackTick": -999
+      }
+    },
+    {
+      "id": "M021",
+      "parentId": "M011",
+      "childIds": [],
+      "depth": 3,
+      "branchSlot": 2,
+      "dimensionId": "D2",
+      "canonicalAddress": {
+        "planetary": 5,
+        "planetCode": "MER",
+        "dimension": "D2",
+        "dimensionCode": "EVO",
+        "gate": 52,
+        "line": 3,
+        "color": 5,
+        "tone": 5,
+        "base": 2,
+        "degree": 25,
+        "minute": 2,
+        "second": 3,
+        "arc": 93,
+        "zodiac": 11,
+        "zodiacCode": "PIS",
+        "house": 6
+      },
+      "addressString": "D2_EVO:MER.52.3 | C5.T5.B2 | 25°02'03\".93 | PIS.H06",
+      "role": "canopy-bud",
+      "alive": true,
+      "damaged": false,
+      "repairProgress": 1,
+      "genotype": {
+        "bits": 36,
+        "changingMask": 0,
+        "cadence": 10,
+        "lastGenoTick": 500,
+        "generation": 4,
+        "kleinState": {
+          "relation": "unwitnessed",
+          "intensity": 0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "contextSignature": "none"
+        },
+        "internalState": {
+          "D1_impulse": 0.85,
+          "D2_morphogenA": 0.849999999999998,
+          "D2_morphogenB": 0.9500000000005637,
+          "D3_density": 0.865,
+          "D4_symmetry": 0.72,
+          "D5_coherence": 0.25
+        },
+        "selectionCounts": {
+          "include": 2,
+          "unresolved": 5,
+          "exclude": 1
+        },
+        "colorGenome": {
+          "id": "gp-f97432",
+          "generation": 1,
+          "trees": {
+            "r": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.494
+              },
+              "b": {
+                "kind": "binary",
+                "op": "max",
+                "a": {
+                  "kind": "binary",
+                  "op": "add",
+                  "a": {
+                    "kind": "const",
+                    "value": 0.562
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 1.1
+                  }
+                },
+                "b": {
+                  "kind": "unary",
+                  "op": "sq",
+                  "a": {
+                    "kind": "var",
+                    "name": "baseNorm"
+                  }
+                }
+              }
+            },
+            "g": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": 0.418
+              },
+              "b": {
+                "kind": "binary",
+                "op": "add",
+                "a": {
+                  "kind": "var",
+                  "name": "ny"
+                },
+                "b": {
+                  "kind": "binary",
+                  "op": "mul",
+                  "a": {
+                    "kind": "var",
+                    "name": "toneNorm"
+                  },
+                  "b": {
+                    "kind": "var",
+                    "name": "depth"
+                  }
+                }
+              }
+            },
+            "b": {
+              "kind": "binary",
+              "op": "avg",
+              "a": {
+                "kind": "const",
+                "value": -0.228
+              },
+              "b": {
+                "kind": "binary",
+                "op": "sub",
+                "a": {
+                  "kind": "binary",
+                  "op": "max",
+                  "a": {
+                    "kind": "var",
+                    "name": "complexity"
+                  },
+                  "b": {
+                    "kind": "const",
+                    "value": 0.748
+                  }
+                },
+                "b": {
+                  "kind": "const",
+                  "value": 0.248
+                }
+              }
+            }
+          }
+        },
+        "lineageHistory": [
+          {
+            "tick": 70,
+            "address": "D2_EVO:MER.52.3 | C5.T5.B2 | 25°02'03\".93 | PIS.H06",
+            "role": "canopy-bud",
+            "event": "evolution-canopy-differentiation"
+          }
+        ]
+      },
+      "phenotype": {
+        "localOffset": [
+          0,
+          0,
+          0
+        ],
+        "localDir": [
+          0.2840644309131858,
+          0.6528920562357658,
+          -0.7021676167370591
+        ],
+        "baseLength": 0.28,
+        "baseRadius": 0.24,
+        "growthProgress": 1,
+        "currentLength": 0.23800000000000002,
+        "currentRadius": 0.20159999999999997,
+        "jointAxis": [
+          -0.9270139587712807,
+          0,
+          -0.3750268260314164
+        ],
+        "jointRestAngle": 0,
+        "jointAngle": -0.0008681629896051908,
+        "jointPhase": 19.8,
+        "jointAmp": 0.09,
+        "sdfPrimitive": "ellipsoid",
+        "csgOp": "smoothUnion",
+        "blendK": 0.15333333333333332,
+        "material": {
+          "roughness": 0.38,
+          "metalness": 0.06,
+          "clearcoat": 0.35,
+          "transmission": 0
+        },
+        "strain": 0.4829533054271701,
+        "crowding": 1,
+        "curvature": 0.0015626933812893434,
+        "lastFeedbackTick": -999
+      }
+    }
+  ]
+}

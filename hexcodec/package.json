@@ -1,0 +1,17 @@
+{
+  "name": "hexcodec",
+  "version": "1.0.0",
+  "description": "Pure Python + JS, no GPU, no AI model, no trained weights. Nothing earlier was deleted; newer pieces sit beside older ones.",
+  "main": "hexcodec.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5"
+  },
+  "type": "module"
+}

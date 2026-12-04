@@ -1,0 +1,16 @@
+import fs from "fs";
+import { paint, PlaceMemory } from "./swarm_art.mjs";
+const d = JSON.parse(fs.readFileSync("dragon_frames.json"));
+const W = 64, H = 48;
+const target = f => Array.from({ length: H }, (_, y) => Array.from({ length: W }, (_, x) => { const sx = Math.floor(x * d.W / W), sy = Math.floor(y * d.H / H); return [0, 1, 2].map(k => d.raw[f][k][sy][sx]); }));
+const A = target(14), B = target(40);
+const mem = new PlaceMemory();
+console.log("A. first picture, learning (memory records what worked where):");
+const a = paint(A, W, H, { memory: mem, log: s => console.log(s) });
+fs.writeFileSync("swarm_memory.json", mem.toJSON());
+console.log(`   remembered ${mem.entries.length} places`);
+console.log("B. a different but similar picture, NO memory:");
+const b0 = paint(B, W, H, { log: s => console.log(s) });
+console.log("B. same picture, starting from what was remembered (reloaded from file):");
+const b1 = paint(B, W, H, { memory: PlaceMemory.fromJSON(fs.readFileSync("swarm_memory.json", "utf8")), recallStart: true, log: s => console.log(s) });
+fs.writeFileSync("swarm_art_out.json", JSON.stringify({ W, H, A, B, a: a.canvas, b0: b0.canvas, b1: b1.canvas }));

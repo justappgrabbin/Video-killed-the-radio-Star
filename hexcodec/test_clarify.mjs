@@ -1,0 +1,11 @@
+import fs from "fs";
+import { Clarifier } from "./clarify.mjs";
+import { psnrOf } from "./swarm_art.mjs";
+const W = 64, H = 48, d = JSON.parse(fs.readFileSync("dragon_frames.json"));
+const dragon = Array.from({ length: H }, (_, y) => Array.from({ length: W }, (_, x) => [0, 1, 2].map(k => d.raw[14][k][Math.floor(y * d.H / H)][Math.floor(x * d.W / W)])));
+const C = new Clarifier(W, H);
+C.teach(dragon, ["dragon"]);
+console.log("DISEMINER learned", C.dis.stemDictionary.size, "part-words and links between them; memory values stored:", C.storage.stored, "of", C.storage.wouldBe, "if every level kept the whole");
+const r = C.build(["dragon"], { log: s => console.log(s) });
+r.passes.forEach((p, i) => console.log(`  pass ${i + 1}: ${psnrOf(p.pic, dragon, W, H).toFixed(1)} dB vs the dragon it was shown`));
+fs.writeFileSync("clarify_out.json", JSON.stringify({ W, H, dragon, passes: r.passes.map(p => p.pic) }));

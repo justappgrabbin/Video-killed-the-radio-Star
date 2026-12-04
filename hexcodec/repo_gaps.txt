@@ -1,0 +1,274 @@
+read 117 pages; what parts normally have:
+   button -> read-by-code, handles-click
+   form -> read-by-code, handles-submit
+   input-text -> read-by-code
+   select -> read-by-code
+   canvas -> read-by-code, filled-by-code
+   div -> read-by-code
+   ul -> (not seen)
+
+Archeology/computer/donors/recovered/synthai-r21.22-self-cultivation-graph-integrated/lineage/legacy-resolver/resolver/variants/index.html/31ff9ca5efe0.html  (20 named parts, 6 gaps)
+   #btn-resolve (button): missing read-by-code
+   #btn-transform (button): missing read-by-code
+   #btn-create (button): missing read-by-code
+   #btn-teach (button): missing read-by-code
+   #btn-infer (button): missing read-by-code
+   #btn-substrate (button): missing read-by-code
+
+Archeology/computer/donors/recovered/synthai-r21.22-self-cultivation-graph-integrated/suite/apps/axis-os-reference.html  (32 named parts, 2 gaps)
+   #btn-context (button): missing read-by-code, handles-click
+
+Codex2/computer/donors/recovered/synthai-r21.22-self-cultivation-graph-integrated/lineage/legacy-resolver/resolver/variants/index.html/31ff9ca5efe0.html  (20 named parts, 6 gaps)
+   #btn-resolve (button): missing read-by-code
+   #btn-transform (button): missing read-by-code
+   #btn-create (button): missing read-by-code
+   #btn-teach (button): missing read-by-code
+   #btn-infer (button): missing read-by-code
+   #btn-substrate (button): missing read-by-code
+
+Codex2/computer/donors/recovered/synthai-r21.22-self-cultivation-graph-integrated/suite/apps/axis-os-reference.html  (32 named parts, 2 gaps)
+   #btn-context (button): missing read-by-code, handles-click
+
+Codex3/synthia-dual-swarm/index.html  (54 named parts, 2 gaps)
+   #world-canvas (canvas): missing filled-by-code
+   #function-canvas (canvas): missing filled-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/cynthia-original/r21.21/lineage/legacy-resolver/resolver/variants/index.html/31ff9ca5efe0.html  (20 named parts, 6 gaps)
+   #btn-resolve (button): missing read-by-code
+   #btn-transform (button): missing read-by-code
+   #btn-create (button): missing read-by-code
+   #btn-teach (button): missing read-by-code
+   #btn-infer (button): missing read-by-code
+   #btn-substrate (button): missing read-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/dist/index.html  (40 named parts, 6 gaps)
+   #sourceCanvas (canvas): missing read-by-code, filled-by-code
+   #targetCanvas (canvas): missing read-by-code, filled-by-code
+   #result (canvas): missing filled-by-code
+   #sceneCanvas (canvas): missing filled-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/morph-standalone.html  (40 named parts, 6 gaps)
+   #sourceCanvas (canvas): missing read-by-code, filled-by-code
+   #targetCanvas (canvas): missing read-by-code, filled-by-code
+   #result (canvas): missing filled-by-code
+   #sceneCanvas (canvas): missing filled-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/public-generative/structure.html  (18 named parts, 3 gaps)
+   #color (input-number): missing read-by-code
+   #tone (input-number): missing read-by-code
+   #base (input-number): missing read-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/ui/original/synthia-v14.html  (141 named parts, 6 gaps)
+   #btn-back (button): missing read-by-code
+   #btn-fwd (button): missing read-by-code
+   #btn-rl (button): missing read-by-code
+   #btn-sysback (button): missing read-by-code
+   #back-btn (button): missing read-by-code
+   #tray-toggle (button): missing read-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/ui/synthia-v14-three-chat-modes.html  (143 named parts, 6 gaps)
+   #btn-back (button): missing read-by-code
+   #btn-fwd (button): missing read-by-code
+   #btn-rl (button): missing read-by-code
+   #btn-sysback (button): missing read-by-code
+   #back-btn (button): missing read-by-code
+   #tray-toggle (button): missing read-by-code
+
+Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/vendor/cynthia-original/r21.21/lineage/legacy-resolver/resolver/variants/index.html/31ff9ca5efe0.html  (20 named parts, 6 gaps)
+   #btn-resolve (button): missing read-by-code
+   #btn-transform (button): missing read-by-code
+   #btn-create (button): missing read-by-code
+   #btn-teach (button): missing read-by-code
+   #btn-infer (button): missing read-by-code
+   #btn-substrate (button): missing read-by-code
+
+SynthOS/SYNTHIA_AION_v5_Merged.html  (131 named parts, 22 gaps)
+   #noteTitleInput (input-text): missing read-by-code
+   #noteBodyInput (textarea): missing read-by-code
+   #codexCanvas (canvas): missing read-by-code, filled-by-code
+   #codexIntegCanvas (canvas): missing read-by-code, filled-by-code
+   #browserUrl (input-text): missing read-by-code
+   #pasteArea (textarea): missing read-by-code
+   #modeSelect (select): missing read-by-code
+   #morphCodeInput (textarea): missing read-by-code
+   #modeExact (button): missing read-by-code
+   #modeEquivalent (button): missing read-by-code
+   #modeMorph (button): missing read-by-code
+   #modeImproved (button): missing read-by-code
+   ... and 7 more parts
+
+SynthOS/SYNTHIA_OS.html  (27 named parts, 1 gaps)
+   #browser-url (input): missing read-by-code
+
+SynthOS/causal_inference_engine.html  (19 named parts, 5 gaps)
+   #btnVisualize (button): missing read-by-code
+   #btnAnimate (button): missing read-by-code
+   #btnShowAll (button): missing read-by-code
+   #btnClear (button): missing read-by-code
+   #btnTrigrams (button): missing read-by-code
+
+SynthOS/consciousness_os_v2.html  (68 named parts, 14 gaps)
+   #btn-journal (button): missing read-by-code
+   #btn-browser (button): missing read-by-code
+   #btn-os (button): missing read-by-code
+   #browser-url (input-text): missing read-by-code
+   #chat-input (input-text): missing read-by-code
+   #send-btn (button): missing read-by-code
+   #chat-toggle (button): missing read-by-code
+   #setting-birth-date (input-date): missing read-by-code
+   #setting-location (input-text): missing read-by-code
+   #setting-model (select): missing read-by-code
+   #setting-max-tokens (select): missing read-by-code
+   #setting-theme (select): missing read-by-code
+   ... and 2 more parts
+
+SynthOS/core-termux-dashboard.html  (23 named parts, 7 gaps)
+   #global-search (input-text): missing read-by-code
+   #brain-text (textarea): missing read-by-code
+   #terminal-input (input-text): missing read-by-code
+   #env-name (input-text): missing read-by-code, read-by-code
+   #env-value (input-password): missing read-by-code
+   #env-hidden (input-checkbox): missing read-by-code
+
+SynthOS/gamegan_api.html  (8 named parts, 6 gaps)
+   #chart-form (form): missing read-by-code, handles-submit
+   #intervention-form (form): missing read-by-code, handles-submit
+   #context-form (form): missing read-by-code, handles-submit
+
+SynthOS/index (1) (1).html  (187 named parts, 40 gaps)
+   #term-input (input-text): missing read-by-code
+   #file-name-input (input-text): missing read-by-code
+   #file-content-input (textarea): missing read-by-code
+   #gh-user (input-text): missing read-by-code
+   #agent-chat-input (input-text): missing read-by-code
+   #setting-tri-url (input-text): missing read-by-code
+   #setting-tri-key (input-password): missing read-by-code
+   #setting-supabase-url (input-text): missing read-by-code
+   #setting-supabase-key (input-password): missing read-by-code
+   #setting-hf-user (input-text): missing read-by-code
+   #setting-backend-url (input-text): missing read-by-code
+   #svg-code (textarea): missing read-by-code
+   ... and 17 more parts
+
+SynthOS/index (15).html  (50 named parts, 1 gaps)
+   #global-search (input-text): missing read-by-code
+
+SynthOS/index (31).html  (8 named parts, 4 gaps)
+   #subscribeBtn (button): missing read-by-code, handles-click
+   #closeLegal (button): missing read-by-code, handles-click
+
+SynthOS/resonance-os-MORPH-FIXED_v28_VFS_MOUNTED_ORGAN (1).html  (145 named parts, 25 gaps)
+   #term-input (input-text): missing read-by-code
+   #file-name-input (input-text): missing read-by-code
+   #file-content-input (textarea): missing read-by-code
+   #gh-user (input-text): missing read-by-code
+   #agent-chat-input (input-text): missing read-by-code
+   #setting-tri-url (input-text): missing read-by-code
+   #setting-tri-key (input-password): missing read-by-code
+   #setting-supabase-url (input-text): missing read-by-code
+   #setting-supabase-key (input-password): missing read-by-code
+   #setting-hf-user (input-text): missing read-by-code
+   #setting-backend-url (input-text): missing read-by-code
+   #svg-code (textarea): missing read-by-code
+   ... and 5 more parts
+
+SynthOS/synthia-builder.html  (43 named parts, 10 gaps)
+   #build-name (input-text): missing read-by-code
+   #build-type (select): missing read-by-code
+   #setting-root (input-text): missing read-by-code
+   #setting-target (select): missing read-by-code
+   #setting-autosave (input-number): missing read-by-code
+   #setting-supabase-url (input-text): missing read-by-code
+   #setting-supabase-key (input-password): missing read-by-code
+   #setting-netlify-token (input-password): missing read-by-code
+   #setting-mission (textarea): missing read-by-code
+   #setting-autodeploy (select): missing read-by-code
+
+Synthia/FOUNDRY-PAPER.html  (18 named parts, 3 gaps)
+   #input-text (textarea): missing read-by-code
+   #canvas (canvas): missing read-by-code, filled-by-code
+
+Synthia/SYNTH_OS_premium_mcp_step1.html  (30 named parts, 2 gaps)
+   #c (canvas): missing read-by-code, filled-by-code
+
+Synthia/SYNTH_OS_touch_top_buttons_fixed (1).html  (32 named parts, 5 gaps)
+   #apps-toggle (button): missing read-by-code
+   #web-toggle (button): missing read-by-code
+   #ingest-toggle (button): missing read-by-code
+   #c (canvas): missing read-by-code, filled-by-code
+
+Synthia/SYNTH_OS_touch_top_buttons_fixed.html  (32 named parts, 5 gaps)
+   #apps-toggle (button): missing read-by-code
+   #web-toggle (button): missing read-by-code
+   #ingest-toggle (button): missing read-by-code
+   #c (canvas): missing read-by-code, filled-by-code
+
+Synthia/cynthia_core_dropper_fixed.html  (9 named parts, 6 gaps)
+   #f_app.py (textarea): missing read-by-code
+   #f_static/main.js (textarea): missing read-by-code
+   #f_templates/index.html (textarea): missing read-by-code
+   #birthDate (input-date): missing read-by-code
+   #birthPlace (input-text): missing read-by-code
+   #messageInput (input-text): missing read-by-code
+
+Synthia-server/Index.html  (308 named parts, 18 gaps)
+   #menuBtn (button): missing read-by-code
+   #rf-all (button): missing read-by-code
+   #rf-visit (button): missing read-by-code
+   #rf-prov (button): missing read-by-code
+   #rf-trav (button): missing read-by-code
+   #rf-agent (button): missing read-by-code
+   #newTabBtn (button): missing read-by-code
+   #btnRefresh (button): missing read-by-code
+   #btnHome (button): missing read-by-code
+   #homeUrlInput (input-text): missing read-by-code
+   #cfg-claude-key (input-password): missing read-by-code
+   #cfg-groq-key (input-password): missing read-by-code
+   ... and 6 more parts
+
+Synthia-server/control-center.html  (13 named parts, 3 gaps)
+   #talkInput (textarea): missing read-by-code
+   #routeSelect (select): missing read-by-code
+   #sendBtn (button): missing read-by-code
+
+Synthia-server/index.html  (308 named parts, 18 gaps)
+   #menuBtn (button): missing read-by-code
+   #rf-all (button): missing read-by-code
+   #rf-visit (button): missing read-by-code
+   #rf-prov (button): missing read-by-code
+   #rf-trav (button): missing read-by-code
+   #rf-agent (button): missing read-by-code
+   #newTabBtn (button): missing read-by-code
+   #btnRefresh (button): missing read-by-code
+   #btnHome (button): missing read-by-code
+   #homeUrlInput (input-text): missing read-by-code
+   #cfg-claude-key (input-password): missing read-by-code
+   #cfg-groq-key (input-password): missing read-by-code
+   ... and 6 more parts
+
+Thelastfuxk/assets/computer.html  (70 named parts, 1 gaps)
+   #send (button): missing read-by-code
+
+klein-agent/skills/scenario/skills/game-engines/unity/scenario-unity-web/scripts/WebRuntime/WebGLTemplates/AgentWeb/index.html  (6 named parts, 4 gaps)
+   #unity-canvas (canvas): missing read-by-code, filled-by-code
+   #agentweb-play (button): missing read-by-code, handles-click
+
+klein-agent/skills/scenario/skills/scenario-kinetic-music-video/assets/engine/index.html  (2 named parts, 2 gaps)
+   #c (canvas): missing read-by-code, filled-by-code
+
+klein-agent/skills/tinypelican/dashboard/login.html  (5 named parts, 1 gaps)
+   #submit (button): missing handles-click
+
+klein-agent/web/index.html  (24 named parts, 2 gaps)
+   #runAction (button): missing handles-click
+   #send (button): missing handles-click
+
+total gaps found: 262
+
+flagged parts whose id appears nowhere else (certainly unwired): 127; mentioned elsewhere (may be wired in a way not followed yet): 94
+   check: Codex3/synthia-dual-swarm/index.html #world-canvas
+   check: Codex3/synthia-dual-swarm/index.html #function-canvas
+   check: Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/dist/index.html #sourceCanvas
+   check: Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/dist/index.html #targetCanvas
+   check: Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/dist/index.html #result
+   check: Generative-address-system/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/modelmaker-image-trainer/vendor/modelmaker-morph-studio/dist/index.html #sceneCanvas
