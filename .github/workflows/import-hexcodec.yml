@@ -5,7 +5,7 @@ on:
   push:
     paths:
       - 'hexcodec_engine_dec4 (3).zip'
-      - unzip_hexcodec.py
+      - .github/workflows/unzip_hexcodec.py
       - .github/workflows/import-hexcodec.yml
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
             echo "No archive yet. Upload hexcodec_engine_dec4 (3).zip to main."
             exit 0
           fi
-          python3 unzip_hexcodec.py
+          python3 .github/workflows/unzip_hexcodec.py
       - name: Commit extracted source
         run: |
           if [ ! -d hexcodec ]; then exit 0; fi
