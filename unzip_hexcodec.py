@@ -5,8 +5,8 @@ import stat
 import sys
 import zipfile
 
-root = Path(__file__).resolve().parent.parent
-archive = root / "hexcodec_engine_dec4.zip"
+root = Path(__file__).resolve().parent
+archive = root / "hexcodec_engine_dec4 (3).zip"
 if not archive.is_file():
     sys.exit(f"Missing archive: {archive.name}")
 

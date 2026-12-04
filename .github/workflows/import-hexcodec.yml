@@ -4,7 +4,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - hexcodec_engine_dec4.zip
+      - 'hexcodec_engine_dec4 (3).zip'
+      - unzip_hexcodec.py
       - .github/workflows/import-hexcodec.yml
 
 permissions:
@@ -22,11 +23,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Extract and verify archive
         run: |
-          if [ ! -f hexcodec_engine_dec4.zip ]; then
-            echo "No archive yet. Upload hexcodec_engine_dec4.zip to main."
+          if [ ! -f 'hexcodec_engine_dec4 (3).zip' ]; then
+            echo "No archive yet. Upload hexcodec_engine_dec4 (3).zip to main."
             exit 0
           fi
-          python3 scripts/unzip_hexcodec.py
+          python3 unzip_hexcodec.py
       - name: Commit extracted source
         run: |
           if [ ! -d hexcodec ]; then exit 0; fi
