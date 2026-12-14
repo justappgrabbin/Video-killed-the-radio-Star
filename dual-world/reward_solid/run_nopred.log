@@ -1,0 +1,89 @@
+target feed: 91 labelled / 2697 target rows; vocab 268
+encoder epoch 1 {"con":3.3133,"cls":0.3779,"reg":0.1347,"dir":0.5496} 28s
+encoder epoch 2 {"con":2.7615,"cls":0.013,"reg":0.0404,"dir":0.3953} 53s
+encoder epoch 3 {"con":2.682,"cls":0.0043,"reg":0.027,"dir":0.2713} 79s
+encoder epoch 4 {"con":2.6473,"cls":0.0025,"reg":0.0257,"dir":0.2368} 105s
+encoder epoch 5 {"con":2.6187,"cls":0.0017,"reg":0.0244,"dir":0.2286} 131s
+encoder epoch 6 {"con":2.5874,"cls":0.0013,"reg":0.0228,"dir":0.2158} 157s
+encoder epoch 7 {"con":2.5351,"cls":0.0011,"reg":0.0207,"dir":0.2076} 183s
+encoder epoch 8 {"con":2.4614,"cls":0.001,"reg":0.0218,"dir":0.2078} 209s
+encoder epoch 9 {"con":2.4306,"cls":0.0009,"reg":0.0214,"dir":0.1984} 234s
+encoder epoch 10 {"con":2.4058,"cls":0.0008,"reg":0.0206,"dir":0.1764} 261s
+encoder epoch 11 {"con":2.3751,"cls":0.0007,"reg":0.0204,"dir":0.1711} 287s
+encoder epoch 12 {"con":2.3695,"cls":0.0006,"reg":0.0195,"dir":0.161} 312s
+encoder epoch 13 {"con":2.3584,"cls":0.0005,"reg":0.0188,"dir":0.1617} 339s
+encoder epoch 14 {"con":2.2957,"cls":0.0004,"reg":0.0185,"dir":0.1462} 365s
+encoder epoch 15 {"con":2.3289,"cls":0.0004,"reg":0.0187,"dir":0.1518} 390s
+encoder epoch 16 {"con":2.337,"cls":0.0004,"reg":0.0177,"dir":0.1461} 416s
+decoder on 2606 unannotated target instructions: type accuracy 100.0%, target MAE 0.33 (raw units)
+ppo {"update":1,"steps":8192,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.012569068282439944,"valueLoss":0.24806171024866244,"sec":6}
+ppo {"update":2,"steps":16384,"meanEpisodeReturn":-0.07065937500000001,"episodes":64,"policyLoss":-0.009955512769677386,"valueLoss":0.2954865749221467,"sec":12}
+ppo {"update":3,"steps":24576,"meanEpisodeReturn":-0.3451421874999999,"episodes":64,"policyLoss":0.00008901871238891973,"valueLoss":0.30794455376172436,"sec":18}
+ppo {"update":4,"steps":32768,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.0009624198302529369,"valueLoss":0.3143273517762255,"sec":24}
+ppo {"update":5,"steps":40960,"meanEpisodeReturn":-0.44749374999999997,"episodes":64,"policyLoss":-0.012287066281025782,"valueLoss":0.27086099126804764,"sec":30}
+ppo {"update":6,"steps":49152,"meanEpisodeReturn":-0.19150156249999986,"episodes":64,"policyLoss":-0.012400761767682372,"valueLoss":0.25681332574060833,"sec":36}
+ppo {"update":7,"steps":57344,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.018803454173160237,"valueLoss":0.2770215262610022,"sec":42}
+ppo {"update":8,"steps":65536,"meanEpisodeReturn":-0.24182499999999998,"episodes":64,"policyLoss":-0.027087340647204573,"valueLoss":0.2849999879338641,"sec":48}
+ppo {"update":9,"steps":73728,"meanEpisodeReturn":-0.09322656250000005,"episodes":64,"policyLoss":-0.007741069013857815,"valueLoss":0.21240841825534765,"sec":54}
+ppo {"update":10,"steps":81920,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.020744184758052446,"valueLoss":0.238262941190284,"sec":60}
+ppo {"update":11,"steps":90112,"meanEpisodeReturn":0.05789374999999995,"episodes":64,"policyLoss":0.01272796194510395,"valueLoss":0.2107629400241377,"sec":66}
+ppo {"update":12,"steps":98304,"meanEpisodeReturn":0.00240156249999993,"episodes":64,"policyLoss":0.001997983366835961,"valueLoss":0.20095039530222011,"sec":72}
+ppo {"update":13,"steps":106496,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.0353288963107114,"valueLoss":0.16182806896729365,"sec":78}
+ppo {"update":14,"steps":114688,"meanEpisodeReturn":0.014646874999999995,"episodes":64,"policyLoss":-0.00805246582769917,"valueLoss":0.1676521929812784,"sec":84}
+ppo {"update":15,"steps":122880,"meanEpisodeReturn":0.23516875,"episodes":64,"policyLoss":0.003944469394319684,"valueLoss":0.15202032573905713,"sec":90}
+ppo {"update":16,"steps":131072,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.0015814289597809684,"valueLoss":0.2147072272358413,"sec":95}
+ppo {"update":17,"steps":139264,"meanEpisodeReturn":0.3725234375,"episodes":64,"policyLoss":0.025253134446404785,"valueLoss":0.14291153416260785,"sec":102}
+ppo {"update":18,"steps":147456,"meanEpisodeReturn":0.09205000000000006,"episodes":64,"policyLoss":0.016590949678157003,"valueLoss":0.12028011087713794,"sec":108}
+ppo {"update":19,"steps":155648,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.013506564141490145,"valueLoss":0.19852915347377526,"sec":114}
+ppo {"update":20,"steps":163840,"meanEpisodeReturn":0.24223749999999994,"episodes":64,"policyLoss":-0.010873876040840459,"valueLoss":0.1497175921829874,"sec":120}
+ppo {"update":21,"steps":172032,"meanEpisodeReturn":0.40375000000000005,"episodes":64,"policyLoss":0.02776082100469009,"valueLoss":0.12675256596363244,"sec":126}
+ppo {"update":22,"steps":180224,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.005422364744592921,"valueLoss":0.15933294312258267,"sec":132}
+ppo {"update":23,"steps":188416,"meanEpisodeReturn":-0.027790625000000003,"episodes":64,"policyLoss":0.007395673041030242,"valueLoss":0.1917348950338286,"sec":138}
+ppo {"update":24,"steps":196608,"meanEpisodeReturn":0.4143265625,"episodes":64,"policyLoss":-0.010661291875908693,"valueLoss":0.15250001892478812,"sec":144}
+ppo {"update":25,"steps":204800,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.014551608687059956,"valueLoss":0.1771711018646777,"sec":150}
+ppo {"update":26,"steps":212992,"meanEpisodeReturn":0.004868750000000033,"episodes":64,"policyLoss":-0.006999503398432567,"valueLoss":0.12533788052997408,"sec":156}
+ppo {"update":27,"steps":221184,"meanEpisodeReturn":0.6258953125,"episodes":64,"policyLoss":0.012502041162565168,"valueLoss":0.10065611076230185,"sec":162}
+ppo {"update":28,"steps":229376,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.005329968441032351,"valueLoss":0.13324139467826043,"sec":168}
+ppo {"update":29,"steps":237568,"meanEpisodeReturn":0.14669374999999998,"episodes":64,"policyLoss":-0.012855574941298149,"valueLoss":0.1627349582624446,"sec":173}
+ppo {"update":30,"steps":245760,"meanEpisodeReturn":0.2769171874999999,"episodes":64,"policyLoss":-0.010137023477214837,"valueLoss":0.11578132453415105,"sec":179}
+ppo {"update":31,"steps":253952,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.00024068574989715,"valueLoss":0.18230212465276768,"sec":185}
+ppo {"update":32,"steps":262144,"meanEpisodeReturn":0.045312500000000006,"episodes":64,"policyLoss":-0.055172156847183844,"valueLoss":0.13688799295313364,"sec":191}
+ppo {"update":33,"steps":270336,"meanEpisodeReturn":0.12536874999999997,"episodes":64,"policyLoss":0.00753667018258983,"valueLoss":0.09673531751660344,"sec":197}
+ppo {"update":34,"steps":278528,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.035989151949534275,"valueLoss":0.14854466507533334,"sec":203}
+ppo {"update":35,"steps":286720,"meanEpisodeReturn":0.24842812500000006,"episodes":64,"policyLoss":0.011761685679905248,"valueLoss":0.1364100674940431,"sec":209}
+ppo {"update":36,"steps":294912,"meanEpisodeReturn":0.5232828125,"episodes":64,"policyLoss":0.013264775571667518,"valueLoss":0.15223015230457698,"sec":215}
+ppo {"update":37,"steps":303104,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.011599000358939677,"valueLoss":0.12784379332381987,"sec":221}
+ppo {"update":38,"steps":311296,"meanEpisodeReturn":0.06015625000000001,"episodes":64,"policyLoss":-0.0035619930659550455,"valueLoss":0.154412724251175,"sec":227}
+ppo {"update":39,"steps":319488,"meanEpisodeReturn":0.15134687500000002,"episodes":64,"policyLoss":0.0012899461580662551,"valueLoss":0.09023012689117929,"sec":233}
+ppo {"update":40,"steps":327680,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.010506177153876773,"valueLoss":0.15038837980030884,"sec":239}
+ppo {"update":41,"steps":335872,"meanEpisodeReturn":0.21921250000000006,"episodes":64,"policyLoss":-0.013190962965147133,"valueLoss":0.13558009936224424,"sec":245}
+ppo {"update":42,"steps":344064,"meanEpisodeReturn":0.5211999999999998,"episodes":64,"policyLoss":-0.013322302051112529,"valueLoss":0.11937398583908652,"sec":251}
+ppo {"update":43,"steps":352256,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.02573273745523926,"valueLoss":0.1874778420506077,"sec":257}
+ppo {"update":44,"steps":360448,"meanEpisodeReturn":0.1513015625,"episodes":64,"policyLoss":-0.03266994683286016,"valueLoss":0.1364598023187568,"sec":263}
+ppo {"update":45,"steps":368640,"meanEpisodeReturn":0.5587140624999999,"episodes":64,"policyLoss":-0.02979567782974104,"valueLoss":0.11022275845845048,"sec":269}
+ppo {"update":46,"steps":376832,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.02000680550161919,"valueLoss":0.16224164256377974,"sec":275}
+ppo {"update":47,"steps":385024,"meanEpisodeReturn":0.07996249999999995,"episodes":64,"policyLoss":0.004197348803963267,"valueLoss":0.17376230378927138,"sec":281}
+ppo {"update":48,"steps":393216,"meanEpisodeReturn":0.35230000000000006,"episodes":64,"policyLoss":-0.012126530553360142,"valueLoss":0.08778543836304398,"sec":287}
+ppo {"update":49,"steps":401408,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.021518281410976663,"valueLoss":0.10414358044092116,"sec":293}
+ppo {"update":50,"steps":409600,"meanEpisodeReturn":-0.029490624999999965,"episodes":64,"policyLoss":0.002742043611219709,"valueLoss":0.14153467409776077,"sec":299}
+ppo {"update":51,"steps":417792,"meanEpisodeReturn":0.54588125,"episodes":64,"policyLoss":-0.024193576474308736,"valueLoss":0.13480674292051137,"sec":304}
+ppo {"update":52,"steps":425984,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.030021089518167864,"valueLoss":0.1710793752913293,"sec":311}
+ppo {"update":53,"steps":434176,"meanEpisodeReturn":0.41395156250000004,"episodes":64,"policyLoss":-0.03249851170990128,"valueLoss":0.16051302631757894,"sec":317}
+ppo {"update":54,"steps":442368,"meanEpisodeReturn":0.3031734375000001,"episodes":64,"policyLoss":-0.01427960954071132,"valueLoss":0.0880680733818282,"sec":323}
+ppo {"update":55,"steps":450560,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.036140766804779574,"valueLoss":0.18552995641002581,"sec":329}
+ppo {"update":56,"steps":458752,"meanEpisodeReturn":-0.03216874999999999,"episodes":64,"policyLoss":-0.0028057560622795287,"valueLoss":0.1590633607486428,"sec":335}
+ppo {"update":57,"steps":466944,"meanEpisodeReturn":0.39044375,"episodes":64,"policyLoss":-0.009001475683314225,"valueLoss":0.12397736828592198,"sec":341}
+ppo {"update":58,"steps":475136,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.0019522003128341944,"valueLoss":0.15658643845829975,"sec":347}
+ppo {"update":59,"steps":483328,"meanEpisodeReturn":0.06300625000000001,"episodes":64,"policyLoss":0.021362981517449836,"valueLoss":0.12085610017206515,"sec":353}
+ppo {"update":60,"steps":491520,"meanEpisodeReturn":0.4516015625,"episodes":64,"policyLoss":-0.004273029552963979,"valueLoss":0.09378420377103834,"sec":359}
+ppo {"update":61,"steps":499712,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.005061007489232592,"valueLoss":0.1363860073726922,"sec":365}
+ppo {"update":62,"steps":507904,"meanEpisodeReturn":0.26452500000000023,"episodes":64,"policyLoss":-0.04721136217635531,"valueLoss":0.17928421100236802,"sec":371}
+ppo {"update":63,"steps":516096,"meanEpisodeReturn":0.3691546875,"episodes":64,"policyLoss":-0.04100210115874245,"valueLoss":0.10196582043953627,"sec":377}
+ppo {"update":64,"steps":524288,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.017569033235201134,"valueLoss":0.1648250618904423,"sec":383}
+ppo {"update":65,"steps":532480,"meanEpisodeReturn":0.36971875,"episodes":64,"policyLoss":-0.004004251302667124,"valueLoss":0.20512218343252814,"sec":389}
+ppo {"update":66,"steps":540672,"meanEpisodeReturn":0.607565625,"episodes":64,"policyLoss":0.00875867790928568,"valueLoss":0.1313626989800977,"sec":395}
+ppo {"update":67,"steps":548864,"meanEpisodeReturn":null,"episodes":0,"policyLoss":-0.01480936074527554,"valueLoss":0.1313481215366145,"sec":400}
+ppo {"update":68,"steps":557056,"meanEpisodeReturn":0.10193124999999997,"episodes":64,"policyLoss":-0.03379339001458491,"valueLoss":0.13221148531373117,"sec":407}
+ppo {"update":69,"steps":565248,"meanEpisodeReturn":0.34504375,"episodes":64,"policyLoss":-0.016420916238376142,"valueLoss":0.09168664075098745,"sec":413}
+ppo {"update":70,"steps":573440,"meanEpisodeReturn":null,"episodes":0,"policyLoss":0.015658267381071383,"valueLoss":0.11867050225467342,"sec":419}
+RESULT {"target":"feed","mode":"labelled-only","untrainedPolicyUnseen":0.81,"unseenProgress":0.847,"seenProgress":0.61,"decoderTypeAccuracy":1,"decoderTargetMAE":0.33}

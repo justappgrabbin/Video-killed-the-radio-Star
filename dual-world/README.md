@@ -67,3 +67,30 @@ Known gaps (stated, not hidden)
 
 ## r4 — front door is v64 living.html again
 index.html now opens vendor_v64/living.html, where the swarm becomes what it is given (become.js). Proof: dropped the trainer in, it read "became: index.html", 66 units in the form, real trainer working inside, 0 errors (proof_v64_becomes_trainer.png). The r1-r3 page is kept as world.html; nothing deleted.
+
+## r5 (Dec 14 2026) — ReWARD (arXiv 2612.17732) on the dodeca–icosa solid, through the v64 library
+New folder reward_solid/ (pure JS, no deps). v64 living.html gains one hook in tell() (backup: living.before-reward.html).
+- geometry.mjs — the board is the nested dodecahedron + icosahedron: 12 pentagon cells + 20 triangle cells, neighbours
+  derived from the coordinates (pentagon: 5 pentagons + 5 triangles; triangle: 3 triangles + 3 pentagons).
+- env.mjs — PCGRL turtle builder ported: 5 cell roles, f_k measurements (regions, traversable diameter, counts),
+  reward = decrease in |f_k(s) − v| with the paper's weights and clip (Eq. 43–49), Progress (Eq. 11), horizon cells×2×3.
+- dataset.mjs — 5 domains: games dungeon/garden/arena, apps dashboard/feed; same roles, own words, own scales,
+  8 ordinal levels cut per domain (Fig. 9). [closest understanding] boards are generated on the solid and the
+  instructions rendered from each domain's words — the paper's corpora and LLM captions do not exist for this board.
+- model.mjs — shared text–board space (multi-positive InfoNCE, Eq. 2), reward decoder (type + target, Eq. 3–5),
+  direction alignment across domains (Eq. 8–9, λ=0.03), exact backprop (finite-difference checked).
+  [closest understanding] a fixed word/bigram reader stands where frozen CLIP stood; graph layers over the solid
+  stand where the residual CNN stood, with each cell's 3-D position as the coordinate channels.
+- ppo.mjs — PPO builder conditioned on the instruction vector; train.mjs runs both stages; trained.json is the result.
+- library.mjs — v64 lifecycle cycle on builds: signature → reuse (only if it passes its own check) → construct
+  (grown from the nearest learned board) → test alone → learn only what passed. Stored in v64's "synthia-library"
+  as LIB.boards beside LIB.entries (untouched).
+- realize.mjs — a build becomes a playable game (step to touching cells, doors open, hazards hurt, collect) or a
+  usable app (buttons press, alerts dismiss, posts open); living.html hands it to show(), so the swarm becomes it.
+Front end: type "In dungeon, there are many monsters." in Tell → Go. proof_front_end.png. test_reward_solid.mjs 19/19.
+Measured (CPU, one fold, target domain = feed with 3% labels, 16 encoder epochs, 70 PPO updates = 573k steps):
+  decoder on 2,606 unannotated feed instructions: type 100%, target MAE 0.33.
+  Progress — ReWARD: unseen 0.846, seen 0.723 · labelled-only ablation: unseen 0.847, seen 0.610 · untrained 0.81.
+  So here the predicted rewards did NOT beat labelled-only on the unseen domain (it did on seen); and Progress on a
+  32-cell board starts high even untrained. The paper's 20M-step / 8-GPU / 5-fold scale was not run.
+  With the library: 125 held-out builds → 98 exact hits (82 by reuse), 16 builds kept.

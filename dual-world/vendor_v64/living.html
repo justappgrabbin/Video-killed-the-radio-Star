@@ -552,6 +552,16 @@ fetch("./trained_swarm.json").then(r => r.json()).then(b => { const ORG = new Or
 
 // ---- become: the swarm becomes what's asked for, right away, made of swarm (become.js) ----
 import { intentOf, buildForm, sealedPage, qwenCoder, makeStage, become, release, becomeMadeOfSwarm } from "./become.js";
+// ReWARD on the dodeca–icosa solid (../reward_solid): words → predicted reward → builder → v64 library → the swarm becomes it
+import { ReWARDModel } from "../reward_solid/model.mjs";
+import { Policy } from "../reward_solid/ppo.mjs";
+import { buildWithLibrary } from "../reward_solid/library.mjs";
+import { realize } from "../reward_solid/realize.mjs";
+import { TASKS } from "../reward_solid/env.mjs";
+const REW = await fetch("../reward_solid/trained.json").then(r => r.ok ? r.json() : null).catch(() => null);
+const REWM = REW && ReWARDModel.load(REW.model), REWP = REW && new Policy().load(REW.policy);
+const REWnorm = REW && { denorm: (k, c) => Math.expm1(c * REW.norm.M[k]) };
+window.__reward = { REW, REWM, REWP };
 import { VectorFormation, DEFAULT_LAW } from "./vectors.js";
 import { becomeBoolean } from "./boolean_picture.js";
 import { Knowing } from "./knowing.js";
@@ -593,6 +603,17 @@ const knowing = new Knowing(); window.__knowing = knowing;
     if (!text.trim()) return;
     // asked about itself: it reads its own standings (metacognition)
     if (/what (do|don'?t) you (not )?know|what can'?t you|what are you (sure|unsure)/i.test(text)) { tellst.textContent = knowing.describe(); return; }
+    // a build in one of the solid's domains (games: dungeon, garden, arena · apps: dashboard, feed): ReWARD builds it
+    const rwDom = REW && REW.domains.find(d => new RegExp("\\b" + d.id + "\\b", "i").test(text));
+    if (rwDom) {
+      const [job] = REWM.predict([text], REWnorm);
+      const r = buildWithLibrary(LIB, REWP, job, { domain: rwDom.id, text });
+      try { localStorage.setItem("synthia-library", JSON.stringify(LIB)); } catch {}
+      const what = `${rwDom.kind} · ${TASKS[job.task]} → ${job.target} · ${r.from}${r.ok ? "" : " (closest it reached)"} · library ${Object.keys(LIB.boards).length} build(s)`;
+      const html = realize(r.board, rwDom, { title: what });
+      remembered.push({ kind: "page", html }); show(sealedPage(html), `${rwDom.id} · ${what}`, "page");
+      tellst.textContent = what; window.__reward.last = { job, r }; return;
+    }
     // WHAT TO BECOME — learned, not looked up. The swarm recalls places like this one (placememory, shared on the mesh
     // through window.__PM) and what it became there that was kept. Only a place it has never met falls back to the old
     // keyword reading, held as a guess. Whatever it becomes, YOU teach it: Back within ${KEEP_S}s = not kept, staying = kept.
