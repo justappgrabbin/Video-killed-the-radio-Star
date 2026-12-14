@@ -1,0 +1,13 @@
+import { gossip5, fiveFold, adjacencyByRadius, disagreement } from "./gossip.js";
+let p = 0, n = 0; const ok = (c, m) => { n++; if (c) p++; console.log(c ? "ok  " : "FAIL", m); };
+let s = 3; const r = () => (s = s * 16807 % 2147483647) / 2147483647, hex = () => Math.floor(r() * 64);
+const units = Array.from({ length: 12 }, (_, i) => ({ x: Math.cos(i / 2), y: Math.sin(i / 2) * 0.8 + (i % 3) * 0.2, M: hex(), E: hex(), B: hex(), D: hex() }));
+const adj = adjacencyByRadius(units, 0.9), a = gossip5(units, adj);
+console.log(JSON.stringify(a.reading, (k, v) => typeof v === "number" ? +v.toFixed(3) : v));
+ok(disagreement(a.H) < 0.1, "every particle ends with nearly the same five-dimensional reading");
+const changed = units.map(u => ({ ...u, E: u.E ^ 0b000111 })), b = gossip5(changed, adj).reading, d = (x, y) => Math.abs(x - y) > 1e-9;
+ok(d(a.reading.own.E, b.own.E) && !d(a.reading.own.M, b.own.M) && !d(a.reading.own.B, b.own.B) && !d(a.reading.own.D, b.own.D), "change Evolution's lines: only Evolution's own reading moves");
+ok(d(a.reading.edges.Speed, b.edges.Speed) && d(a.reading.edges.Material, b.edges.Material) && !d(a.reading.edges.Force, b.edges.Force) && !d(a.reading.edges.Position, b.edges.Position), "…and only the edges that touch Evolution (Speed, Material) move; Force and Position hold");
+ok(d(a.reading.space.diagonalEM, b.space.diagonalEM) && !d(a.reading.space.diagonalDB, b.space.diagonalDB), "…and Space shifts through its Evolution–Movement diagonal only");
+const u = { M: 0, E: 0, B: 0, D: 0 }; ok(fiveFold(u).space.every(x => x === 0), "Space has no substance of its own: four identical dimensions give an empty Space");
+console.log(`${p}/${n}`);

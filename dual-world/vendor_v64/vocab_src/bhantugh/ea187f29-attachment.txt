@@ -1,0 +1,176 @@
+CLAUDE — READ THIS BEFORE MODIFYING THE SWARM AGAIN
+
+The assignment is morphogenesis, not task automation.
+
+The swarm is intended to be a general-purpose, adaptive, self-organizing computational organism that can enter an existing environment, discover what functionality is required, reorganize its own units into that functionality, learn through interaction, reproduce the successful formation, and withdraw while leaving the reproduced functionality operating independently.
+
+The swarm becomes the missing functional component.
+
+That is the central architectural requirement. Every implementation must preserve it.
+
+1. What the swarm is supposed to do
+
+Consider two environments.
+
+Environment A: A simulation
+
+The user inserts the swarm into an existing simulation and requests snow.
+
+The swarm examines the simulation's available components, interfaces, physics, rendering systems, and environmental state.
+
+It identifies the functionality necessary to produce snow, organizes its units into a functional formation, constructs the required behavior using its available primitives, and evaluates the results.
+
+When the formation succeeds, the swarm clones the learned units and their necessary relationships, state, and executable behavior into the simulation.
+
+The cloned formation continues producing snow.
+
+The original swarm extracts itself, preserving what it learned.
+
+Environment B: An incomplete application
+
+The same swarm enters an unfinished application.
+
+It examines the existing code, structures, interfaces, dependencies, and available functionality.
+
+It identifies missing capabilities and forms the necessary functionality through its own units and their interactions.
+
+It tests the resulting behavior, adapts its formations, and reproduces the successful units into the application.
+
+The application retains the functional descendants.
+
+The original swarm extracts itself and proceeds to another environment.
+
+These are two applications of the same morphogenic mechanism, not two separately programmed task-specific systems.
+
+2. What already exists in v31
+
+The actual "synthia/organism_swarm.js" identifies the organism as ONE swarm assembled from existing source components.
+
+Its architecture includes:
+
+- LivingSwarm units as the particles.
+- Hexagrams, lines, dimensional organization, and changing lines.
+- Klein instinct and culture, with rules propagated through contact.
+- Boolean operations on relationships between units.
+- Spatial and semantic relationship types.
+- A shared moving focal point affecting participation.
+- Primitive-based function construction.
+- File ingestion that converts files into units and relationships.
+- Trained formation recognition using local features and gossip.
+- Observation and measurement of resulting behavior.
+
+The source explicitly states that each unit reads its own lines, bonds, and the shared focal point and acts.
+
+Preserve that distributed organization.
+
+The source also contains "swarm_model.js", which provides a trained graph-neural-network recognition mechanism. That mechanism may remain available, but it is not a prerequisite for the organism's ability to learn, construct, adapt, or reproduce functionality.
+
+Do not replace the swarm's existing learning and functional construction processes with an assumption that all adaptation requires a neural network.
+
+3. The required developmental cycle
+
+The organism's general process is:
+
+Enter → Observe → Discover → Organize → Construct → Act → Evaluate → Adapt → Learn → Clone → Integrate → Extract
+
+This is a continuous developmental process.
+
+Each experience should contribute reusable knowledge, functional formations, relationships, or construction strategies to the original swarm.
+
+Successful formations should become part of its acquired functional repertoire.
+
+When entering a new environment, the swarm should be able to reuse, combine, adapt, or extend previously learned formations.
+
+It must also retain the ability to construct functionality it has not encountered before.
+
+The organism is expected to become increasingly capable through accumulated experience.
+
+4. Cloning and extraction are essential
+
+The user has explicitly defined the desired behavior:
+
+Clone the learned units, leave the clones in the host, and extract the original swarm.
+
+This means:
+
+- The original swarm preserves its identity and accumulated experience.
+- The successful functional formation is reproduced.
+- The clones receive everything necessary to execute their acquired behavior.
+- The clones integrate into the host's existing systems.
+- The clones remain functional after the original swarm leaves.
+- The original swarm becomes available for another environment.
+- The descendants may continue adapting within their host.
+
+Cloning must preserve executable capability, not merely copy descriptive records or configuration.
+
+Extraction must preserve the host's continued operation.
+
+5. Do not narrow the architecture to one task
+
+A snow generator is an example, not the organism's purpose.
+
+An app-completion tool is an example, not the organism's purpose.
+
+A file reader, code generator, test runner, weather engine, renderer, and application builder are possible functional expressions of the organism.
+
+They are not replacements for the organism.
+
+If a specialized implementation completes one example but removes the swarm's ability to morph into other functional structures, that implementation has regressed from the intended architecture.
+
+A successful task is not sufficient evidence of successful morphogenesis.
+
+The organism must demonstrate that its own units reorganized into the required capability and that the resulting formation can be reproduced and operate independently.
+
+6. What needs to be implemented
+
+Work from the existing v31 source. Preserve the actual files, living units, relationships, addressing, primitive construction, learning, and recognition systems.
+
+Identify and complete the connections necessary for:
+
+1. Environment discovery and functional requirement identification.
+2. Dynamic organization of existing units into executable formations.
+3. Construction and evaluation of new functional combinations.
+4. Retention and reuse of successful formations.
+5. Reproduction of learned units, their executable behavior, and required dependencies.
+6. Integration of reproduced formations into a host.
+7. Safe extraction of the original swarm while descendants continue functioning.
+
+These capabilities must be integrated into the general swarm lifecycle, not implemented as unrelated specialized pipelines.
+
+Use existing mechanisms wherever possible. Add functionality where the actual source reveals a missing connection.
+
+Do not silently replace existing architecture, remove general capabilities, or reinterpret morphogenesis as ordinary code generation.
+
+7. How to verify that the implementation is correct
+
+Demonstrate the following with the actual swarm:
+
+Test A — Morphing: Place the swarm in an environment with a missing capability. Show which existing units reorganize, which formations emerge, and how those formations produce the required behavior.
+
+Test B — Reproduction: Clone the successful formation into the environment. Extract the original swarm. Verify that the cloned units continue operating without the original.
+
+Test C — Transfer learning: Insert the original swarm into a different environment. Demonstrate that previously acquired formations or construction strategies contribute to solving a new requirement.
+
+Test D — Generality: Demonstrate that the same underlying morphogenic mechanism supports more than one class of functionality without rewriting the organism for each example.
+
+Record which behaviors are demonstrated by execution, which are partially implemented, and which remain to be developed.
+
+8. Instructions before further changes
+
+Inspect the existing source and compare the current implementation against these requirements.
+
+Identify exactly which morphogenic capabilities were preserved, which were disconnected, which were narrowed, and which were replaced.
+
+Explain the file-level findings before making changes.
+
+Restore the general morphogenic pathway by reconnecting and extending the existing mechanisms.
+
+Do not rebuild the organism from scratch.
+
+Do not create a specialized demonstration and call it morphogenesis.
+
+Do not optimize the organism for one example at the expense of its general developmental capabilities.
+
+The intended result is one swarm that develops functional formations, reproduces them into different environments, and continues developing through experience.
+
+That is the assignment.

@@ -1,0 +1,16 @@
+import { Formation, patterns, arrive } from "./formation_motion.js";
+let pass = 0, n = 0; const ok = (c, m) => { n++; if (c) pass++; console.log(c ? "ok  " : "FAIL", m); };
+const run = (F, units, steps = 400) => { for (let i = 0; i < steps; i++) units.forEach(u => arrive(u)); return F.error(); };
+let s = 5; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+const U = Array.from({ length: 12 }, () => ({ x: r() * 10, y: r() * 10 }));
+const F = new Formation({ anchor: { x: 5, y: 5, angle: 0 }, pattern: patterns.circle(0.5) }); U.forEach(u => F.add(u));
+ok(run(F, U) < 0.02, "12 scattered units form a circle");
+F.changePattern(patterns.line(1)); ok(run(F, U) < 0.02, "same units re-form into a line when the pattern changes");
+F.remove(U[3]); ok(run(F, U.filter(u => u !== U[3])) < 0.02, "a member leaves, the rest close the gap");
+const kids = [0, 1, 2].map(k => { const f = new Formation({ pattern: patterns.circle(0.3) }); const us = Array.from({ length: 6 }, () => ({ x: r() * 20, y: r() * 20 })); us.forEach(u => f.add(u)); return [f, us]; });
+const big = new Formation({ anchor: { x: 0, y: 0, angle: 0 }, pattern: patterns.circle(3) }); kids.forEach(([f]) => big.add(f));
+const all = kids.flatMap(k => k[1]); for (let i = 0; i < 600; i++) all.forEach(u => arrive(u));
+ok(kids.every(([f]) => f.error() < 0.02) && Math.abs(Math.hypot(kids[0][0].x - kids[1][0].x, kids[0][0].y - kids[1][0].y) - 3 / Math.sin(Math.PI / 3) * Math.sqrt(3)) < 0.01, "3 small circles become members of one bigger circle (nested)");
+big.setTarget({ x: 10, y: 0, angle: 1 }); for (let i = 0; i < 600; i++) all.forEach(u => arrive(u));
+ok(kids.every(([f]) => f.error() < 0.02), "move the big formation: every small one follows, all the way down");
+console.log(`${pass}/${n}`);

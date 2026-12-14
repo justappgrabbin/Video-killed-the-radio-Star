@@ -1,0 +1,194 @@
+{
+ "ATO (appositional transformation)": {
+  "files": [
+   "klein-computer/klein_ato.js",
+   "vendor/boolean-ato.js"
+  ],
+  "lines": 743,
+  "ops": {
+   "compare": 67,
+   "bitwise": 52,
+   "accumulate": 55,
+   "choose": 6,
+   "chance": 0,
+   "branch": 133,
+   "repeat": 66,
+   "cut/join text": 31,
+   "pattern": 10,
+   "store": 71,
+   "recall": 14,
+   "map": 74,
+   "recurse": 10
+  }
+ },
+ "MESSY": {
+  "files": [
+   "klein-computer/messy.js"
+  ],
+  "lines": 1937,
+  "ops": {
+   "compare": 381,
+   "bitwise": 14,
+   "accumulate": 53,
+   "choose": 13,
+   "chance": 0,
+   "branch": 963,
+   "repeat": 188,
+   "cut/join text": 61,
+   "pattern": 48,
+   "store": 309,
+   "recall": 157,
+   "map": 36,
+   "recurse": 10
+  }
+ },
+ "AutoNovel": {
+  "files": [
+   "klein-computer/klein-novel-writer.js",
+   "legacy/automatic-novel-writer.js"
+  ],
+  "lines": 1790,
+  "ops": {
+   "compare": 234,
+   "bitwise": 23,
+   "accumulate": 55,
+   "choose": 8,
+   "chance": 0,
+   "branch": 623,
+   "repeat": 122,
+   "cut/join text": 65,
+   "pattern": 43,
+   "store": 214,
+   "recall": 94,
+   "map": 53,
+   "recurse": 21
+  }
+ },
+ "AUTOLING": {
+  "files": [
+   "runtime/autoling.js"
+  ],
+  "lines": 677,
+  "ops": {
+   "compare": 26,
+   "bitwise": 0,
+   "accumulate": 18,
+   "choose": 3,
+   "chance": 0,
+   "branch": 58,
+   "repeat": 37,
+   "cut/join text": 25,
+   "pattern": 38,
+   "store": 49,
+   "recall": 18,
+   "map": 8,
+   "recurse": 1
+  }
+ },
+ "DISEMINER": {
+  "files": [
+   "runtime/diseminer.js",
+   "klein-js/diseminer-engine.js"
+  ],
+  "lines": 1037,
+  "ops": {
+   "compare": 56,
+   "bitwise": 0,
+   "accumulate": 30,
+   "choose": 18,
+   "chance": 1,
+   "branch": 113,
+   "repeat": 66,
+   "cut/join text": 15,
+   "pattern": 15,
+   "store": 63,
+   "recall": 65,
+   "map": 20,
+   "recurse": 2
+  }
+ },
+ "Control of Style": {
+  "files": [
+   "runtime/StyleControlEngine.js"
+  ],
+  "lines": 288,
+  "ops": {
+   "compare": 13,
+   "bitwise": 0,
+   "accumulate": 2,
+   "choose": 13,
+   "chance": 0,
+   "branch": 25,
+   "repeat": 6,
+   "cut/join text": 0,
+   "pattern": 0,
+   "store": 12,
+   "recall": 7,
+   "map": 1,
+   "recurse": 0
+  }
+ },
+ "Paraphraser": {
+  "files": [
+   "runtime/SurfaceTransformEngine.js"
+  ],
+  "lines": 376,
+  "ops": {
+   "compare": 14,
+   "bitwise": 2,
+   "accumulate": 5,
+   "choose": 21,
+   "chance": 0,
+   "branch": 60,
+   "repeat": 5,
+   "cut/join text": 3,
+   "pattern": 4,
+   "store": 53,
+   "recall": 10,
+   "map": 4,
+   "recurse": 0
+  }
+ },
+ "Analogy": {
+  "files": [
+   "runtime/SacralAnalogyEngine.js"
+  ],
+  "lines": 378,
+  "ops": {
+   "compare": 77,
+   "bitwise": 0,
+   "accumulate": 4,
+   "choose": 2,
+   "chance": 0,
+   "branch": 99,
+   "repeat": 8,
+   "cut/join text": 9,
+   "pattern": 0,
+   "store": 63,
+   "recall": 10,
+   "map": 13,
+   "recurse": 0
+  }
+ },
+ "Monte Carlo grammar": {
+  "files": [
+   "legacy/monte-carlo-grammar-engine.js"
+  ],
+  "lines": 530,
+  "ops": {
+   "compare": 20,
+   "bitwise": 0,
+   "accumulate": 14,
+   "choose": 2,
+   "chance": 2,
+   "branch": 40,
+   "repeat": 23,
+   "cut/join text": 4,
+   "pattern": 6,
+   "store": 29,
+   "recall": 17,
+   "map": 15,
+   "recurse": 2
+  }
+ }
+}

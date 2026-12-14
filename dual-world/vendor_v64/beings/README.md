@@ -1,0 +1,1 @@
+Pure-JS being physiology from the user's synthia-v1-integrated slice (ports of one-sim): sleep (Borbely two-process), allostasis (stress load), theory of mind (beliefs), Dunbar social layers. Copied unchanged.

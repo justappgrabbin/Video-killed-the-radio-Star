@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dual Swarm</title>
+<script type="importmap">
+{ "imports": { "acorn": "./node_modules/acorn/dist/acorn.mjs", "acorn-walk": "./node_modules/acorn-walk/dist/walk.mjs" } }
+</script>
+<style>
+  :root { color-scheme: dark; --line:#3a405a; --panel:#1b2031; --accent:#667eea; }
+  body { margin:0; background:#0f1220; color:#e8e8f0; font:14px 'JetBrains Mono', monospace; }
+  main { max-width:560px; margin:0 auto; padding:10px; display:flex; flex-direction:column; gap:10px; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px; }
+  input, textarea, button { font:inherit; color:inherit; background:#13172a; border:1px solid var(--line); border-radius:8px; padding:8px; }
+  textarea { width:100%; box-sizing:border-box; min-height:44px; }
+  input[type=text] { width:100%; box-sizing:border-box; }
+  button { cursor:pointer; }
+  button.go { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:bold; }
+  .row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .step { display:flex; gap:6px; align-items:center; margin:4px 0; }
+  .step .val { opacity:.85; font-size:12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+  .chip { display:inline-block; padding:3px 8px; border:1px solid var(--accent); border-radius:999px; margin:2px; }
+  .big { font-size:28px; }
+  .muted { opacity:.6; font-size:12px; }
+  .gap { color:#ff9e9e; }
+  canvas.px { image-rendering:pixelated; width:160px; height:160px; border:1px solid var(--line); border-radius:8px; }
+  h3 { margin:2px 0 8px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="panel">
+    <h3>Ask the swarm</h3>
+    <input id="req" type="text" placeholder="what do you want? (e.g. make music, a number from this melody, the words)">
+    <p class="muted">Material, one piece per line (text, notes like C4 E4 G4, or JSON):</p>
+    <textarea id="mat"></textarea>
+    <div class="row"><button class="go" id="form">form</button><button id="back">back</button><span id="status" class="muted"></span></div>
+  </div>
+  <div id="formation" class="panel" hidden></div>
+  <div class="panel"><h3>Formations it kept</h3><div id="kept" class="muted">none yet</div></div>
+  <div class="panel"><h3>What it is made of</h3><div id="parts" class="muted"></div></div>
+</main>
+<script type="module">
+import { DualSwarm } from "./formation.mjs";
+import { call } from "./primitives.mjs";
+const $ = id => document.getElementById(id);
+const KEY = "dualswarm.requests";
+let log = []; try { log = JSON.parse(localStorage.getItem(KEY) ?? "[]"); } catch { log = []; }
+let D;
+function rebuild() {                     // the swarm is rebuilt from what was asked of it: same asks -> same formations
+  D = new DualSwarm(); for (const q of log) D.request(q.request, ...q.material);
+  try { localStorage.setItem(KEY, JSON.stringify(log)); } catch {}
+  renderKept(); $("parts").textContent = D.bridged.length + 12 + " primitives with measured ports (" + D.bridged.map(b => b.id).join(", ") + ")";
+}
+const parse = line => { const t = line.trim(); if (!t) return undefined; try { return JSON.parse(t); } catch { return t; } };
+
+// ---------- phenotype: the interface is read off the formation's own graph
+function show(rec) {
+  const box = $("formation"); box.hidden = false; box.innerHTML = "";
+  const h = document.createElement("h3"); h.textContent = `"${rec.request}" -> ${rec.goalType ?? "?"} : ${rec.status}`; box.appendChild(h);
+  for (const l of rec.reading?.learned ?? []) { const n = document.createElement("div"); n.className = "muted";
+    n.textContent = `learned "${l.word}": ${l.roles.join(", ") || "no links yet"}${l.parts.length ? " · made of " + l.parts.join(" + ") : ""}${l.like ? " · like " + l.like : ""}`; box.appendChild(n); }
+  if (!rec.formation) { const g = document.createElement("div"); g.className = "gap"; g.innerHTML = "What is missing:<br>" + rec.missing.map(m => "· " + m).join("<br>"); box.appendChild(g); return; }
+  const f = rec.formation, label = document.createElement("div"); label.className = "muted"; label.textContent = "formed: " + f.label; box.appendChild(label);
+  const vals = {};                                       // one control per external input
+  for (const [id, type] of Object.entries(f.inputs)) {
+    const t = rec.inputs.find(x => x.id === id), row = document.createElement("div"); row.className = "row";
+    const inp = document.createElement("input"); inp.type = "text"; inp.value = typeof t.value === "string" ? t.value : JSON.stringify(t.value);
+    vals[id] = t.value;
+    inp.oninput = () => { vals[id] = typeof t.value === "string" ? inp.value : parse(inp.value); runAll(); };   // form -> function
+    row.append(Object.assign(document.createElement("span"), { textContent: type, className: "muted" }), inp); box.appendChild(row);
+  }
+  const steps = document.createElement("div"); box.appendChild(steps);
+  const out = document.createElement("div"); out.style.marginTop = "8px"; box.appendChild(out);
+  const rows = f.graph.steps.map((s, i) => {             // one button per step: pressing runs the chain up to that step
+    const r = document.createElement("div"); r.className = "step";
+    const b = document.createElement("button"); b.textContent = s.primitive;
+    const v = document.createElement("span"); v.className = "val";
+    b.onclick = () => { const tr = D.trace(f, vals); const x = tr[i]; v.textContent = x?.ok ? JSON.stringify(x.value) : "✗ " + (x?.error ?? "not reached"); render(out, x?.ok ? x.value : undefined, D.typeOf(x?.value)); };
+    r.append(b, v); steps.appendChild(r); return v;
+  });
+  function runAll() {
+    if (!f.graph.steps.length) { render(out, f.value, f.type); return; }
+    const tr = D.trace(f, vals); tr.forEach((x, i) => rows[i].textContent = x.ok ? JSON.stringify(x.value) : "✗ " + x.error);
+    const last = tr.at(-1); render(out, last?.ok ? last.value : undefined, f.type);
+  }
+  const rate = document.createElement("div"); rate.className = "row"; rate.style.marginTop = "8px";
+  for (const [t, r] of [["this works", 1], ["not this", -1]]) { const b = document.createElement("button"); b.textContent = t;
+    b.onclick = () => { D.rate(f, r); $("status").textContent = "felt: " + t + " (changes how it composes next time)"; }; rate.appendChild(b); }
+  box.appendChild(rate);
+  runAll();
+}
+// each output kind shows itself its own way
+function render(el, v, type) {
+  el.innerHTML = "";
+  if (v === undefined) { el.textContent = "—"; return; }
+  if (type === "notes" || type === "note" || type === "score") {
+    const notes = Array.isArray(v) ? v : String(v).split(/\s+/);
+    notes.forEach(n => el.appendChild(Object.assign(document.createElement("span"), { className: "chip", textContent: n })));
+    const play = document.createElement("button"); play.textContent = "play"; play.onclick = () => playNotes(notes); el.appendChild(play);
+  } else if (type === "image") { el.appendChild(pixels(v, x => x));
+  } else if (type === "frames") { const c = pixels(v.map(f => [...f].map(Number)), x => x * 255); el.appendChild(c); animate(c, v);
+  } else if (type === "number") { el.appendChild(Object.assign(document.createElement("div"), { className: "big", textContent: String(v) }));
+  } else if (type === "words") { v.forEach(w => el.appendChild(Object.assign(document.createElement("span"), { className: "chip", textContent: w })));
+  } else el.appendChild(Object.assign(document.createElement("pre"), { textContent: JSON.stringify(v, null, 1).slice(0, 2000) }));
+}
+function pixels(rows, scale) {
+  const c = document.createElement("canvas"); c.className = "px"; c.height = rows.length; c.width = Math.max(...rows.map(r => r.length));
+  const g = c.getContext("2d"); rows.forEach((r, y) => r.forEach((x, i) => { const k = Math.max(0, Math.min(255, scale(x))); g.fillStyle = `rgb(${k},${k},${k})`; g.fillRect(i, y, 1, 1); }));
+  return c;
+}
+function animate(c, frames) {           // each frame is one row of bits, shown in turn
+  const g = c.getContext("2d"); let i = 0; c.height = 1; c.width = frames[0].length; c.style.height = "40px";
+  const tick = () => { if (!c.isConnected) return; [...frames[i % frames.length]].forEach((b, x) => { g.fillStyle = b === "1" ? "#fff" : "#000"; g.fillRect(x, 0, 1, 1); }); i++; setTimeout(tick, 300); }; tick();
+}
+let AC;
+function playNotes(notes) {             // the swarm's own M.Encoder and M.Frequency give the pitch
+  AC ??= new AudioContext(); let t = AC.currentTime;
+  for (const n of notes) { if (!/^[A-G]/.test(n)) { t += 0.3; continue; }
+    const hz = call("M.Frequency", call("M.Encoder", n)), o = AC.createOscillator(), a = AC.createGain();
+    o.frequency.value = hz; a.gain.setValueAtTime(0.2, t); a.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+    o.connect(a).connect(AC.destination); o.start(t); o.stop(t + 0.3); t += 0.3; }
+}
+function renderKept() {
+  const el = $("kept"); el.innerHTML = "";
+  const recs = D.requests.filter(r => r.formation);
+  if (!recs.length) { el.textContent = "none yet"; return; }
+  recs.forEach(r => { const b = document.createElement("button"); b.textContent = r.request + " → " + r.formation.label; b.style.margin = "2px"; b.onclick = () => show(r); el.appendChild(b); });
+}
+$("form").onclick = () => {
+  const request = $("req").value.trim(); if (!request) return;
+  const material = $("mat").value.split("\n").map(parse).filter(x => x !== undefined);
+  $("status").textContent = "forming…";
+  setTimeout(() => { const rec = D.request(request, ...material); log.push({ request, material }); try { localStorage.setItem(KEY, JSON.stringify(log)); } catch {}
+    $("status").textContent = rec.status + " after " + rec.steps + " tries"; show(rec); renderKept(); }, 10);
+};
+$("back").onclick = () => { log.pop(); rebuild(); $("formation").hidden = true; $("status").textContent = "back one request"; };
+rebuild();
+</script>
+</body>
+</html>

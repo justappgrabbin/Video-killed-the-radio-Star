@@ -1,0 +1,2990 @@
+{
+ "at": "2026-11-28T11:39:37.495Z",
+ "files": 65,
+ "items": [
+  {
+   "file": "address.js",
+   "name": "ADDRESS_FIELDS",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "BODIES",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "CENTER",
+   "kind": "object",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "CENTERS",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "DIMENSIONS",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "PARTNERS",
+   "kind": "object",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "TYPES",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "WHEEL",
+   "kind": "list",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "WHEEL_START",
+   "kind": "number",
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,"
+  },
+  {
+   "file": "address.js",
+   "name": "addressOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": []
+  },
+  {
+   "file": "address.js",
+   "name": "arc",
+   "kind": "function",
+   "arity": 2,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": [
+    {
+     "inputs": [
+      "number",
+      "number"
+     ],
+     "output": "number"
+    }
+   ]
+  },
+  {
+   "file": "address.js",
+   "name": "formatAddress",
+   "kind": "function",
+   "arity": 1,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": []
+  },
+  {
+   "file": "address.js",
+   "name": "hdType",
+   "kind": "function",
+   "arity": 1,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": [
+    {
+     "inputs": [
+      "numbers"
+     ],
+     "output": "number"
+    }
+   ]
+  },
+  {
+   "file": "address.js",
+   "name": "matchDepth",
+   "kind": "function",
+   "arity": 2,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": []
+  },
+  {
+   "file": "address.js",
+   "name": "parseAddress",
+   "kind": "function",
+   "arity": 1,
+   "about": "address.js — the exact thirteen-field address and the Human Design connection laws,",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "CONTRACTS",
+   "kind": "object",
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS."
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "LEVELS",
+   "kind": "list",
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS."
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "OPCODES",
+   "kind": "object",
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS."
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "RAMP",
+   "kind": "string",
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS."
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "addressSentence",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "asciiImage",
+   "kind": "function",
+   "arity": 3,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "cross",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "evaluateSwarmBond",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "experiencedVector",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "isHarmonic6",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "isHarmonicBase",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "leadingDimension",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "melody",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "midiToHz",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": [
+    {
+     "inputs": [
+      "number"
+     ],
+     "output": "number"
+    }
+   ]
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "opcodeName",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "pictureTargets",
+   "kind": "function",
+   "arity": 2,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "program",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "words"
+    },
+    {
+     "inputs": [
+      "words"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "seenVector",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "voice",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "bhantugh_ops.js",
+   "name": "why",
+   "kind": "function",
+   "arity": 1,
+   "about": "bhantugh_ops.js — the user's BHANTUGH spec (Nov 20 rewrite) as working operations. Pure JS.",
+   "signatures": []
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "FIELDS",
+   "kind": "list",
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),"
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "budgeted",
+   "kind": "function",
+   "arity": 1,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "signatures": []
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "pdfText",
+   "kind": "function",
+   "arity": 2,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "shelf",
+   "kind": "function",
+   "arity": 0,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "shelve",
+   "kind": "function",
+   "arity": 1,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "splitByGate",
+   "kind": "function",
+   "arity": 1,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "signatures": []
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "stopReadingScans",
+   "kind": "function",
+   "arity": 0,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "bookshelf.js",
+   "name": "teach",
+   "kind": "function",
+   "arity": 3,
+   "about": "bookshelf.js — books read ON THE PHONE (nothing uploaded). Pick PDFs (Android's picker includes Google Drive),",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "chamber.js",
+   "name": "Chamber",
+   "kind": "class",
+   "arity": 0,
+   "about": "chamber.js — a REAL sealed chamber in the browser (replaces the same-page \"sandbox\" in Sovereign Code Memory Space)."
+  },
+  {
+   "file": "charts.js",
+   "name": "BODIES",
+   "kind": "list",
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart."
+  },
+  {
+   "file": "charts.js",
+   "name": "fourCharts",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "charts.js",
+   "name": "lahiri",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "charts.js",
+   "name": "meanNode",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "charts.js",
+   "name": "toUTC",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "charts.js",
+   "name": "tropical",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "charts.js",
+   "name": "trueNode",
+   "kind": "function",
+   "arity": 1,
+   "about": "charts.js — anyone's four charts from their birth data (user, Nov 24): no hard-coded chart.",
+   "signatures": []
+  },
+  {
+   "file": "child.js",
+   "name": "makeChild",
+   "kind": "function",
+   "arity": 1,
+   "about": "child.js — \"build another me\" in the browser (user, Nov 24: cloning must happen in the live swarm, not only from Node).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "computer_world.js",
+   "name": "ComputerWorld",
+   "kind": "class",
+   "arity": 0,
+   "about": "computer_world.js — the Klein computer (the user's klein-computer.zip, Nov 15: messy.js = the full MESSY 1976"
+  },
+  {
+   "file": "dimensions.js",
+   "name": "DIMENSION_RULES",
+   "kind": "object",
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),"
+  },
+  {
+   "file": "dimensions.js",
+   "name": "DIM_NAMES",
+   "kind": "list",
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),"
+  },
+  {
+   "file": "dimensions.js",
+   "name": "ORDERS",
+   "kind": "object",
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),"
+  },
+  {
+   "file": "dimensions.js",
+   "name": "layers",
+   "kind": "function",
+   "arity": 1,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "dimensions.js",
+   "name": "maskAt",
+   "kind": "function",
+   "arity": 2,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "dimensions.js",
+   "name": "orderFor",
+   "kind": "function",
+   "arity": 1,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "dimensions.js",
+   "name": "positionIn",
+   "kind": "function",
+   "arity": 2,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "dimensions.js",
+   "name": "readLines",
+   "kind": "function",
+   "arity": 2,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "dimensions.js",
+   "name": "relationsIn",
+   "kind": "function",
+   "arity": 2,
+   "about": "dimensions.js — the swarm five dimensions deep. Each dimension has its own ORDER (which I Ching),",
+   "signatures": []
+  },
+  {
+   "file": "encoding.js",
+   "name": "decode",
+   "kind": "function",
+   "arity": 1,
+   "about": "encoding.js — BHANTUGH: the eight-layer lowest-level address of every character.",
+   "signatures": []
+  },
+  {
+   "file": "encoding.js",
+   "name": "encodeChar",
+   "kind": "function",
+   "arity": 2,
+   "about": "encoding.js — BHANTUGH: the eight-layer lowest-level address of every character.",
+   "signatures": []
+  },
+  {
+   "file": "encoding.js",
+   "name": "encodeText",
+   "kind": "function",
+   "arity": 1,
+   "about": "encoding.js — BHANTUGH: the eight-layer lowest-level address of every character.",
+   "signatures": []
+  },
+  {
+   "file": "encoding.js",
+   "name": "sha256Hex",
+   "kind": "function",
+   "arity": 1,
+   "about": "encoding.js — BHANTUGH: the eight-layer lowest-level address of every character.",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "text"
+    },
+    {
+     "inputs": [
+      "numbers"
+     ],
+     "output": "text"
+    },
+    {
+     "inputs": [
+      "words"
+     ],
+     "output": "text"
+    }
+   ]
+  },
+  {
+   "file": "experience.js",
+   "name": "Experience",
+   "kind": "class",
+   "arity": 0,
+   "about": "experience.js — the swarm remembers what it has been. Every formation is recorded so it can later"
+  },
+  {
+   "file": "experience.js",
+   "name": "packFormation",
+   "kind": "function",
+   "arity": 1,
+   "about": "experience.js — the swarm remembers what it has been. Every formation is recorded so it can later",
+   "signatures": []
+  },
+  {
+   "file": "experience.js",
+   "name": "piece",
+   "kind": "function",
+   "arity": 3,
+   "about": "experience.js — the swarm remembers what it has been. Every formation is recorded so it can later",
+   "signatures": []
+  },
+  {
+   "file": "experience.js",
+   "name": "unpackFormation",
+   "kind": "function",
+   "arity": 1,
+   "about": "experience.js — the swarm remembers what it has been. Every formation is recorded so it can later",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "CONFIG",
+   "kind": "object",
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first."
+  },
+  {
+   "file": "expression.js",
+   "name": "colorFromSound",
+   "kind": "function",
+   "arity": 1,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "express",
+   "kind": "function",
+   "arity": 2,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "hslToRgb",
+   "kind": "function",
+   "arity": 1,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "lerpColor",
+   "kind": "function",
+   "arity": 3,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "radialGeometry",
+   "kind": "function",
+   "arity": 1,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "expression.js",
+   "name": "sound",
+   "kind": "function",
+   "arity": 2,
+   "about": "expression.js — sound -> color -> geometry, all from ONE state, sound first.",
+   "signatures": []
+  },
+  {
+   "file": "faces.js",
+   "name": "EARN_RATE",
+   "kind": "number",
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's"
+  },
+  {
+   "file": "faces.js",
+   "name": "EARN_TRIES",
+   "kind": "number",
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's"
+  },
+  {
+   "file": "faces.js",
+   "name": "Faces",
+   "kind": "class",
+   "arity": 2,
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's"
+  },
+  {
+   "file": "faces.js",
+   "name": "argsFor",
+   "kind": "function",
+   "arity": 2,
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's",
+   "signatures": []
+  },
+  {
+   "file": "faces.js",
+   "name": "bodyOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's",
+   "signatures": []
+  },
+  {
+   "file": "faces.js",
+   "name": "kindOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's",
+   "signatures": []
+  },
+  {
+   "file": "faces.js",
+   "name": "loadFaces",
+   "kind": "function",
+   "arity": 0,
+   "about": "faces.js — the harvested functions (faces_functions.json, 492 self-contained functions pulled out of the user's",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "finish.js",
+   "name": "finishApp",
+   "kind": "function",
+   "arity": 2,
+   "about": "finish.js — the live swarm finishes a dropped app (browser; selfhost.js does the same for its own folder in Node).",
+   "signatures": []
+  },
+  {
+   "file": "finish.js",
+   "name": "needsOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "finish.js — the live swarm finishes a dropped app (browser; selfhost.js does the same for its own folder in Node).",
+   "signatures": []
+  },
+  {
+   "file": "formation.js",
+   "name": "FormationMemory",
+   "kind": "class",
+   "arity": 0,
+   "about": "formation.js — the swarm reads its own shape from the inside (Badalov 2026, UMD MS thesis,"
+  },
+  {
+   "file": "formation.js",
+   "name": "features",
+   "kind": "function",
+   "arity": 2,
+   "about": "formation.js — the swarm reads its own shape from the inside (Badalov 2026, UMD MS thesis,",
+   "signatures": []
+  },
+  {
+   "file": "formation.js",
+   "name": "gossip",
+   "kind": "function",
+   "arity": 3,
+   "about": "formation.js — the swarm reads its own shape from the inside (Badalov 2026, UMD MS thesis,",
+   "signatures": []
+  },
+  {
+   "file": "formation.js",
+   "name": "readFormation",
+   "kind": "function",
+   "arity": 2,
+   "about": "formation.js — the swarm reads its own shape from the inside (Badalov 2026, UMD MS thesis,",
+   "signatures": []
+  },
+  {
+   "file": "formation_motion.js",
+   "name": "Formation",
+   "kind": "class",
+   "arity": 0,
+   "about": "formation.js — formations that can be members of bigger formations (recursive, multiscale)."
+  },
+  {
+   "file": "formation_motion.js",
+   "name": "arrive",
+   "kind": "function",
+   "arity": 1,
+   "about": "formation.js — formations that can be members of bigger formations (recursive, multiscale).",
+   "signatures": []
+  },
+  {
+   "file": "formation_motion.js",
+   "name": "patterns",
+   "kind": "object",
+   "about": "formation.js — formations that can be members of bigger formations (recursive, multiscale)."
+  },
+  {
+   "file": "formation_motion.js",
+   "name": "softRole",
+   "kind": "function",
+   "arity": 3,
+   "about": "formation.js — formations that can be members of bigger formations (recursive, multiscale).",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "CONFIRMED_ORDERS",
+   "kind": "list",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "DEPTH",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "DIMENSION_CIRCLE",
+   "kind": "list",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "DIM_DIRECTION",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "DIM_VECTOR",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "OPERATORS",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "ORDER_BY_LEADER",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "ORDER_BY_LEADER_CIRCLE_UNUSED",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "ORDER_BY_LEADER_V1",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "PARTS",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "PARTS_BY_DIMENSION",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "QUALITY_ORDER",
+   "kind": "list",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "READ_PATTERN",
+   "kind": "object",
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):"
+  },
+  {
+   "file": "fourfold.js",
+   "name": "calibrate",
+   "kind": "function",
+   "arity": 2,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "carriedSections",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "circleFrom",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "colorOfWords",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "deriveOrder",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "fineArcsec",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "fineFromCell",
+   "kind": "function",
+   "arity": 4,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "fourfold",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "motionOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "nextInCircle",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "orbWeight",
+   "kind": "function",
+   "arity": 3,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "part",
+   "kind": "function",
+   "arity": 2,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "qualitiesByDimension",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "qualitiesOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "qualitiesOfState",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "readThrough",
+   "kind": "function",
+   "arity": 6,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "readThroughOrb",
+   "kind": "function",
+   "arity": 6,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "stateOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fourfold.js",
+   "name": "wordsIn",
+   "kind": "function",
+   "arity": 2,
+   "about": "fourfold.js — the four parts of the address ARE the four dimensions (user, Nov 20):",
+   "signatures": []
+  },
+  {
+   "file": "fpgrowth.js",
+   "name": "fpGrowth",
+   "kind": "function",
+   "arity": 1,
+   "about": "fpgrowth.js — finds what keeps showing up together, and rules \"when these are present, that usually helps\".",
+   "signatures": [
+    {
+     "inputs": [
+      "words"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "fpgrowth.js",
+   "name": "rules",
+   "kind": "function",
+   "arity": 1,
+   "about": "fpgrowth.js — finds what keeps showing up together, and rules \"when these are present, that usually helps\".",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "CORES",
+   "kind": "list",
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged)."
+  },
+  {
+   "file": "function_side.js",
+   "name": "KINDS",
+   "kind": "object",
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged)."
+  },
+  {
+   "file": "function_side.js",
+   "name": "PAIRING",
+   "kind": "list",
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged)."
+  },
+  {
+   "file": "function_side.js",
+   "name": "abilityOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "coreGate",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "coreLines",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "formationLines",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "kindOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "pairToolsWithCores",
+   "kind": "function",
+   "arity": 0,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "promise",
+   "kind": "function",
+   "arity": 2,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "runAbility",
+   "kind": "function",
+   "arity": 1,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "function_side.js",
+   "name": "runToolOp",
+   "kind": "function",
+   "arity": 2,
+   "about": "function_side.js — the swarm's FUNCTION side runs the user's 16 Klein tools (vendor/pure-synthia, unchanged).",
+   "signatures": []
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "LINE_MODES",
+   "kind": "object",
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25)."
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "TRIGRAMS",
+   "kind": "object",
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25)."
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "gateFunction",
+   "kind": "function",
+   "arity": 1,
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "lineExpression",
+   "kind": "function",
+   "arity": 1,
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "loadGateEngine",
+   "kind": "function",
+   "arity": 0,
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "readUnit",
+   "kind": "function",
+   "arity": 1,
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "gate_engine.js",
+   "name": "setGateEngineData",
+   "kind": "function",
+   "arity": 2,
+   "about": "gate_engine.js — what each piece DOES, and how that doing is expressed (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "glb.js",
+   "name": "parseGLB",
+   "kind": "function",
+   "arity": 1,
+   "about": "glb.js — read a .glb model and sample points on its surface (port of morphing-particle-swarm's _sampleSurface,",
+   "signatures": []
+  },
+  {
+   "file": "glb.js",
+   "name": "project",
+   "kind": "function",
+   "arity": 1,
+   "about": "glb.js — read a .glb model and sample points on its surface (port of morphing-particle-swarm's _sampleSurface,",
+   "signatures": []
+  },
+  {
+   "file": "glb.js",
+   "name": "sampleSurface",
+   "kind": "function",
+   "arity": 2,
+   "about": "glb.js — read a .glb model and sample points on its surface (port of morphing-particle-swarm's _sampleSurface,",
+   "signatures": []
+  },
+  {
+   "file": "grammar.js",
+   "name": "OPERATORS",
+   "kind": "list",
+   "about": "grammar.js — the Unified Syntax Field (Celestial's core grammar). Punctuation is not decoration: every mark is an"
+  },
+  {
+   "file": "grammar.js",
+   "name": "TRIAD",
+   "kind": "object",
+   "about": "grammar.js — the Unified Syntax Field (Celestial's core grammar). Punctuation is not decoration: every mark is an"
+  },
+  {
+   "file": "grammar.js",
+   "name": "fromWords",
+   "kind": "function",
+   "arity": 1,
+   "about": "grammar.js — the Unified Syntax Field (Celestial's core grammar). Punctuation is not decoration: every mark is an",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "text"
+    }
+   ]
+  },
+  {
+   "file": "grammar.js",
+   "name": "run",
+   "kind": "function",
+   "arity": 1,
+   "about": "grammar.js — the Unified Syntax Field (Celestial's core grammar). Punctuation is not decoration: every mark is an",
+   "signatures": []
+  },
+  {
+   "file": "grammar.js",
+   "name": "tokenize",
+   "kind": "function",
+   "arity": 1,
+   "about": "grammar.js — the Unified Syntax Field (Celestial's core grammar). Punctuation is not decoration: every mark is an",
+   "signatures": [
+    {
+     "inputs": [
+      "number"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "grow.js",
+   "name": "growTick",
+   "kind": "function",
+   "arity": 1,
+   "about": "grow.js — the picture grows from what has already settled (parallel of Verma, Tzes & Ferrante, \"Distributed Swarm",
+   "signatures": []
+  },
+  {
+   "file": "grow.js",
+   "name": "startGrow",
+   "kind": "function",
+   "arity": 2,
+   "about": "grow.js — the picture grows from what has already settled (parallel of Verma, Tzes & Ferrante, \"Distributed Swarm",
+   "signatures": []
+  },
+  {
+   "file": "health.js",
+   "name": "compareHealth",
+   "kind": "function",
+   "arity": 2,
+   "about": "health.js — the swarm's PAIN SIGNAL. A condition, not a fixer: it never says what to build, only where a place hurts",
+   "signatures": []
+  },
+  {
+   "file": "health.js",
+   "name": "readHealth",
+   "kind": "function",
+   "arity": 1,
+   "about": "health.js — the swarm's PAIN SIGNAL. A condition, not a fixer: it never says what to build, only where a place hurts",
+   "signatures": []
+  },
+  {
+   "file": "hexagram.js",
+   "name": "TRIGRAMS",
+   "kind": "list",
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines."
+  },
+  {
+   "file": "hexagram.js",
+   "name": "changeLine",
+   "kind": "function",
+   "arity": 2,
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines.",
+   "signatures": []
+  },
+  {
+   "file": "hexagram.js",
+   "name": "changingLines",
+   "kind": "function",
+   "arity": 2,
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines.",
+   "signatures": []
+  },
+  {
+   "file": "hexagram.js",
+   "name": "describe",
+   "kind": "function",
+   "arity": 1,
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines.",
+   "signatures": []
+  },
+  {
+   "file": "hexagram.js",
+   "name": "fromByte",
+   "kind": "function",
+   "arity": 1,
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines.",
+   "signatures": []
+  },
+  {
+   "file": "hexagram.js",
+   "name": "projectCodePoint",
+   "kind": "function",
+   "arity": 1,
+   "about": "hexagram.js — six-bit extraction, trigrams, changing lines.",
+   "signatures": []
+  },
+  {
+   "file": "hosts.js",
+   "name": "appHost",
+   "kind": "function",
+   "arity": 1,
+   "about": "hosts.js — two kinds of host, written the way a HOST would describe itself to the organism. These are not the organism.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "hosts.js",
+   "name": "softwareHost",
+   "kind": "function",
+   "arity": 1,
+   "about": "hosts.js — two kinds of host, written the way a HOST would describe itself to the organism. These are not the organism.",
+   "signatures": []
+  },
+  {
+   "file": "hosts.js",
+   "name": "worldHost",
+   "kind": "function",
+   "arity": 2,
+   "about": "hosts.js — two kinds of host, written the way a HOST would describe itself to the organism. These are not the organism.",
+   "signatures": []
+  },
+  {
+   "file": "hostworld.js",
+   "name": "World",
+   "kind": "class",
+   "arity": 0,
+   "about": "hostworld.js — a small HOST simulation for testing morphogenesis. It knows nothing about the swarm."
+  },
+  {
+   "file": "jobs.js",
+   "name": "JOB_OPCODES",
+   "kind": "object",
+   "about": "jobs.js — the swarm works out what it has to do; the tools are qualities its units already carry."
+  },
+  {
+   "file": "jobs.js",
+   "name": "JobWave",
+   "kind": "class",
+   "arity": 2,
+   "about": "jobs.js — the swarm works out what it has to do; the tools are qualities its units already carry."
+  },
+  {
+   "file": "jobs.js",
+   "name": "affinity",
+   "kind": "function",
+   "arity": 2,
+   "about": "jobs.js — the swarm works out what it has to do; the tools are qualities its units already carry.",
+   "signatures": []
+  },
+  {
+   "file": "jobs.js",
+   "name": "answerOrder",
+   "kind": "function",
+   "arity": 2,
+   "about": "jobs.js — the swarm works out what it has to do; the tools are qualities its units already carry.",
+   "signatures": []
+  },
+  {
+   "file": "jobs.js",
+   "name": "readJob",
+   "kind": "function",
+   "arity": 2,
+   "about": "jobs.js — the swarm works out what it has to do; the tools are qualities its units already carry.",
+   "signatures": []
+  },
+  {
+   "file": "kernel_bridge.js",
+   "name": "KernelBridge",
+   "kind": "class",
+   "arity": 1,
+   "about": "kernel_bridge.js — the v63 kernel running ON the live swarm's own units (not a second swarm)."
+  },
+  {
+   "file": "kingwen.js",
+   "name": "KW_MASK",
+   "kind": "list",
+   "about": "kingwen.js — verified King Wen <-> 6-bit line mask lookup."
+  },
+  {
+   "file": "kingwen.js",
+   "name": "hexagramCodePoint",
+   "kind": "function",
+   "arity": 1,
+   "about": "kingwen.js — verified King Wen <-> 6-bit line mask lookup.",
+   "signatures": []
+  },
+  {
+   "file": "kingwen.js",
+   "name": "hexagramGlyph",
+   "kind": "function",
+   "arity": 1,
+   "about": "kingwen.js — verified King Wen <-> 6-bit line mask lookup.",
+   "signatures": []
+  },
+  {
+   "file": "kingwen.js",
+   "name": "kingWenFromMask",
+   "kind": "function",
+   "arity": 1,
+   "about": "kingwen.js — verified King Wen <-> 6-bit line mask lookup.",
+   "signatures": []
+  },
+  {
+   "file": "kingwen.js",
+   "name": "maskFromKingWen",
+   "kind": "function",
+   "arity": 1,
+   "about": "kingwen.js — verified King Wen <-> 6-bit line mask lookup.",
+   "signatures": []
+  },
+  {
+   "file": "klein_bridge.js",
+   "name": "SwarmKlein",
+   "kind": "class",
+   "arity": 0,
+   "about": "klein_bridge.js — the swarm and the Klein Mesh Game Engine (v5.1, user's) working as one."
+  },
+  {
+   "file": "klein_bridge.js",
+   "name": "partKind",
+   "kind": "function",
+   "arity": 3,
+   "about": "klein_bridge.js — the swarm and the Klein Mesh Game Engine (v5.1, user's) working as one.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "ACTIONS",
+   "kind": "list",
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space."
+  },
+  {
+   "file": "klein_local.js",
+   "name": "LOCAL",
+   "kind": "object",
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space."
+  },
+  {
+   "file": "klein_local.js",
+   "name": "SPACE_DEFAULT_LEADER",
+   "kind": "string",
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space."
+  },
+  {
+   "file": "klein_local.js",
+   "name": "SPLIT",
+   "kind": "object",
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space."
+  },
+  {
+   "file": "klein_local.js",
+   "name": "applyCultures",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "ato",
+   "kind": "function",
+   "arity": 3,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "canLeadTo",
+   "kind": "function",
+   "arity": 3,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "changeLine",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "consensus",
+   "kind": "function",
+   "arity": 3,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "cultureOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "expect",
+   "kind": "function",
+   "arity": 4,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "exportCultures",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "gossip",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "grow",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "identityKey",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "instinct",
+   "kind": "function",
+   "arity": 3,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "leadsTo",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "linesOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "live",
+   "kind": "function",
+   "arity": 4,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "notParticles",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "particlesPerHexagram",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "sharedWidth",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "splitFor",
+   "kind": "function",
+   "arity": 1,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "splitLines",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "klein_local.js",
+   "name": "touchLocal",
+   "kind": "function",
+   "arity": 2,
+   "about": "klein_local.js — Klein computation INSIDE each unit. No central controller, no state space.",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "BASE_DIM",
+   "kind": "list",
+   "about": "lexicon.js — the words, and the sentence engine from the user's"
+  },
+  {
+   "file": "lexicon.js",
+   "name": "CHAINS",
+   "kind": "object",
+   "about": "lexicon.js — the words, and the sentence engine from the user's"
+  },
+  {
+   "file": "lexicon.js",
+   "name": "LEX",
+   "kind": "object",
+   "about": "lexicon.js — the words, and the sentence engine from the user's"
+  },
+  {
+   "file": "lexicon.js",
+   "name": "anchorIn",
+   "kind": "function",
+   "arity": 2,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "linePosition",
+   "kind": "function",
+   "arity": 2,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "ruleO",
+   "kind": "function",
+   "arity": 3,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "sentence",
+   "kind": "function",
+   "arity": 1,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "sentencesFor",
+   "kind": "function",
+   "arity": 1,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lexicon.js",
+   "name": "trajectory",
+   "kind": "function",
+   "arity": 4,
+   "about": "lexicon.js — the words, and the sentence engine from the user's",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "LIFE",
+   "kind": "object",
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js."
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "cloneModule",
+   "kind": "function",
+   "arity": 3,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "discover",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "experiment",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "learnedOps",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "lifecycle",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "observe",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "passes",
+   "kind": "function",
+   "arity": 2,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "runCircuit",
+   "kind": "function",
+   "arity": 2,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "runHost",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "lifecycle.js",
+   "name": "signature",
+   "kind": "function",
+   "arity": 1,
+   "about": "EARLIER ATTEMPT (kept, not the organism): a side pipeline with its own search. Superseded by morphogenesis.js, which runs the same cycle on the organism's own builder. runHost/observe/discover here are still used by hosts.js.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "LivingSwarm",
+   "kind": "class",
+   "arity": 0,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training."
+  },
+  {
+   "file": "living.js",
+   "name": "PRIMARIES",
+   "kind": "list",
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training."
+  },
+  {
+   "file": "living.js",
+   "name": "SECTIONS",
+   "kind": "object",
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training."
+  },
+  {
+   "file": "living.js",
+   "name": "SECTION_ORDER",
+   "kind": "object",
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training."
+  },
+  {
+   "file": "living.js",
+   "name": "SETTINGS",
+   "kind": "object",
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training."
+  },
+  {
+   "file": "living.js",
+   "name": "bitsOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "bond",
+   "kind": "function",
+   "arity": 2,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "combine",
+   "kind": "function",
+   "arity": 2,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "gematria",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "linkGlyph",
+   "kind": "function",
+   "arity": 2,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "opcodeOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "sectionsOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "shapeOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "living.js",
+   "name": "soundOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "living.js — the swarm as living units. Pure JavaScript, no model, no training.",
+   "signatures": []
+  },
+  {
+   "file": "maps.js",
+   "name": "LEVEL_OF_MAP",
+   "kind": "object",
+   "about": "maps.js — each level has its own colour schema (user, Nov 22). The same red/green/blue numbers mean different"
+  },
+  {
+   "file": "maps.js",
+   "name": "classifyMap",
+   "kind": "function",
+   "arity": 1,
+   "about": "maps.js — each level has its own colour schema (user, Nov 22). The same red/green/blue numbers mean different",
+   "signatures": []
+  },
+  {
+   "file": "maps.js",
+   "name": "combineMaps",
+   "kind": "function",
+   "arity": 3,
+   "about": "maps.js — each level has its own colour schema (user, Nov 22). The same red/green/blue numbers mean different",
+   "signatures": []
+  },
+  {
+   "file": "mesh.js",
+   "name": "createMesh",
+   "kind": "function",
+   "arity": 0,
+   "about": "mesh.js — shares what swarms learn between every copy that is running: other tabs, other apps on the same page or",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "messy_world.js",
+   "name": "MessyWorld",
+   "kind": "class",
+   "arity": 0,
+   "about": "messy_world.js — MESSY as the world the swarm lives in (layer 1: pure JS, no neural)."
+  },
+  {
+   "file": "morph.js",
+   "name": "PRIMITIVES",
+   "kind": "object",
+   "about": "EARLIER ATTEMPT (kept, not the organism): its own behaviour search. Superseded by morphogenesis.js; UnitSystem/trial here are used by hosts.js as the world's executable descendant."
+  },
+  {
+   "file": "morph.js",
+   "name": "UnitSystem",
+   "kind": "class",
+   "arity": 2,
+   "about": "EARLIER ATTEMPT (kept, not the organism): its own behaviour search. Superseded by morphogenesis.js; UnitSystem/trial here are used by hosts.js as the world's executable descendant."
+  },
+  {
+   "file": "morph.js",
+   "name": "behaviours",
+   "kind": "function",
+   "arity": 0,
+   "about": "EARLIER ATTEMPT (kept, not the organism): its own behaviour search. Superseded by morphogenesis.js; UnitSystem/trial here are used by hosts.js as the world's executable descendant.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "morph.js",
+   "name": "morphInto",
+   "kind": "function",
+   "arity": 2,
+   "about": "EARLIER ATTEMPT (kept, not the organism): its own behaviour search. Superseded by morphogenesis.js; UnitSystem/trial here are used by hosts.js as the world's executable descendant.",
+   "signatures": []
+  },
+  {
+   "file": "morph.js",
+   "name": "trial",
+   "kind": "function",
+   "arity": 3,
+   "about": "EARLIER ATTEMPT (kept, not the organism): its own behaviour search. Superseded by morphogenesis.js; UnitSystem/trial here are used by hosts.js as the world's executable descendant.",
+   "signatures": []
+  },
+  {
+   "file": "morphmatter.js",
+   "name": "bistable",
+   "kind": "function",
+   "arity": 2,
+   "about": "morphmatter.js — two physical primitives for the swarm's BODY side of morphing. Local rules only; no unit computes a plan.",
+   "signatures": []
+  },
+  {
+   "file": "morphmatter.js",
+   "name": "dispersion",
+   "kind": "function",
+   "arity": 1,
+   "about": "morphmatter.js — two physical primitives for the swarm's BODY side of morphing. Local rules only; no unit computes a plan.",
+   "signatures": []
+  },
+  {
+   "file": "morphmatter.js",
+   "name": "energy",
+   "kind": "function",
+   "arity": 2,
+   "about": "morphmatter.js — two physical primitives for the swarm's BODY side of morphing. Local rules only; no unit computes a plan.",
+   "signatures": []
+  },
+  {
+   "file": "morphmatter.js",
+   "name": "gather",
+   "kind": "function",
+   "arity": 1,
+   "about": "morphmatter.js — two physical primitives for the swarm's BODY side of morphing. Local rules only; no unit computes a plan.",
+   "signatures": []
+  },
+  {
+   "file": "morphogenesis.js",
+   "name": "enter",
+   "kind": "function",
+   "arity": 2,
+   "about": "morphogenesis.js — ONE developmental cycle for the organism (user's assignment, Nov 22):",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "morphogenesis.js",
+   "name": "morphBuilder",
+   "kind": "function",
+   "arity": 1,
+   "about": "morphogenesis.js — ONE developmental cycle for the organism (user's assignment, Nov 22):",
+   "signatures": []
+  },
+  {
+   "file": "needs.js",
+   "name": "CAN_ANSWER",
+   "kind": "object",
+   "about": "needs.js — tools run only when something needs them (user, Nov 22)."
+  },
+  {
+   "file": "needs.js",
+   "name": "Needs",
+   "kind": "class",
+   "arity": 1,
+   "about": "needs.js — tools run only when something needs them (user, Nov 22)."
+  },
+  {
+   "file": "needs.js",
+   "name": "act",
+   "kind": "function",
+   "arity": 2,
+   "about": "needs.js — tools run only when something needs them (user, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "needs.js",
+   "name": "formationsNow",
+   "kind": "function",
+   "arity": 1,
+   "about": "needs.js — tools run only when something needs them (user, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "opp.js",
+   "name": "crossOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "opp.js — Orientation · Position · Perception per unit; the whole swarm's Proportion of Perspective (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "opp.js",
+   "name": "oppOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "opp.js — Orientation · Position · Perception per unit; the whole swarm's Proportion of Perspective (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "opp.js",
+   "name": "popOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "opp.js — Orientation · Position · Perception per unit; the whole swarm's Proportion of Perspective (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "opp.js",
+   "name": "readPOP",
+   "kind": "function",
+   "arity": 2,
+   "about": "opp.js — Orientation · Position · Perception per unit; the whole swarm's Proportion of Perspective (user, Nov 25).",
+   "signatures": []
+  },
+  {
+   "file": "organism.js",
+   "name": "ACTIONS",
+   "kind": "list",
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,"
+  },
+  {
+   "file": "organism.js",
+   "name": "DIM_OF_FEATURE",
+   "kind": "object",
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,"
+  },
+  {
+   "file": "organism.js",
+   "name": "Organism",
+   "kind": "class",
+   "arity": 1,
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,"
+  },
+  {
+   "file": "organism.js",
+   "name": "createAgent",
+   "kind": "function",
+   "arity": 4,
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,",
+   "signatures": []
+  },
+  {
+   "file": "organism.js",
+   "name": "interpolate",
+   "kind": "function",
+   "arity": 2,
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,",
+   "signatures": []
+  },
+  {
+   "file": "organism.js",
+   "name": "registerFor",
+   "kind": "function",
+   "arity": 1,
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,",
+   "signatures": []
+  },
+  {
+   "file": "organism.js",
+   "name": "relate",
+   "kind": "function",
+   "arity": 2,
+   "about": "organism.js — ONE self-organizing relational swarm. Agents keep identity, position, context,",
+   "signatures": []
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "DEFAULT_OPERATION",
+   "kind": "object",
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "OPERATORS",
+   "kind": "list",
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "OPERATOR_BY_LEADER",
+   "kind": "object",
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "OrganismSwarm",
+   "kind": "class",
+   "arity": 1,
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "TYPE_OF_DIMENSION",
+   "kind": "object",
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "loadRecognizer",
+   "kind": "function",
+   "arity": 1,
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "organism_swarm.js",
+   "name": "placementOf",
+   "kind": "function",
+   "arity": 0,
+   "about": "organism_swarm.js — ONE swarm assembled from the user's pieces (Nov 22 2026). The particles are v26's LivingSwarm units;",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "ask",
+   "kind": "function",
+   "arity": 4,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "placememory.js",
+   "name": "familiarity",
+   "kind": "function",
+   "arity": 2,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "fingerprint",
+   "kind": "function",
+   "arity": 1,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "fromJSON",
+   "kind": "function",
+   "arity": 1,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "newMemory",
+   "kind": "function",
+   "arity": 0,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "recall",
+   "kind": "function",
+   "arity": 2,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "remember",
+   "kind": "function",
+   "arity": 3,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "similarity",
+   "kind": "function",
+   "arity": 2,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "placememory.js",
+   "name": "tinyLlamaTeacher",
+   "kind": "function",
+   "arity": 0,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "placememory.js",
+   "name": "toJSON",
+   "kind": "function",
+   "arity": 1,
+   "about": "placememory.js — the swarm's memory of PLACES it has been, and what it BECAME there.",
+   "signatures": []
+  },
+  {
+   "file": "qlearn.js",
+   "name": "QTable",
+   "kind": "class",
+   "arity": 0,
+   "about": "qlearn.js — learning from consequences, no neural net. Pure-JS port of the core of chen0040/java-reinforcement-learning"
+  },
+  {
+   "file": "reading.js",
+   "name": "READ",
+   "kind": "object",
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant"
+  },
+  {
+   "file": "reading.js",
+   "name": "frameOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "signatures": []
+  },
+  {
+   "file": "reading.js",
+   "name": "gossipGrammar",
+   "kind": "function",
+   "arity": 1,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "signatures": []
+  },
+  {
+   "file": "reading.js",
+   "name": "patternOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "signatures": []
+  },
+  {
+   "file": "reading.js",
+   "name": "readFile",
+   "kind": "function",
+   "arity": 2,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "reading.js",
+   "name": "tokens",
+   "kind": "function",
+   "arity": 1,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "signatures": []
+  },
+  {
+   "file": "reading.js",
+   "name": "whoCanSay",
+   "kind": "function",
+   "arity": 2,
+   "about": "reading.js — every unit reads with its own AUTOLING (Klein 1968: learn a language's rules by asking an informant",
+   "signatures": []
+  },
+  {
+   "file": "relational.js",
+   "name": "BOND_MODE",
+   "kind": "object",
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22)."
+  },
+  {
+   "file": "relational.js",
+   "name": "CAPABILITY_BY_DIMENSION",
+   "kind": "object",
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22)."
+  },
+  {
+   "file": "relational.js",
+   "name": "chainNand",
+   "kind": "function",
+   "arity": 1,
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "relational.js",
+   "name": "computeOnBond",
+   "kind": "function",
+   "arity": 2,
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "relational.js",
+   "name": "openedBy",
+   "kind": "function",
+   "arity": 4,
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "relational.js",
+   "name": "partsOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "relational.js — computation on the bond, not only attraction (user spec, Nov 22).",
+   "signatures": []
+  },
+  {
+   "file": "repo_abilities.js",
+   "name": "adopt",
+   "kind": "function",
+   "arity": 2,
+   "about": "repo_abilities.js — new abilities from a GitHub repository, tried ONLY in the sealed chamber (chamber.js).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "repo_abilities.js",
+   "name": "harvest",
+   "kind": "function",
+   "arity": 1,
+   "about": "repo_abilities.js — new abilities from a GitHub repository, tried ONLY in the sealed chamber (chamber.js).",
+   "signatures": []
+  },
+  {
+   "file": "repo_abilities.js",
+   "name": "repoFiles",
+   "kind": "function",
+   "arity": 1,
+   "about": "repo_abilities.js — new abilities from a GitHub repository, tried ONLY in the sealed chamber (chamber.js).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "repo_abilities.js",
+   "name": "strip",
+   "kind": "function",
+   "arity": 1,
+   "about": "repo_abilities.js — new abilities from a GitHub repository, tried ONLY in the sealed chamber (chamber.js).",
+   "signatures": []
+  },
+  {
+   "file": "reproduce.js",
+   "name": "chooseLook",
+   "kind": "function",
+   "arity": 1,
+   "about": "reproduce.js — the \"build another you\" request (pure: plans the child; reproduce_node.mjs writes it to disk).",
+   "signatures": []
+  },
+  {
+   "file": "reproduce.js",
+   "name": "contrast",
+   "kind": "function",
+   "arity": 2,
+   "about": "reproduce.js — the \"build another you\" request (pure: plans the child; reproduce_node.mjs writes it to disk).",
+   "signatures": []
+  },
+  {
+   "file": "reproduce.js",
+   "name": "lookCSS",
+   "kind": "function",
+   "arity": 1,
+   "about": "reproduce.js — the \"build another you\" request (pure: plans the child; reproduce_node.mjs writes it to disk).",
+   "signatures": []
+  },
+  {
+   "file": "reproduce.js",
+   "name": "planChild",
+   "kind": "function",
+   "arity": 1,
+   "about": "reproduce.js — the \"build another you\" request (pure: plans the child; reproduce_node.mjs writes it to disk).",
+   "signatures": []
+  },
+  {
+   "file": "reproduce_node.mjs",
+   "name": "buildAnother",
+   "kind": "function",
+   "arity": 0,
+   "about": "reproduce_node.mjs — writes the child the request planned: a copy of the lean swarm + its genome + its look.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "Corpus",
+   "kind": "class",
+   "arity": 0,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed"
+  },
+  {
+   "file": "research.js",
+   "name": "arxiv",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "getText",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "githubRepos",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "lookUp",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "parseArxiv",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "research.js",
+   "name": "pubmed",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "research.js",
+   "name": "words",
+   "kind": "function",
+   "arity": 1,
+   "about": "research.js — the swarm looks things up. Ported from the user's Synthia Research Mesh (arXiv Atom API, PubMed",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "PRIORITY",
+   "kind": "object",
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:"
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "baseReach",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "canTouch",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "canTouchNeighbours",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "channelBehaviour",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "colourRelation",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "connectionsOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "contact",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "lineFacing",
+   "kind": "function",
+   "arity": 1,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "lineHarmony",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "loadRules",
+   "kind": "function",
+   "arity": 0,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "reachesOutside",
+   "kind": "function",
+   "arity": 1,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "roleOf",
+   "kind": "function",
+   "arity": 2,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "rules",
+   "kind": "function",
+   "arity": 0,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "toneFamily",
+   "kind": "function",
+   "arity": 1,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "transferred",
+   "kind": "function",
+   "arity": 1,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": [
+    {
+     "inputs": [
+      "number"
+     ],
+     "output": "number"
+    }
+   ]
+  },
+  {
+   "file": "resonance_rules.js",
+   "name": "typeOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "resonance_rules.js — how particles meet, cross, wear and pass on. Every rule carries where it comes from:",
+   "signatures": []
+  },
+  {
+   "file": "rule_world.js",
+   "name": "RuleWorld",
+   "kind": "class",
+   "arity": 0,
+   "about": "rule_world.js — the rule book (resonance_rules.js) driving the living swarm. Attaches to a LivingSwarm; changes"
+  },
+  {
+   "file": "sandbox_bridge.js",
+   "name": "asSync",
+   "kind": "function",
+   "arity": 1,
+   "about": "sandbox_bridge.js — hands abilities adopted from a repository (repo_abilities.js: async, chamber-only) to the",
+   "signatures": []
+  },
+  {
+   "file": "sandbox_bridge.js",
+   "name": "enterWithAbilities",
+   "kind": "function",
+   "arity": 3,
+   "about": "sandbox_bridge.js — hands abilities adopted from a repository (repo_abilities.js: async, chamber-only) to the",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "scene.js",
+   "name": "labelOf",
+   "kind": "function",
+   "arity": 3,
+   "about": "scene.js — what is where, and how the pieces relate (port of Morph3D v10's model-free parts:",
+   "signatures": []
+  },
+  {
+   "file": "scene.js",
+   "name": "readScene",
+   "kind": "function",
+   "arity": 3,
+   "about": "scene.js — what is where, and how the pieces relate (port of Morph3D v10's model-free parts:",
+   "signatures": []
+  },
+  {
+   "file": "scene.js",
+   "name": "regions",
+   "kind": "function",
+   "arity": 3,
+   "about": "scene.js — what is where, and how the pieces relate (port of Morph3D v10's model-free parts:",
+   "signatures": []
+  },
+  {
+   "file": "scene.js",
+   "name": "relations",
+   "kind": "function",
+   "arity": 1,
+   "about": "scene.js — what is where, and how the pieces relate (port of Morph3D v10's model-free parts:",
+   "signatures": []
+  },
+  {
+   "file": "scene.js",
+   "name": "relationsByBox",
+   "kind": "function",
+   "arity": 1,
+   "about": "scene.js — what is where, and how the pieces relate (port of Morph3D v10's model-free parts:",
+   "signatures": [
+    {
+     "inputs": [
+      "number"
+     ],
+     "output": "words"
+    }
+   ]
+  },
+  {
+   "file": "selfhost.js",
+   "name": "growFromFile",
+   "kind": "function",
+   "arity": 3,
+   "about": "selfhost.js — the organism grows ITSELF. Its own code folder is the host (Node).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "selfhost.js",
+   "name": "growSelf",
+   "kind": "function",
+   "arity": 2,
+   "about": "selfhost.js — the organism grows ITSELF. Its own code folder is the host (Node).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "selfhost.js",
+   "name": "grownParts",
+   "kind": "function",
+   "arity": 1,
+   "about": "selfhost.js — the organism grows ITSELF. Its own code folder is the host (Node).",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "selfknow.js",
+   "name": "SAMPLES",
+   "kind": "object",
+   "about": "selfknow.js — the swarm finds out what it can do, by itself. No hand wiring."
+  },
+  {
+   "file": "selfknow.js",
+   "name": "abilitiesFrom",
+   "kind": "function",
+   "arity": 2,
+   "about": "selfknow.js — the swarm finds out what it can do, by itself. No hand wiring.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "selfknow.js",
+   "name": "discover",
+   "kind": "function",
+   "arity": 1,
+   "about": "selfknow.js — the swarm finds out what it can do, by itself. No hand wiring.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "selfknow.js",
+   "name": "headerOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "selfknow.js — the swarm finds out what it can do, by itself. No hand wiring.",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "statespace.js",
+   "name": "STRONG",
+   "kind": "object",
+   "about": "statespace.js — the semantic state space. Words bond like nucleotides instead of being strung by traversal."
+  },
+  {
+   "file": "statespace.js",
+   "name": "StateSpace",
+   "kind": "class",
+   "arity": 0,
+   "about": "statespace.js — the semantic state space. Words bond like nucleotides instead of being strung by traversal."
+  },
+  {
+   "file": "statespace.js",
+   "name": "WEAK",
+   "kind": "object",
+   "about": "statespace.js — the semantic state space. Words bond like nucleotides instead of being strung by traversal."
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "PRIMARY_NAMES",
+   "kind": "list",
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps)."
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "SwarmModel",
+   "kind": "class",
+   "arity": 1,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps)."
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "buildGraph",
+   "kind": "function",
+   "arity": 2,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps).",
+   "signatures": []
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "fiveDims",
+   "kind": "function",
+   "arity": 3,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps).",
+   "signatures": []
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "identity",
+   "kind": "function",
+   "arity": 1,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps).",
+   "signatures": []
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "meanOp",
+   "kind": "function",
+   "arity": 1,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps).",
+   "signatures": []
+  },
+  {
+   "file": "swarm_model.js",
+   "name": "rawFeatures",
+   "kind": "function",
+   "arity": 2,
+   "about": "swarm_model.js — the trained five-dimension swarm, run in pure JS (no deps).",
+   "signatures": []
+  },
+  {
+   "file": "toolbox.js",
+   "name": "TOOLBOX",
+   "kind": "list",
+   "about": "toolbox.js — the swarm's own pure parts, offered to itself when it grows itself (selfhost.js)."
+  },
+  {
+   "file": "toolbox.js",
+   "name": "TYPES",
+   "kind": "object",
+   "about": "toolbox.js — the swarm's own pure parts, offered to itself when it grows itself (selfhost.js)."
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "affinity",
+   "kind": "function",
+   "arity": 3,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "closeness",
+   "kind": "function",
+   "arity": 2,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "fingerprint",
+   "kind": "function",
+   "arity": 1,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": [
+    {
+     "inputs": [
+      "text"
+     ],
+     "output": "numbers"
+    },
+    {
+     "inputs": [
+      "words"
+     ],
+     "output": "numbers"
+    }
+   ]
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "matches",
+   "kind": "function",
+   "arity": 1,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "planOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "runPlan",
+   "kind": "function",
+   "arity": 5,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "unitbuild.js",
+   "name": "unitsConstruct",
+   "kind": "function",
+   "arity": 2,
+   "about": "unitbuild.js — the UNITS construct and select formations (user, Nov 22). The builder (primitive-swarm.js) stays available",
+   "signatures": []
+  },
+  {
+   "file": "vocabulary.js",
+   "name": "dress",
+   "kind": "function",
+   "arity": 1,
+   "about": "vocabulary.js — the user's own gate vocabulary (vocabulary.json, built from their Black Book tables + spec by",
+   "signatures": []
+  },
+  {
+   "file": "vocabulary.js",
+   "name": "dressAll",
+   "kind": "function",
+   "arity": 1,
+   "about": "vocabulary.js — the user's own gate vocabulary (vocabulary.json, built from their Black Book tables + spec by",
+   "signatures": []
+  },
+  {
+   "file": "vocabulary.js",
+   "name": "gateWords",
+   "kind": "function",
+   "arity": 2,
+   "about": "vocabulary.js — the user's own gate vocabulary (vocabulary.json, built from their Black Book tables + spec by",
+   "signatures": []
+  },
+  {
+   "file": "vocabulary.js",
+   "name": "loadVocabulary",
+   "kind": "function",
+   "arity": 0,
+   "about": "vocabulary.js — the user's own gate vocabulary (vocabulary.json, built from their Black Book tables + spec by",
+   "untested": "touches page/storage/network/timers"
+  },
+  {
+   "file": "vocabulary.js",
+   "name": "vocabulary",
+   "kind": "function",
+   "arity": 0,
+   "about": "vocabulary.js — the user's own gate vocabulary (vocabulary.json, built from their Black Book tables + spec by",
+   "signatures": []
+  },
+  {
+   "file": "warp.js",
+   "name": "apply",
+   "kind": "function",
+   "arity": 3,
+   "about": "warp.js — see a surface straight on (port of the user's perspective_warper.py + the perspective repo's corner step).",
+   "signatures": []
+  },
+  {
+   "file": "warp.js",
+   "name": "cornersOf",
+   "kind": "function",
+   "arity": 1,
+   "about": "warp.js — see a surface straight on (port of the user's perspective_warper.py + the perspective repo's corner step).",
+   "signatures": []
+  },
+  {
+   "file": "warp.js",
+   "name": "homography",
+   "kind": "function",
+   "arity": 2,
+   "about": "warp.js — see a surface straight on (port of the user's perspective_warper.py + the perspective repo's corner step).",
+   "signatures": []
+  },
+  {
+   "file": "warp.js",
+   "name": "warp",
+   "kind": "function",
+   "arity": 4,
+   "about": "warp.js — see a surface straight on (port of the user's perspective_warper.py + the perspective repo's corner step).",
+   "signatures": []
+  }
+ ],
+ "usable": 13
+}

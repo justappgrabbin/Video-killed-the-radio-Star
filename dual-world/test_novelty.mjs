@@ -1,0 +1,12 @@
+import { DualSwarm } from "./formation.mjs";
+let pass=0,fail=0; const ok=(c,m)=>{c?pass++:(fail++,console.log("FAIL",m));};
+const d=new DualSwarm();
+let r=d.request("make a purple unicorn"); console.log(r.status, JSON.stringify(r.formation?.value));
+ok(r.status!=="needs lookup","never stops on a new word"); ok(r.novel.includes("unicorn"),"unicorn was new");
+ok(r.formation.value.holds.includes("purple"),"unicorn holds purple (containment)"); ok(r.formation.value.causedBy.includes("make"),"make causes unicorn (causation)");
+ok(!d.novel("make a purple unicorn").length,"learned words are kept");
+r=d.request("make a golden pegasus"); console.log(JSON.stringify(r.reading.learned.map(l=>[l.word,l.like])));
+ok(r.reading.learned.find(l=>l.word==="pegasus")?.like==="unicorn","pegasus is like unicorn (same links, ATO)");
+const n=d.nov; n.known=w=>["horse","shoe"].includes(w)||d.isKnown(w); ok(JSON.stringify(n.split("horseshoe"))==='["horse","shoe"]',"morphology splits into known pieces");
+r=d.request("make music","C4 E4 G4"); ok(r.status==="satisfied","known requests still form");
+console.log(`\n${pass} passed, ${fail} failed`);

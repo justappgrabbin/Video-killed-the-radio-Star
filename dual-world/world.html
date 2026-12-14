@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swarm</title>
+<script type="importmap">
+{ "imports": { "acorn": "./node_modules/acorn/dist/acorn.mjs", "acorn-walk": "./node_modules/acorn-walk/dist/walk.mjs" } }
+</script>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0f1220; color: #e8e8f0; font: 14px 'JetBrains Mono', monospace; }
+  #world { position: relative; width: 100vw; max-width: 520px; aspect-ratio: 1; margin: 0 auto; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .piece { position: absolute; transform: translate(-50%, -50%); padding: 6px 10px; max-width: 46%;
+           background: #1b2031cc; border: 1px solid; font-size: 11px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+           transition: left .3s, top .3s; }
+  .piece.button { cursor: pointer; font-weight: bold; }
+  .piece.grid { padding: 3px; }
+  .piece .addr { opacity: .55; font-size: 9px; display: block; }
+  #bar { max-width: 520px; margin: 8px auto; display: flex; flex-wrap: wrap; gap: 6px; padding: 0 8px; }
+  #bar input[type=text] { flex: 1 1 100%; padding: 10px; background: #1b2031; color: inherit; border: 1px solid #3a405a; border-radius: 8px; }
+  #bar button { padding: 8px 12px; background: #1b2031; color: inherit; border: 1px solid #3a405a; border-radius: 8px; }
+  #status { max-width: 520px; margin: 0 auto; padding: 0 8px; opacity: .8; font-size: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div id="world"><canvas id="c" width="400" height="400"></canvas></div>
+<div id="bar">
+  <input id="words" type="text" placeholder="speak to the swarm">
+  <button data-mode="build">build</button>
+  <button data-mode="respond">respond</button>
+  <button data-mode="fix">fix</button>
+  <button id="back">back</button>
+  <label id="slotlabel" style="flex:1 1 100%;padding:10px;border:1px dashed #3a405a;border-radius:8px;text-align:center">drop files here, or tap to choose
+    <input id="slot" type="file" multiple style="display:none"></label>
+  <label>scene <input id="tone" type="range" min="-1" max="1" step="0.1" value="0"></label>
+</div>
+<div id="here" style="max-width:520px;margin:0 auto;padding:0 8px;font-size:12px;color:#f5b041;white-space:pre-wrap"></div>
+<div id="status"></div>
+<script type="module">
+import { AddressedSwarm } from "./addressed_swarm.mjs";
+import { World } from "./world_place.mjs";
+import { Learner } from "./learner.mjs";
+import { attachLibrary } from "./library.mjs";
+import { attachPersonReward } from "./person_reward.mjs";
+import { fourCharts } from "./vendor_v64/charts.js";
+import { matchDepth } from "./vendor_v64/address.js";
+const S = new AddressedSwarm(), cv = document.getElementById("c"), cx = cv.getContext("2d"), world = document.getElementById("world");
+const DIMC = { Movement: "#00ff88", Evolution: "#667eea", Being: "#f5b041", Design: "#ff5c8a", Space: "#8ecae6" };
+const els = new Map();
+const say = m => document.getElementById("here").textContent = m;
+// the world: whatever comes through the slot is identified and set in it as a place or an item
+attachLibrary(S);                    // the swarm reaches Wikimedia / arXiv / GitHub by itself, through 6-1 doors
+attachPersonReward(S);               // every change it makes to itself is scored against the person
+const W = new World(); window.W = W;
+const LEARN = "world.learner";
+W.learner = new Learner((() => { try { return JSON.parse(localStorage.getItem(LEARN)); } catch { return null; } })());
+const keepLearning = () => { try { localStorage.setItem(LEARN, JSON.stringify(W.learner.export())); } catch {} };
+const BIRTH = "world.person";
+try { const b = JSON.parse(localStorage.getItem(BIRTH)); if (b) { const c = fourCharts(b); W.setPerson(c); S.person.setPerson(c); } } catch {}
+const homeOf = t => {                     // a thing stands where the swarm units it matches are (nothing placed by hand)
+  const m = S.units.filter(u => matchDepth(t.address, u.address) > 0);
+  const g = m.length ? m : S.units;
+  return [g.reduce((a, u) => a + u.x, 0) / g.length, g.reduce((a, u) => a + u.y, 0) / g.length, m];
+};
+async function takeFiles(list) {
+  const files = await Promise.all([...list].map(async f => ({ path: f.name, text: await f.text() })));
+  const got = await W.take(files);
+  const fin = await W.finish(files, { hands: S.units.map(u => u.address) });
+  keepLearning();
+  say(got.map(t => `${t.path}: ${t.kind}${t.learned?.fromMemory ? " (knew it)" : ""} · gate ${t.address.gate} · ${t.space} · expresses through ${t.expresses}`).join("\n") +
+    (fin.built?.length ? `\nbuilt by the units: ${fin.built.map(b => b.name + " (" + b.cases + ")").join(", ")}` : ""));
+}
+const slot = document.getElementById("slot"), slotlabel = document.getElementById("slotlabel");
+slot.onchange = e => takeFiles(e.target.files);
+slotlabel.ondragover = e => e.preventDefault();
+slotlabel.ondrop = e => { e.preventDefault(); takeFiles(e.dataTransfer.files); };
+
+function draw() {
+  cx.clearRect(0, 0, 400, 400);
+  for (const u of S.units) {                                   // particles: every unit, colored by its dimension
+    cx.fillStyle = DIMC[u.address.dimension] ?? "#fff";
+    cx.globalAlpha = u.out === undefined ? 0.35 : 0.95;
+    cx.beginPath(); cx.arc(u.x, u.y, u.bonds.length ? 3.5 : 2, 0, 7); cx.fill();
+  }
+  cx.globalAlpha = 0.25; cx.strokeStyle = "#fff";
+  for (const u of S.units) for (const e of u.bonds) if (e.a === u.id) {
+    const v = S.units.find(w => w.id === e.b); if (v) { cx.beginPath(); cx.moveTo(u.x, u.y); cx.lineTo(v.x, v.y); cx.stroke(); }
+  }
+  cx.globalAlpha = 1;
+  for (const t of W.things.values()) {                         // the world: places ring their units, items sit among them
+    const [x, y, m] = homeOf(t); t.x = x; t.y = y;
+    cx.strokeStyle = cx.fillStyle = t.kind === "place" ? "#f5b041" : "#8ecae6";
+    if (t.kind === "place") { for (const u of m) { cx.beginPath(); cx.moveTo(x, y); cx.lineTo(u.x, u.y); cx.globalAlpha = .15; cx.stroke(); }
+      cx.globalAlpha = W.state(t.id) === "potential" ? .5 : 1; cx.beginPath(); cx.arc(x, y, 9 + m.length, 0, 7); cx.stroke(); }
+    else { cx.globalAlpha = .9; cx.beginPath(); cx.arc(x, y, 3, 0, 7); cx.fill(); }
+    cx.globalAlpha = .8; cx.font = "9px monospace"; cx.fillText(t.path, x + 6, y - 6);
+  }
+  cx.globalAlpha = 1;
+  const live = new Set();
+  for (const p of S.surface()) {                               // pieces: the interface the swarm became
+    live.add(p.key);
+    let el = els.get(p.key);
+    if (!el) { el = document.createElement("div"); world.appendChild(el); els.set(p.key, el);
+      el.onclick = () => { const r = S.press(p.key); if (r.ran) status("pressed " + p.tool); }; }
+    const m = p.members.map(id => S.units.find(u => u.id === id)).filter(Boolean);
+    const mx = m.reduce((a, u) => a + u.x, 0) / m.length, my = m.reduce((a, u) => a + u.y, 0) / m.length;
+    el.className = "piece " + p.kind;
+    el.style.left = Math.max(22, Math.min(78, mx / 4)) + "%"; el.style.top = Math.max(6, Math.min(94, my / 4)) + "%";
+    el.style.borderColor = p.style.color; el.style.borderRadius = p.style.radius; el.style.color = p.kind === "button" ? p.style.color : "";
+    const addr = `<span class="addr">${p.address.planetary}.${p.address.dimension}.${p.address.gate}.${p.address.line}</span>`;
+    let body;
+    if (p.kind === "button") body = p.tool;
+    else if (p.kind === "grid" && Array.isArray(p.value)) {     // the numbers placed as particles: a small picture
+      const v = p.value.slice(0, 32), mxv = Math.max(1, ...v.map(Math.abs));
+      body = `<svg width="96" height="24">${v.map((x, i) => `<circle cx="${3 + i * 3}" cy="${12 - (x / mxv) * 10}" r="1.4" fill="${p.style.color}"/>`).join("")}</svg>`;
+    } else body = typeof p.value === "string" ? p.value : JSON.stringify(p.value ?? "").slice(0, 60);
+    el.innerHTML = addr + body;
+  }
+  for (const [k, el] of els) if (!live.has(k)) { el.remove(); els.delete(k); }
+}
+function lastChange() {
+  const e = S.ledger.history.at(-1); if (!e) return "address: no changes yet";
+  const how = e.why === "lines" ? `lines ${e.changing.join(",")} changed -> ${e.becomes}` : e.why === "xugua" ? `${e.because} -> ${e.becomes}` : `color moved 3 (${e.relation})`;
+  return `unit ${e.unit}: ${e.from} -> ${e.to}  ${how}   [ledger ${S.ledger.history.length}]`;
+}
+function status(extra = "") {
+  const f = S.feel.at(-1) ?? {}, r = S.report();
+  document.getElementById("status").textContent =
+    `tick ${r.ticks}  units ${r.units}  bonds ${r.bonds}  pieces ${S.pieces.size}\nfeeling: ${f.name ?? "-"}  (valence ${(f.valence ?? 0).toFixed(2)}, arousal ${(f.arousal ?? 0).toFixed(2)})\ntools grown: ${r.toolsGrown.join(", ") || "none yet"}\n${lastChange()}\n${extra}`;
+}
+const room = document.createElement("div");                  // inside a place: the thing itself, running
+room.style.cssText = "display:none;position:fixed;inset:0;background:#0f1220;z-index:9";
+room.innerHTML = '<button id="leave" style="position:absolute;top:8px;right:8px;z-index:10;padding:8px 12px">back</button><iframe id="roomf" style="width:100%;height:100%;border:0;background:#fff"></iframe>';
+document.body.appendChild(room);
+document.getElementById("leave").onclick = () => { room.style.display = "none"; };
+function openPlace(id) {
+  const page = W.open(id, (text, mime) => URL.createObjectURL(new Blob([text], { type: mime })));
+  if (!page) return; document.getElementById("roomf").srcdoc = page; room.style.display = "block";
+}
+window.openPlace = openPlace;
+cv.onclick = e => {                                           // tap a place to go into it
+  const r = cv.getBoundingClientRect(), x = (e.clientX - r.left) * 400 / r.width, y = (e.clientY - r.top) * 400 / r.height;
+  const p = [...W.things.values()].filter(t => t.kind === "place" && t.x !== undefined).sort((a, b) => Math.hypot(a.x - x, a.y - y) - Math.hypot(b.x - x, b.y - y))[0];
+  if (p && Math.hypot(p.x - x, p.y - y) < 30) { const k = W.enter(p.id, { from: W.here ?? null }); if (k.reachable) { W.here = p.id; openPlace(p.id); } say(k.reachable ? `inside ${p.path} · ${p.space}` : `${p.path} is not reachable from here`); }
+};
+document.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
+  const w = document.getElementById("words").value, mode = b.dataset.mode;
+  const bd = w.match(/(\d{4}-\d{2}-\d{2})(?:[ T]+(\d{1,2}:\d{2}))?(?:\s+([A-Za-z_]+\/[A-Za-z_\/]+))?/);
+  if (bd) { const birth = { date: bd[1], time: bd[2] ?? "12:00", zone: bd[3] ?? Intl.DateTimeFormat().resolvedOptions().timeZone };
+    try { const c = fourCharts(birth); W.setPerson(c); S.person.setPerson(c); localStorage.setItem(BIRTH, JSON.stringify(birth)); say("I know who the world is for now"); } catch (err) { say("couldn't read that birth: " + err.message); }
+    return; }
+  let x = w; if (mode === "respond") { try { x = JSON.parse(w); } catch { x = w; } }
+  status(JSON.stringify(S.say(x, mode)).slice(0, 160));
+});
+document.getElementById("back").onclick = () => { S.undo(1); draw(); status("back one change"); };
+document.getElementById("tone").oninput = e => S.scene(+e.target.value);
+setInterval(() => { S.step(); draw(); if (S.t % 5 === 0) status(); }, 120);
+window.S = S;
+</script>
+</body>
+</html>

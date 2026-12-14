@@ -1,0 +1,18 @@
+import { AddressedSwarm, changingLines, flip } from "./addressed_swarm.mjs";
+import { LINES } from "./vendor_address/address-engine.js";
+let pass = 0, fail = 0; const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); c ? pass++ : fail++; };
+ok(changingLines(1).length === 6 && changingLines(63).length === 0, "Hex 1 all lines unmatched (all change); Hex 63 all matched (none)");
+ok(flip(1, [0,1,2,3,4,5]) === 2, "flipping every line of 1 gives 2");
+const S = new AddressedSwarm(); const n0 = S.units.length;
+ok(S.units.every(u => u.reading?.Design?.relations && u.word), "every unit carries its five readings and its word");
+S.run(60);
+const L = S.ledger.history, kinds = new Set(L.map(e => e.why));
+console.log("ledger:", L.length, "changes", [...kinds], "| sample:", JSON.stringify(L.find(e => e.why === "lines") ?? L[0]));
+ok(L.length > 0, "the swarm changed itself through the address");
+ok(L.filter(e => e.why === "color").every(e => e.relation === "harmony"), "every color change is the 3-apart move (Color Book)");
+ok(kinds.has("xugua"), "Xugua steps happen");
+const a = JSON.stringify(S.units.map(u => u.address.gate)); const k = S.log.length; S.undo(1);
+ok(S.log.length === k - 1, "back button still steps back one change");
+ok(S.ledger.history.length === L.length, "ledger keeps history after undo (append-only)");
+console.log(S.report().feeling, "units", S.units.length, "from", n0);
+console.log(`\n${pass} passed, ${fail} failed`); if (fail) process.exitCode = 1;

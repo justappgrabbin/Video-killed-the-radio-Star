@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swarm</title>
+<script type="importmap">
+{ "imports": { "acorn": "./node_modules/acorn/dist/acorn.mjs", "acorn-walk": "./node_modules/acorn-walk/dist/walk.mjs" } }
+</script>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0f1220; color: #e8e8f0; font: 14px 'JetBrains Mono', monospace; }
+  #world { position: relative; width: 100vw; max-width: 520px; aspect-ratio: 1; margin: 0 auto; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .piece { position: absolute; transform: translate(-50%, -50%); padding: 6px 10px; max-width: 46%;
+           background: #1b2031cc; border: 1px solid; font-size: 11px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+           transition: left .3s, top .3s; }
+  .piece.button { cursor: pointer; font-weight: bold; }
+  .piece.grid { padding: 3px; }
+  .piece .addr { opacity: .55; font-size: 9px; display: block; }
+  #bar { max-width: 520px; margin: 8px auto; display: flex; flex-wrap: wrap; gap: 6px; padding: 0 8px; }
+  #bar input[type=text] { flex: 1 1 100%; padding: 10px; background: #1b2031; color: inherit; border: 1px solid #3a405a; border-radius: 8px; }
+  #bar button { padding: 8px 12px; background: #1b2031; color: inherit; border: 1px solid #3a405a; border-radius: 8px; }
+  #status { max-width: 520px; margin: 0 auto; padding: 0 8px; opacity: .8; font-size: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div id="world"><canvas id="c" width="400" height="400"></canvas></div>
+<div id="bar">
+  <input id="words" type="text" placeholder="speak to the swarm">
+  <button data-mode="build">build</button>
+  <button data-mode="respond">respond</button>
+  <button data-mode="fix">fix</button>
+  <button id="back">back</button>
+  <label>scene <input id="tone" type="range" min="-1" max="1" step="0.1" value="0"></label>
+</div>
+<div id="status"></div>
+<script type="module">
+import { AddressedSwarm } from "./addressed_swarm.mjs";
+const S = new AddressedSwarm(), cv = document.getElementById("c"), cx = cv.getContext("2d"), world = document.getElementById("world");
+const DIMC = { Movement: "#00ff88", Evolution: "#667eea", Being: "#f5b041", Design: "#ff5c8a", Space: "#8ecae6" };
+const els = new Map();
+
+function draw() {
+  cx.clearRect(0, 0, 400, 400);
+  for (const u of S.units) {                                   // particles: every unit, colored by its dimension
+    cx.fillStyle = DIMC[u.address.dimension] ?? "#fff";
+    cx.globalAlpha = u.out === undefined ? 0.35 : 0.95;
+    cx.beginPath(); cx.arc(u.x, u.y, u.bonds.length ? 3.5 : 2, 0, 7); cx.fill();
+  }
+  cx.globalAlpha = 0.25; cx.strokeStyle = "#fff";
+  for (const u of S.units) for (const e of u.bonds) if (e.a === u.id) {
+    const v = S.units.find(w => w.id === e.b); if (v) { cx.beginPath(); cx.moveTo(u.x, u.y); cx.lineTo(v.x, v.y); cx.stroke(); }
+  }
+  cx.globalAlpha = 1;
+  const live = new Set();
+  for (const p of S.surface()) {                               // pieces: the interface the swarm became
+    live.add(p.key);
+    let el = els.get(p.key);
+    if (!el) { el = document.createElement("div"); world.appendChild(el); els.set(p.key, el);
+      el.onclick = () => { const r = S.press(p.key); if (r.ran) status("pressed " + p.tool); }; }
+    const m = p.members.map(id => S.units.find(u => u.id === id)).filter(Boolean);
+    const mx = m.reduce((a, u) => a + u.x, 0) / m.length, my = m.reduce((a, u) => a + u.y, 0) / m.length;
+    el.className = "piece " + p.kind;
+    el.style.left = Math.max(22, Math.min(78, mx / 4)) + "%"; el.style.top = Math.max(6, Math.min(94, my / 4)) + "%";
+    el.style.borderColor = p.style.color; el.style.borderRadius = p.style.radius; el.style.color = p.kind === "button" ? p.style.color : "";
+    const addr = `<span class="addr">${p.address.planetary}.${p.address.dimension}.${p.address.gate}.${p.address.line}</span>`;
+    let body;
+    if (p.kind === "button") body = p.tool;
+    else if (p.kind === "grid" && Array.isArray(p.value)) {     // the numbers placed as particles: a small picture
+      const v = p.value.slice(0, 32), mxv = Math.max(1, ...v.map(Math.abs));
+      body = `<svg width="96" height="24">${v.map((x, i) => `<circle cx="${3 + i * 3}" cy="${12 - (x / mxv) * 10}" r="1.4" fill="${p.style.color}"/>`).join("")}</svg>`;
+    } else body = typeof p.value === "string" ? p.value : JSON.stringify(p.value ?? "").slice(0, 60);
+    el.innerHTML = addr + body;
+  }
+  for (const [k, el] of els) if (!live.has(k)) { el.remove(); els.delete(k); }
+}
+function lastChange() {
+  const e = S.ledger.history.at(-1); if (!e) return "address: no changes yet";
+  const how = e.why === "lines" ? `lines ${e.changing.join(",")} changed -> ${e.becomes}` : e.why === "xugua" ? `${e.because} -> ${e.becomes}` : `color moved 3 (${e.relation})`;
+  return `unit ${e.unit}: ${e.from} -> ${e.to}  ${how}   [ledger ${S.ledger.history.length}]`;
+}
+function status(extra = "") {
+  const f = S.feel.at(-1) ?? {}, r = S.report();
+  document.getElementById("status").textContent =
+    `tick ${r.ticks}  units ${r.units}  bonds ${r.bonds}  pieces ${S.pieces.size}\nfeeling: ${f.name ?? "-"}  (valence ${(f.valence ?? 0).toFixed(2)}, arousal ${(f.arousal ?? 0).toFixed(2)})\ntools grown: ${r.toolsGrown.join(", ") || "none yet"}\n${lastChange()}\n${extra}`;
+}
+document.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
+  const w = document.getElementById("words").value, mode = b.dataset.mode;
+  let x = w; if (mode === "respond") { try { x = JSON.parse(w); } catch { x = w; } }
+  status(JSON.stringify(S.say(x, mode)).slice(0, 160));
+});
+document.getElementById("back").onclick = () => { S.undo(1); draw(); status("back one change"); };
+document.getElementById("tone").oninput = e => S.scene(+e.target.value);
+setInterval(() => { S.step(); draw(); if (S.t % 5 === 0) status(); }, 120);
+window.S = S;
+</script>
+</body>
+</html>

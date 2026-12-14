@@ -1,0 +1,20 @@
+// test_library.mjs — the swarm reaches the library on its own, only through 6-1 doors, and learns where to look.
+import { AddressedSwarm } from "./addressed_swarm.mjs";
+import { attachLibrary, innerDoors, doorBetween, angleOf } from "./library.mjs";
+let pass = 0, fail = 0; const ok = (c, m) => { console.log((c ? "  PASS " : "  FAIL ") + m); c ? pass++ : fail++; };
+ok(innerDoors({ line: 6, color: 1, tone: 2, base: 3 }, 0).length === 1 && innerDoors({ line: 1, color: 6, tone: 2, base: 3 }, 0).length === 0, "a 6 then 1 down the stack is a door; a 1-6 is not, at 0°");
+ok(innerDoors({ line: 1, color: 6, tone: 2, base: 3 }, 180).length === 1, "turn the frame to 180° and the 1-6 reads as 6-1");
+ok(angleOf("Being") === 0 && angleOf("Movement") === 45 && angleOf("Evolution") === 180, "frames: Being 0°, +45° per step");
+const S = new AddressedSwarm(); const calls = [];
+const L = attachLibrary(S, { fetcher: async (src, q) => { calls.push([src, q]); return src === "arxiv" ? [] : [q + " (found)"]; } });
+S.say("tell me about microtubules and protofilaments", "build");
+ok(L.heard.includes("microtubules"), "what is said is heard (no command)");
+for (let i = 0; i < 4000 && !calls.length; i++) S.step();
+await new Promise(r => setTimeout(r, 20));
+ok(calls.length > 0, `it reached the library on its own: ${JSON.stringify(calls[0])}`);
+const reach = L.log.find(e => e.kind === "reached" || e.kind === "library-failed");
+const u = reach && S.units[reach.at];
+ok(u && L.hasDoor(u), "the unit that reached was standing at a 6-1 door");
+for (let i = 0; i < 400 && L.messages.length && L.messages[0].found.length && S.units.filter(v => v.library?.length).length < 2; i++) S.step();
+ok(L.messages.length === 0 || S.units.filter(v => v.library?.length).length >= 1, `what came back is held by ${S.units.filter(v => v.library?.length).length} unit(s), passed only through doors`);
+console.log(`\n${pass} passed, ${fail} failed`); if (fail) process.exit(1);

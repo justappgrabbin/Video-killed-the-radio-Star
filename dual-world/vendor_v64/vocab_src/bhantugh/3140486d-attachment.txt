@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Sovereign Code Memory Space</title>
+  <style>
+    :root {
+      --bg0: #08040f;
+      --bg1: #100722;
+      --bg2: #190b33;
+      --panel: rgba(20, 10, 42, 0.88);
+      --panel2: rgba(34, 16, 68, 0.88);
+      --line: rgba(159, 122, 255, 0.24);
+      --violet: #9f7aff;
+      --cyan: #35f6ff;
+      --mint: #5dffd6;
+      --pink: #ff4fd8;
+      --text: #f2edff;
+      --muted: #b7a9d9;
+      --ok: #64ff9a;
+      --warn: #ffd166;
+      --bad: #ff5d8f;
+      --shadow: 0 10px 40px rgba(0,0,0,0.45);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 10%, rgba(159,122,255,0.24), transparent 30%),
+        radial-gradient(circle at 80% 20%, rgba(53,246,255,0.16), transparent 28%),
+        radial-gradient(circle at 50% 90%, rgba(255,79,216,0.10), transparent 30%),
+        linear-gradient(180deg, var(--bg0), var(--bg1) 55%, var(--bg0));
+      overflow: hidden;
+    }
+
+    .app {
+      height: 100dvh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+
+    header {
+      padding: calc(12px + env(safe-area-inset-top)) 14px 10px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(8,4,15,0.92), rgba(8,4,15,0.62));
+      backdrop-filter: blur(14px);
+    }
+
+    .titleRow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    h1 {
+      font-size: 1rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin: 0;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      color: var(--cyan);
+      border: 1px solid rgba(53,246,255,0.35);
+      background: rgba(53,246,255,0.08);
+      border-radius: 999px;
+      padding: 5px 9px;
+      white-space: nowrap;
+    }
+
+    .sub {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.35;
+    }
+
+    main {
+      overflow: auto;
+      padding: 14px 14px 92px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--panel), rgba(13, 6, 28, 0.92));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .field {
+      flex: 1 1 160px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid rgba(159,122,255,0.28);
+      background: rgba(8, 4, 15, 0.72);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 12px 12px;
+      outline: none;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 220px;
+      resize: vertical;
+      line-height: 1.45;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9rem;
+    }
+
+    button {
+      border: 0;
+      border-radius: 14px;
+      padding: 12px 14px;
+      color: #081018;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      box-shadow: 0 8px 24px rgba(53,246,255,0.18);
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.12s ease, opacity 0.12s ease;
+      touch-action: manipulation;
+    }
+
+    button:active { transform: scale(0.98); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .secondary {
+      color: var(--text);
+      background: rgba(159,122,255,0.14);
+      border: 1px solid rgba(159,122,255,0.28);
+      box-shadow: none;
+    }
+
+    .danger {
+      color: white;
+      background: linear-gradient(135deg, #ff4fd8, #7b2ff7);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .stat {
+      border: 1px solid rgba(53,246,255,0.16);
+      background: rgba(53,246,255,0.05);
+      border-radius: 16px;
+      padding: 10px;
+    }
+
+    .stat .k {
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .stat .v {
+      margin-top: 4px;
+      font-size: 1rem;
+      color: var(--text);
+      font-weight: 800;
+      word-break: break-word;
+    }
+
+    .out {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      min-height: 120px;
+      border-radius: 16px;
+      border: 1px solid rgba(53,246,255,0.16);
+      background: rgba(3, 8, 18, 0.78);
+      padding: 12px;
+    }
+
+    .ok { color: var(--ok); }
+    .warn { color: var(--warn); }
+    .bad { color: var(--bad); }
+    .muted { color: var(--muted); }
+
+    .list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .item {
+      border: 1px solid rgba(159,122,255,0.18);
+      background: rgba(255,255,255,0.03);
+      border-radius: 16px;
+      padding: 12px;
+    }
+
+    .itemTop {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .itemTitle {
+      font-weight: 800;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .itemMeta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      line-height: 1.35;
+      word-break: break-word;
+    }
+
+    .mini {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .mini button {
+      padding: 9px 10px;
+      font-size: 0.82rem;
+      border-radius: 12px;
+    }
+
+    nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background: linear-gradient(180deg, rgba(8,4,15,0.35), rgba(8,4,15,0.96));
+      border-top: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    nav button {
+      background: rgba(159,122,255,0.10);
+      color: var(--text);
+      border: 1px solid rgba(159,122,255,0.18);
+      box-shadow: none;
+      padding: 10px 6px;
+      font-size: 0.78rem;
+    }
+
+    nav button.active {
+      color: #071018;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+    }
+
+    .hidden { display: none !important; }
+
+    .pillRow {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .pill {
+      font-size: 0.74rem;
+      padding: 6px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(53,246,255,0.18);
+      background: rgba(53,246,255,0.06);
+      color: var(--muted);
+    }
+
+    @media (min-width: 900px) {
+      main { padding-bottom: 24px; }
+      .grid { grid-template-columns: 1.05fr 0.95fr; }
+      nav {
+        position: static;
+        border-top: 0;
+        background: transparent;
+        backdrop-filter: none;
+        padding: 0 14px 14px;
+      }
+      .app { grid-template-rows: auto 1fr auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="titleRow">
+        <h1>Sovereign Code Memory Space</h1>
+        <div class="badge">pure JS / no LLM</div>
+      </div>
+      <div class="sub">Deterministic generator + sandboxed execution + compressed memory substrate. Stores recipes, not blobs.</div>
+    </header>
+
+    <main>
+      <section id="view-gen" class="view">
+        <div class="grid">
+          <div class="card">
+            <h2>Generator</h2>
+            <div class="row">
+              <div class="field">
+                <label for="seed">Seed</label>
+                <input id="seed" value="sovereign-64" />
+              </div>
+              <div class="field">
+                <label for="complexity">Complexity</label>
+                <select id="complexity">
+                  <option value="small">small</option>
+                  <option value="medium" selected>medium</option>
+                  <option value="large">large</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row" style="margin-top:12px;">
+              <button id="btnGenerate">Generate Program</button>
+              <button id="btnMutate" class="secondary">Mutate</button>
+              <button id="btnCanonical" class="secondary">Canonicalize</button>
+            </div>
+
+            <div class="stats">
+              <div class="stat"><div class="k">Source chars</div><div class="v" id="statChars">0</div></div>
+              <div class="stat"><div class="k">Compressed chars</div><div class="v" id="statCompressed">0</div></div>
+              <div class="stat"><div class="k">Ratio</div><div class="v" id="statRatio">—</div></div>
+              <div class="stat"><div class="k">Fingerprint</div><div class="v" id="statHash">—</div></div>
+            </div>
+
+            <div class="pillRow">
+              <div class="pill">grammar-driven</div>
+              <div class="pill">sandboxed</div>
+              <div class="pill">deterministic</div>
+              <div class="pill">memory-dense</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Source</h2>
+            <textarea id="source" spellcheck="false"></textarea>
+            <div class="row" style="margin-top:10px;">
+              <button id="btnRun" class="secondary">Run in Sandbox</button>
+              <button id="btnSave" class="secondary">Save to Memory</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-run" class="view hidden">
+        <div class="grid">
+          <div class="card">
+            <h2>Sandbox Runner</h2>
+            <div class="row">
+              <div class="field">
+                <label for="timeoutMs">Timeout ms</label>
+                <input id="timeoutMs" type="number" value="1200" min="50" max="10000" />
+              </div>
+              <div class="field">
+                <label for="maxOps">Max ops</label>
+                <input id="maxOps" type="number" value="200000" min="1000" max="2000000" />
+              </div>
+            </div>
+            <div class="row" style="margin-top:12px;">
+              <button id="btnRun2">Execute</button>
+              <button id="btnInjectSample" class="secondary">Inject Sample</button>
+            </div>
+            <div class="stats">
+              <div class="stat"><div class="k">Status</div><div class="v" id="runStatus">idle</div></div>
+              <div class="stat"><div class="k">Ops used</div><div class="v" id="runOps">0</div></div>
+              <div class="stat"><div class="k">Elapsed</div><div class="v" id="runElapsed">0 ms</div></div>
+              <div class="stat"><div class="k">Result type</div><div class="v" id="runType">—</div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Execution Result</h2>
+            <div id="runOut" class="out">// result appears here</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-memory" class="view hidden">
+        <div class="card">
+          <h2>Memory Vault</h2>
+          <div class="row">
+            <button id="btnExport" class="secondary">Export Memory Pack</button>
+            <button id="btnImport" class="secondary">Import Memory Pack</button>
+            <button id="btnClear" class="danger">Clear Vault</button>
+          </div>
+          <input id="importFile" type="file" accept="application/json" class="hidden" />
+          <div class="stats">
+            <div class="stat"><div class="k">Entries</div><div class="v" id="memCount">0</div></div>
+            <div class="stat"><div class="k">Stored chars</div><div class="v" id="memChars">0</div></div>
+            <div class="stat"><div class="k">Source chars</div><div class="v" id="memSourceChars">0</div></div>
+            <div class="stat"><div class="k">Density</div><div class="v" id="memDensity">—</div></div>
+          </div>
+          <div id="memoryList" class="list" style="margin-top:12px;"></div>
+        </div>
+      </section>
+
+      <section id="view-help" class="view hidden">
+        <div class="card">
+          <h2>How the trick works</h2>
+          <div class="out">
+The system does not store JavaScript as plain text.
+
+It stores a compact recipe:
+- seed
+- grammar path
+- canonical source
+- compressed token stream
+- structural fingerprint
+
+Then it reconstructs the source when needed.
+
+That means the memory space gets much denser:
+- repeated patterns collapse
+- shared fragments are reused
+- source is derivable instead of stored verbatim
+- similar programs compress even better
+
+This is a non-LLM generative substrate:
+- deterministic
+- inspectable
+- sandboxed
+- rebuildable
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav>
+      <button data-view="gen" class="active">Generate</button>
+      <button data-view="run">Run</button>
+      <button data-view="memory">Memory</button>
+      <button data-view="help">Help</button>
+    </nav>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const $ = (id) => document.getElementById(id);
+      const els = {
+        seed: $('seed'),
+        complexity: $('complexity'),
+        source: $('source'),
+        statChars: $('statChars'),
+        statCompressed: $('statCompressed'),
+        statRatio: $('statRatio'),
+        statHash: $('statHash'),
+        btnGenerate: $('btnGenerate'),
+        btnMutate: $('btnMutate'),
+        btnCanonical: $('btnCanonical'),
+        btnRun: $('btnRun'),
+        btnSave: $('btnSave'),
+        timeoutMs: $('timeoutMs'),
+        maxOps: $('maxOps'),
+        btnRun2: $('btnRun2'),
+        btnInjectSample: $('btnInjectSample'),
+        runStatus: $('runStatus'),
+        runOps: $('runOps'),
+        runElapsed: $('runElapsed'),
+        runType: $('runType'),
+        runOut: $('runOut'),
+        btnExport: $('btnExport'),
+        btnImport: $('btnImport'),
+        btnClear: $('btnClear'),
+        importFile: $('importFile'),
+        memCount: $('memCount'),
+        memChars: $('memChars'),
+        memSourceChars: $('memSourceChars'),
+        memDensity: $('memDensity'),
+        memoryList: $('memoryList')
+      };
+
+      const STORE_KEY = 'sovereign-code-memory-v1';
+
+      function xmur3(str) {
+        let h = 1779033703 ^ str.length;
+        for (let i = 0; i < str.length; i++) {
+          h = Math.imul(h ^ str.charCodeAt(i), 3432918353);
+          h = (h << 13) | (h >>> 19);
+        }
+        return function () {
+          h = Math.imul(h ^ (h >>> 16), 2246822507);
+          h = Math.imul(h ^ (h >>> 13), 3266489909);
+          return (h ^= h >>> 16) >>> 0;
+        };
+      }
+
+      function mulberry32(a) {
+        return function () {
+          let t = (a += 0x6D2B79F5);
+          t = Math.imul(t ^ (t >>> 15), t | 1);
+          t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      function hashString(str) {
+        const f = xmur3(str);
+        return (f() ^ f()).toString(16).padStart(8, '0');
+      }
+
+      function makeRng(seedText) {
+        const seedFn = xmur3(seedText);
+        return mulberry32(seedFn());
+      }
+
+      function pick(rng, arr) {
+        return arr[Math.floor(rng() * arr.length)];
+      }
+
+      function int(rng, min, max) {
+        return Math.floor(rng() * (max - min + 1)) + min;
+      }
+
+      function canonicalizeSource(src) {
+        return src
+          .replace(/\r\n/g, '\n')
+          .split('\n')
+          .map(line => line.replace(/\s+$/g, ''))
+          .join('\n')
+          .trim();
+      }
+
+      function tokenize(src) {
+        const re = /\/\/[^\n]*|\/\*[\s\S]*?\*\/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\d+(?:\.\d+)?|[A-Za-z_$][\w$]*|\s+|[{}()[\];,.:+\-*/%<>=!&|?^~]+/g;
+        return src.match(re) || [];
+      }
+
+      function compressTokens(tokens) {
+        const freq = new Map();
+        for (const t of tokens) freq.set(t, (freq.get(t) || 0) + 1);
+        const dict = [...freq.entries()]
+          .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0]))
+          .slice(0, 64)
+          .map(x => x[0]);
+        const index = new Map(dict.map((t, i) => [t, i]));
+        const packed = [];
+        let i = 0;
+        while (i < tokens.length) {
+          const t = tokens[i];
+          if (index.has(t)) {
+            let run = 1;
+            while (i + run < tokens.length && tokens[i + run] === t && run < 255) run++;
+            packed.push([1, index.get(t), run]);
+            i += run;
+          } else {
+            packed.push([0, t]);
+            i++;
+          }
+        }
+        return { v: 1, dict, packed };
+      }
+
+      function decompressTokens(payload) {
+        const out = [];
+        for (const p of payload.packed) {
+          if (p[0] === 1) {
+            const token = payload.dict[p[1]];
+            for (let i = 0; i < p[2]; i++) out.push(token);
+          } else {
+            out.push(p[1]);
+          }
+        }
+        return out;
+      }
+
+      function encodeMemoryPack(obj) {
+        return JSON.stringify(obj);
+      }
+
+      function decodeMemoryPack(text) {
+        return JSON.parse(text);
+      }
+
+      function buildProgram(seedText, complexity) {
+        const rng = makeRng(seedText + '::' + complexity);
+        const name = 'gen_' + hashString(seedText).slice(0, 6);
+        const consts = Array.from({ length: complexity === 'small' ? 3 : complexity === 'medium' ? 5 : 8 }, () => int(rng, 2, 19));
+        const vars = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'].slice(0, consts.length);
+        const ops = ['+', '-', '*', '%'];
+        const lines = [];
+        lines.push(`function ${name}(input) {`);
+        lines.push(`  const state = { seed: ${JSON.stringify(seedText)}, input: Number(input) || 0, trace: [] };`);
+        vars.forEach((v, i) => {
+          const op = pick(rng, ops);
+          const prev = i === 0 ? 'state.input' : vars[i - 1];
+          lines.push(`  let ${v} = (${prev} ${op} ${consts[i]}) | 0;`);
+          lines.push(`  state.trace.push({ ${JSON.stringify(v)}: ${v} });`);
+        });
+        lines.push(`  const mix = ${vars.join(' ^ ')};`);
+        lines.push(`  const folded = (mix >>> 0).toString(16).padStart(8, '0');`);
+        lines.push(`  return {`);
+        lines.push(`    name: ${JSON.stringify(name)},`);
+        lines.push(`    seed: state.seed,`);
+        lines.push(`    input: state.input,`);
+        lines.push(`    result: mix | 0,`);
+        lines.push(`    folded,`);
+        lines.push(`    traceLength: state.trace.length,`);
+        lines.push(`    trace: state.trace`);
+        lines.push(`  };`);
+        lines.push(`}`);
+        lines.push(`return ${name}(args.input);`);
+        return lines.join('\n');
+      }
+
+      function mutateSource(src, seedText) {
+        const rng = makeRng(seedText + '::mutate::' + hashString(src));
+        const constRe = /\b(\d{1,2})\b/g;
+        return src.replace(constRe, (m) => {
+          if (rng() < 0.38) return String(int(rng, 2, 29));
+          return m;
+        });
+      }
+
+      function makeMemoryRecord(source, seedText) {
+        const canonical = canonicalizeSource(source);
+        const tokens = tokenize(canonical);
+        const compressed = compressTokens(tokens);
+        const payload = { v: 1, seed: seedText, hash: hashString(canonical), compressed };
+        const encoded = encodeMemoryPack(payload);
+        return {
+          id: hashString(encoded + Date.now().toString(36)),
+          createdAt: new Date().toISOString(),
+          seed: seedText,
+          hash: payload.hash,
+          sourceChars: canonical.length,
+          storedChars: encoded.length,
+          payload
+        };
+      }
+
+      function reconstructSource(record) {
+        const tokens = decompressTokens(record.payload.compressed);
+        return canonicalizeSource(tokens.join(''));
+      }
+
+      function safeStringify(value, maxLen = 6000) {
+        try {
+          const seen = new WeakSet();
+          const text = JSON.stringify(value, (k, v) => {
+            if (typeof v === 'object' && v !== null) {
+              if (seen.has(v)) return '[Circular]';
+              seen.add(v);
+            }
+            if (typeof v === 'function') return `[Function ${v.name || 'anonymous'}]`;
+            if (typeof v === 'bigint') return v.toString() + 'n';
+            if (typeof v === 'symbol') return String(v);
+            return v;
+          }, 2);
+          return text.length > maxLen ? text.slice(0, maxLen) + '\n…[truncated]' : text;
+        } catch (err) {
+          return String(value);
+        }
+      }
+
+      function runSandboxed(source, opts) {
+        const timeoutMs = Math.max(50, Math.min(10000, Number(opts.timeoutMs) || 1200));
+        const maxOps = Math.max(1000, Math.min(2000000, Number(opts.maxOps) || 200000));
+        const started = performance.now();
+        const state = { ops: 0, timedOut: false };
+
+        const guard = new Proxy(function () {}, {
+          get(_t, prop) {
+            state.ops++;
+            if (state.ops > maxOps) throw new Error('Operation limit exceeded');
+            if (prop === Symbol.toPrimitive) return () => 0;
+            if (prop === 'toString') return () => '';
+            return guard;
+          },
+          set() {
+            state.ops++;
+            if (state.ops > maxOps) throw new Error('Operation limit exceeded');
+            return true;
+          },
+          apply() {
+            state.ops++;
+            if (state.ops > maxOps) throw new Error('Operation limit exceeded');
+            return guard;
+          },
+          has() {
+            state.ops++;
+            if (state.ops > maxOps) throw new Error('Operation limit exceeded');
+            return true;
+          }
+        });
+
+        const sandbox = {
+          Math: Object.freeze({
+            abs: Math.abs, floor: Math.floor, ceil: Math.ceil, round: Math.round,
+            max: Math.max, min: Math.min, pow: Math.pow, sqrt: Math.sqrt,
+            sign: Math.sign, trunc: Math.trunc
+          }),
+          JSON: Object.freeze({ stringify: JSON.stringify, parse: JSON.parse }),
+          Number: Object.freeze(Number),
+          String: Object.freeze(String),
+          Boolean: Object.freeze(Boolean),
+          Array: Object.freeze(Array),
+          Object: Object.freeze(Object),
+          Date: Object.freeze({ now: () => Date.now() }),
+          console: Object.freeze({ log: () => {}, warn: () => {}, error: () => {} })
+        };
+
+        const timer = setTimeout(() => { state.timedOut = true; }, timeoutMs);
+
+        try {
+          const fn = new Function('sandbox', 'guard', 'args', `
+            "use strict";
+            const { ${Object.keys(sandbox).join(', ')} } = sandbox;
+            const window = undefined, globalThis = undefined, self = undefined, document = undefined, fetch = undefined, XMLHttpRequest = undefined, WebSocket = undefined, localStorage = undefined;
+            ${source}
+          `);
+          const result = fn(sandbox, guard, { input: opts.input });
+          clearTimeout(timer);
+          return {
+            ok: true,
+            result,
+            ops: state.ops,
+            elapsed: Math.round(performance.now() - started),
+            timedOut: state.timedOut
+          };
+        } catch (err) {
+          clearTimeout(timer);
+          return {
+            ok: false,
+            error: err && err.message ? err.message : String(err),
+            ops: state.ops,
+            elapsed: Math.round(performance.now() - started),
+            timedOut: state.timedOut
+          };
+        }
+      }
+
+      function loadStore() {
+        try {
+          const raw = localStorage.getItem(STORE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function saveStore(records) {
+        localStorage.setItem(STORE_KEY, JSON.stringify(records));
+      }
+
+      function updateStatsFromSource() {
+        const src = els.source.value || '';
+        const canonical = canonicalizeSource(src);
+        const record = makeMemoryRecord(canonical, els.seed.value || 'seed');
+        els.statChars.textContent = String(canonical.length);
+        els.statCompressed.textContent = String(record.storedChars);
+        els.statRatio.textContent = canonical.length ? (record.storedChars / canonical.length).toFixed(3) : '—';
+        els.statHash.textContent = record.hash;
+      }
+
+      function setView(name) {
+        document.querySelectorAll('.view').forEach(v => v.classList.add('hidden'));
+        $('view-' + name).classList.remove('hidden');
+        document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+        if (name === 'memory') renderMemory();
+      }
+
+      function renderMemory() {
+        const records = loadStore();
+        const stored = records.reduce((a, r) => a + (r.storedChars || 0), 0);
+        const source = records.reduce((a, r) => a + (r.sourceChars || 0), 0);
+        els.memCount.textContent = String(records.length);
+        els.memChars.textContent = String(stored);
+        els.memSourceChars.textContent = String(source);
+        els.memDensity.textContent = source ? (stored / source).toFixed(3) : '—';
+
+        els.memoryList.innerHTML = '';
+        if (!records.length) {
+          const empty = document.createElement('div');
+          empty.className = 'item';
+          empty.innerHTML = '<div class="itemTitle">No memory entries yet</div><div class="itemMeta">Generate a program, then save it into the vault.</div>';
+          els.memoryList.appendChild(empty);
+          return;
+        }
+
+        for (const rec of [...records].reverse()) {
+          const item = document.createElement('div');
+          item.className = 'item';
+          item.innerHTML = `
+            <div class="itemTop">
+              <div>
+                <div class="itemTitle">${rec.id}</div>
+                <div class="itemMeta">seed: ${rec.seed}<br>hash: ${rec.hash}<br>created: ${rec.createdAt}</div>
+              </div>
+            </div>
+            <div class="itemMeta">source chars: ${rec.sourceChars} → stored chars: ${rec.storedChars}</div>
+            <div class="mini">
+              <button class="secondary" data-act="load">Load</button>
+              <button class="secondary" data-act="run">Run</button>
+              <button class="secondary" data-act="copy">Copy Pack</button>
+              <button class="danger" data-act="del">Delete</button>
+            </div>
+          `;
+          item.querySelector('[data-act="load"]').addEventListener('click', () => {
+            els.source.value = reconstructSource(rec);
+            els.seed.value = rec.seed;
+            updateStatsFromSource();
+            setView('gen');
+          });
+          item.querySelector('[data-act="run"]').addEventListener('click', () => {
+            els.source.value = reconstructSource(rec);
+            setView('run');
+            executeCurrent();
+          });
+          item.querySelector('[data-act="copy"]').addEventListener('click', async () => {
+            const payload = encodeMemoryPack(rec.payload);
+            await navigator.clipboard.writeText(payload);
+            alert('Memory pack copied.');
+          });
+          item.querySelector('[data-act="del"]').addEventListener('click', () => {
+            const next = loadStore().filter(x => x.id !== rec.id);
+            saveStore(next);
+            renderMemory();
+          });
+          els.memoryList.appendChild(item);
+        }
+      }
+
+      function executeCurrent() {
+        const src = els.source.value;
+        els.runStatus.textContent = 'running';
+        els.runStatus.className = 'v warn';
+        els.runOut.textContent = '// executing…';
+        const res = runSandboxed(src, {
+          timeoutMs: els.timeoutMs.value,
+          maxOps: els.maxOps.value,
+          input: 64
+        });
+        els.runOps.textContent = String(res.ops);
+        els.runElapsed.textContent = String(res.elapsed) + ' ms';
+        if (res.ok) {
+          els.runStatus.textContent = res.timedOut ? 'completed (timeout flag)' : 'ok';
+          els.runStatus.className = 'v ok';
+          els.runType.textContent = Array.isArray(res.result) ? 'array' : typeof res.result;
+          els.runOut.textContent = safeStringify(res.result);
+        } else {
+          els.runStatus.textContent = 'error';
+          els.runStatus.className = 'v bad';
+          els.runType.textContent = '—';
+          els.runOut.textContent = res.error;
+        }
+      }
+
+      document.querySelectorAll('nav button').forEach(btn => {
+        btn.addEventListener('click', () => setView(btn.dataset.view));
+      });
+
+      els.btnGenerate.addEventListener('click', () => {
+        els.source.value = buildProgram(els.seed.value || 'seed', els.complexity.value);
+        updateStatsFromSource();
+      });
+
+      els.btnMutate.addEventListener('click', () => {
+        els.source.value = mutateSource(els.source.value || buildProgram(els.seed.value || 'seed', els.complexity.value), els.seed.value || 'seed');
+        updateStatsFromSource();
+      });
+
+      els.btnCanonical.addEventListener('click', () => {
+        els.source.value = canonicalizeSource(els.source.value || '');
+        updateStatsFromSource();
+      });
+
+      els.btnRun.addEventListener('click', () => { setView('run'); executeCurrent(); });
+      els.btnRun2.addEventListener('click', executeCurrent);
+      els.btnInjectSample.addEventListener('click', () => {
+        els.source.value = [
+          'const x = (args.input + 7) | 0;',
+          'const y = (x * 3) ^ 11;',
+          'return { x, y, folded: (y >>> 0).toString(16) };'
+        ].join('\n');
+        updateStatsFromSource();
+      });
+
+      els.btnSave.addEventListener('click', () => {
+        const rec = makeMemoryRecord(els.source.value, els.seed.value || 'seed');
+        const records = loadStore();
+        records.push(rec);
+        saveStore(records);
+        setView('memory');
+      });
+
+      els.btnExport.addEventListener('click', () => {
+        const records = loadStore();
+        const blob = new Blob([JSON.stringify(records, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'sovereign-code-memory-pack.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+
+      els.btnImport.addEventListener('click', () => els.importFile.click());
+      els.importFile.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const text = await file.text();
+        const parsed = JSON.parse(text);
+        const records = Array.isArray(parsed) ? parsed : [];
+        saveStore(records);
+        renderMemory();
+        e.target.value = '';
+      });
+
+      els.btnClear.addEventListener('click', () => {
+        if (confirm('Clear all stored memory entries?')) {
+          saveStore([]);
+          renderMemory();
+        }
+      });
+
+      els.source.addEventListener('input', updateStatsFromSource);
+      els.seed.addEventListener('input', updateStatsFromSource);
+
+      // boot
+      els.source.value = buildProgram(els.seed.value, els.complexity.value);
+      updateStatsFromSource();
+      renderMemory();
+    })();
+  </script>
+</body>
+</html>
