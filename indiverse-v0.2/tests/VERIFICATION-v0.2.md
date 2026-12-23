@@ -1,0 +1,10 @@
+# Verified results, v0.2
+
+- PASS original v0.1 full smoke regression: Kotlin linguistics + patterns, procedural recipe roundtrip, 129,000 stage points, free-text live branch and insertion/removal, continuation while playing, no uncaught browser errors, real bundled TTS 77,800 PCM samples. This regression was run prior to final CC0 mesh addition; final browser experiential test exercised new stage and mesh.
+- PASS final Vite production build, TypeScript check.
+- PASS actual Klein branching unit regression: original prefix, distinct futures and physiology body states.
+- PASS final world unit: concrete key extraction from user-directed AutoNovel request, object containment and quest, invalid cross-room transfer rejection, alternate drop, ATO involution, tamper detection, recipe reuse, partial address, semantic conditions, skin palette, both original and retargeted articulated meshes finite/scatter valid.
+- PASS final browser experiential smoke on 412×850 viewport: AutoNovel generated situation, world graph and procedural assets, CC0 skin selected, pickup and give verified, goal fulfilled, two recipes persisted, replay and alternative drop, analogous action reuse, autonomous repeated actions completed goal, persisted graph after reload; no uncaught JS exceptions. See logs and actual screenshot.
+- PASS Android native Java compilation, D8 dex conversion, asset compilation, zipalign, debug signing, APK cryptographic verification (v2 and v3), manifest package org.indiverse.video, v0.2, API 26–35. Warning: D8 Kotlin 2.1 metadata newer than supported metadata 2.0; runtime verification required.
+- NOT TESTED: APK launch on device/emulator (no accessible emulator/ADB/KVM), native Kotlin reflective Moshi runtime, Android voice and recording, photo chooser and download. No assertion of device performance or native functional correctness.
+- NOT IMPLEMENTED: full LIGHT curriculum/dataset/inference, neural Five Dollar Model weights, generalized collider physics, complete real Human Design chart gating, independent licensed facial morph targets, full sensory/experiential learning, complete narrative restoration after reload.

@@ -1,0 +1,6 @@
+{
+  "name": "Prism Keys",
+  "description": "System-wide offline-first Android smart keyboard with computational linguistics, rephrasing, clarity analysis, receipts verification, math reasoning, etymology, pattern discovery, procedural visual studio, speaker-aware voice, developer sandbox, and macro automation.",
+  "requestFramePermissions": ["RECORD_AUDIO"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

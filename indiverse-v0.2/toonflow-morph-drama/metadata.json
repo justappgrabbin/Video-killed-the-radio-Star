@@ -1,0 +1,6 @@
+{
+  "name": "Toonflow",
+  "description": "AI creation workbench for short dramas, animated comics, storyboards, and infinite-canvas production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

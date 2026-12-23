@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Prism Keys</string>
+    <string name="ime_service_label">Prism Keys</string>
+    <string name="subtype_en_us">English (US) · Adaptive</string>
+    <string name="subtype_es">Español · Adaptive</string>
+    <string name="subtype_fr">Français · Adaptive</string>
+    <string name="subtype_de">Deutsch · Adaptive</string>
+    <string name="subtype_multilingual">Multilingual · Code &amp; Math</string>
+    <string name="cd_keyboard_switch">Switch input method</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_shift">Shift</string>
+    <string name="cd_enter">Enter</string>
+    <string name="cd_space">Space</string>
+    <string name="cd_mic">Voice dictation</string>
+    <string name="cd_expand_workspace">Toggle analytical workspace</string>
+    <string name="cd_incognito_badge">Incognito mode active</string>
+</resources>

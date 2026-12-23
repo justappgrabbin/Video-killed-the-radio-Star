@@ -1,0 +1,56 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> react-example@0.0.0 build
+> vite build
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:22:40). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.4.5 building client environment for production...
+transforming...
+✓ 1760 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                 0.99 kB │ gzip:   0.45 kB
+dist/assets/grok.matte-BelL4d0J.png                             4.23 kB
+dist/assets/codex.matte-CNJ8du0I.png                            4.45 kB
+dist/assets/work-crew.matte-BWEr50jW.png                        4.98 kB
+dist/assets/larry-claude.matte-DkMtsIc2.png                     5.05 kB
+dist/assets/kimmy.matte-C-F61ecS.png                            5.77 kB
+dist/assets/copilot.matte-CbJSms2I.png                          5.86 kB
+dist/assets/gpt.matte-CY9jx0-p.png                              6.54 kB
+dist/assets/gemini.matte-DUKXFOV4.png                           6.57 kB
+dist/assets/char_su_wan_1797875238416.matte-DXuQsCaU.png        6.90 kB
+dist/assets/char_lin_shen_1797875238266.matte-Ba7w4ciL.png      6.99 kB
+dist/assets/take-6-5i_prTl5.mp3                                25.96 kB
+dist/assets/take-3-6GApNEjh.mp3                                26.34 kB
+dist/assets/take-5-Co7d7Ttk.mp3                                26.92 kB
+dist/assets/take-2-4nuLD-GS.mp3                                27.88 kB
+dist/assets/take-4-V3Fzas-P.mp3                                29.22 kB
+dist/assets/take-7-CLQa5Pck.mp3                                31.72 kB
+dist/assets/take-1-BdPvokJC.mp3                                52.84 kB
+dist/assets/grok-BrLWE0xL.jpg                                  86.20 kB
+dist/assets/codex-B2LoIBSP.jpg                                103.28 kB
+dist/assets/work-crew-BNDhUBOK.jpg                            112.59 kB
+dist/assets/copilot-D2jAiKa4.jpg                              136.18 kB
+dist/assets/kimmy-B4-wsetm.jpg                                151.89 kB
+dist/assets/larry-claude-txluNDm8.jpg                         168.47 kB
+dist/assets/gemini-BEPAiEqH.jpg                               169.18 kB
+dist/assets/gpt-ByN3X4lQ.jpg                                  199.43 kB
+dist/assets/tense-electronic-BYyPUKND.mp3                     241.15 kB
+dist/assets/acoustic-indie-BbdSnnuj.mp3                       400.76 kB
+dist/assets/cinematic-sorrow-Dfk2Ls1Y.mp3                     400.76 kB
+dist/assets/upbeat-pop-gjCE7V2C.mp3                           400.76 kB
+dist/assets/dark-ambient-CJxWfZ8X.mp3                         420.61 kB
+dist/assets/worker-CIS_a7rn.js                              1,368.02 kB
+dist/assets/pdf.worker.min-yatZIOMy.mjs                     1,375.83 kB
+dist/assets/index-rf0q7dxH.css                                 62.65 kB │ gzip:  10.90 kB
+dist/assets/pdf-rO2GdHpu.js                                   329.10 kB │ gzip:  96.70 kB
+dist/assets/index-ApT7Rcfn.js                               1,115.94 kB │ gzip: 336.42 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.29s

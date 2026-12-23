@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import { buildNovel } from '../src/swarm/novel';
+import { SwarmMemory } from '../src/swarm/memory';
+import { actions, applyAction, choose, createWorld, eventBeat, learn, reuse, verifyRecipe } from '../src/interactive/world';
+import { semanticPrompt } from '../src/interactive/semantic';
+import { applySkin, SKINS } from '../src/interactive/skin';
+const names={lead:'Lin Shen',other:'Su Wan'}, memory=new SwarmMemory();
+const request='Lin Shen finds a key. Su Wan opens the door.';
+const drama=buildNovel({seed:5,flavor:'drama',names,request,taste:memory});
+const world=createWorld(drama,names,5,{},request);
+assert.equal(world.objects[0].name,'key');
+const get=actions(world,'lead').find(a=>a.verb==='get')!;
+const r=learn(world,get);assert.ok(verifyRecipe(r));assert.equal(r.after.objects[0].parent,'lead');assert.equal(world.objects[0].parent,'scene');
+const give=choose(r.after,[r])!;assert.equal(give.verb,'give');
+const success=learn(r.after,give);assert.ok(success.after.quest.done);assert.equal(success.after.actors.other.trust,1);assert.ok(verifyRecipe(success));
+assert.deepEqual(reuse(world,r),get);assert.equal(eventBeat(r.after,success).frame,'two');
+const drop=learn(r.after,{actor:'lead',verb:'drop',target:get.target});assert.equal(drop.after.quest.done,false);assert.equal(drop.after.actors.lead.tension,1);
+const moved=applyAction(r.after,{actor:'other',verb:'move',target:'quiet'}).world;assert.throws(()=>applyAction(moved,give),/not reachable/);
+assert.ok(!verifyRecipe({...success,outcome:'tampered'}));
+assert.deepEqual(semanticPrompt('key',5,'object'),semanticPrompt('key',5,'object'));assert.notDeepEqual(semanticPrompt('key',5,'object').features,semanticPrompt('tree',5,'object').features);
+const orig=[[1,2,3],[5,5,5],[6,6,6],[3,4,5],[7,7,7],[8,8,8]];assert.notDeepEqual(applySkin(orig,SKINS[0]),orig);assert.deepEqual(applySkin(orig,SKINS[0])[0],orig[0]);
+console.log('PASS AutoNovel -> world graph -> get -> give -> quest, alternate drop, inaccessible transfer rejected, ATO involution, tamper detection, analogous recipe reuse, partial address, semantic vector, reversible material skin',success.address,success.unresolved, success.outcome);
+import { Body, type Pose } from '../src/swarm/body';
+const pose:Pose={root:[0,0,0],yaw:0,lean:[0,0,0],head:[0,0,0],shoulders:0,hands:[{at:[.40,1.1,.1],elbow:[0,0,-1],curl:0},{at:[-.40,1.1,.1],elbow:[0,0,-1],curl:0}],feet:[[.12,.09,0],[-.12,.09,0]]};
+const originalBody=new Body({full:0,curvy:0}), cc0Body=new Body({full:.6,curvy:1},'makehuman');
+for(const body of [originalBody,cc0Body]){body.pose(pose);assert.ok(body.v.every(Number.isFinite));assert.ok(body.n.every(Number.isFinite));const s=body.scatter(1000);assert.equal(s.kind.length,1000);assert.ok(s.tri.every(x=>x<body.v.length/3));}
+assert.notEqual(originalBody.v.length,cc0Body.v.length);console.log('PASS original and MakeHuman retargeted mesh articulation/scatter',originalBody.v.length/3,cc0Body.v.length/3);

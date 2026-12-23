@@ -1,0 +1,1 @@
+export function encode(p: { data: Uint8ClampedArray; W: number; H: number }, pt?: number): { cells: Array<{ cx: number; cy: number; hex: number; color: number }>; cols: number; rows: number; cw: number; ch: number };

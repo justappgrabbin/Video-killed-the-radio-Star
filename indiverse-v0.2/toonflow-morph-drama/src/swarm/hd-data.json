@@ -1,0 +1,1002 @@
+{
+"gates": {
+"1": {
+"bits": "111111",
+"name": "Self-Expression",
+"center": "g",
+"keyword": "Original self-expression and creative individuality",
+"pinyin": "Qián",
+"title": "The Creative",
+"judgement": "Origination, perseverance, and sustained creative power aligned with heaven."
+},
+"2": {
+"bits": "000000",
+"name": "Direction of the Self",
+"center": "g",
+"keyword": "Magnetic inner compass and natural receptivity to direction",
+"pinyin": "Kūn",
+"title": "The Receptive",
+"judgement": "Spacious devotion that receives, nurtures, and brings latent form to maturity."
+},
+"3": {
+"bits": "100010",
+"name": "Ordering",
+"center": "sacral",
+"keyword": "Ordering chaos and birthing mutation through patience",
+"pinyin": "Zhūn",
+"title": "Difficulty at the Beginning",
+"judgement": "Sprouting life ordering early chaos through patient allies and small steady steps."
+},
+"4": {
+"bits": "010001",
+"name": "Formulization",
+"center": "ajna",
+"keyword": "Mental formulization and testing logical answers",
+"pinyin": "Méng",
+"title": "Youthful Folly",
+"judgement": "Sincere inquiry seeking clear guidance; learning through respectful curiosity."
+},
+"5": {
+"bits": "111010",
+"name": "Fixed Rhythms",
+"center": "sacral",
+"keyword": "Fixed natural rhythms and patient attunement to timing",
+"pinyin": "Xū",
+"title": "Waiting (Nourishment)",
+"judgement": "Confident patience before the crossing—nourishing energy until timing ripens."
+},
+"6": {
+"bits": "010111",
+"name": "Friction",
+"center": "solarPlexus",
+"keyword": "Emotional friction, intimacy boundary, and peace-seeking",
+"pinyin": "Sòng",
+"title": "Conflict",
+"judgement": "Contention balanced by inner pause; seeking impartial synthesis before escalating."
+},
+"7": {
+"bits": "010000",
+"name": "Role of the Self",
+"center": "g",
+"keyword": "Interactive leadership and guiding collective direction",
+"pinyin": "Shī",
+"title": "The Army",
+"judgement": "Disciplined collective focus led by earned maturity and clear purpose."
+},
+"8": {
+"bits": "000010",
+"name": "Contribution",
+"center": "throat",
+"keyword": "Holding together through authentic creative contribution",
+"pinyin": "Bǐ",
+"title": "Holding Together",
+"judgement": "Voluntary union around a coherent centre—seeking shared resonance cleanly."
+},
+"9": {
+"bits": "111011",
+"name": "Focus",
+"center": "sacral",
+"keyword": "Concentrated focus on decisive small details",
+"pinyin": "Xiǎo Chù",
+"title": "The Taming Power of the Small",
+"judgement": "Subtle persistent focus accumulating strength through small, quiet refinements."
+},
+"10": {
+"bits": "110111",
+"name": "Behavior of the Self",
+"center": "g",
+"keyword": "Self-love, authentic behavior, and walking your own path",
+"pinyin": "Lǚ",
+"title": "Treading (Conduct)",
+"judgement": "Walking lightly alongside formidable forces through courtesy and self-awareness."
+},
+"11": {
+"bits": "111000",
+"name": "Ideas",
+"center": "ajna",
+"keyword": "Fluid stream of ideas and conceptual imagery",
+"pinyin": "Tài",
+"title": "Peace",
+"judgement": "Heaven and earth in harmonious circulation—prosperity through unobstructed exchange."
+},
+"12": {
+"bits": "000111",
+"name": "Caution",
+"center": "throat",
+"keyword": "Emotional caution and pausing until the mood opens voice",
+"pinyin": "Pǐ",
+"title": "Stagnation (Standstill)",
+"judgement": "When outer dialogue closes, withdraw silently to guard integrity and timing."
+},
+"13": {
+"bits": "101111",
+"name": "The Listener",
+"center": "g",
+"keyword": "Deep listening, holding secrets, and distilling shared history",
+"pinyin": "Tóng Rén",
+"title": "Fellowship",
+"judgement": "Open-hearted community in the clear light—uniting differences through shared spirit."
+},
+"14": {
+"bits": "111101",
+"name": "Power Skills",
+"center": "sacral",
+"keyword": "Fueling life-force toward empowering abundance",
+"pinyin": "Dà Yǒu",
+"title": "Possession in Great Measure",
+"judgement": "Abundant clarity stewarded humbly for the benefit of all."
+},
+"15": {
+"bits": "001000",
+"name": "Extremes",
+"center": "g",
+"keyword": "Extreme rhythms and inclusive love of human diversity",
+"pinyin": "Qiān",
+"title": "Modesty",
+"judgement": "Mountain beneath earth—true greatness levelling extremes with quiet grace."
+},
+"16": {
+"bits": "000100",
+"name": "Skills",
+"center": "throat",
+"keyword": "Disciplined skill-building and enthusiastic mastery",
+"pinyin": "Yù",
+"title": "Enthusiasm",
+"judgement": "Thunder sounding from the earth—contagious momentum attuned to rhythmic preparation."
+},
+"17": {
+"bits": "100110",
+"name": "Opinions",
+"center": "ajna",
+"keyword": "Logical patterns, foresight, and grounded opinions",
+"pinyin": "Suí",
+"title": "Following",
+"judgement": "Adapting naturally to the movement of the times without losing inner calm."
+},
+"18": {
+"bits": "011001",
+"name": "Correction",
+"center": "spleen",
+"keyword": "Alertness to flaws and perfecting health or systems",
+"pinyin": "Gǔ",
+"title": "Work on What Has Been Spoiled",
+"judgement": "Patient restoration—correcting inherited distortion from the root outward."
+},
+"19": {
+"bits": "110000",
+"name": "Wanting",
+"center": "root",
+"keyword": "Tribal sensitivity to basic needs, touch, and belonging",
+"pinyin": "Lín",
+"title": "Approach",
+"judgement": "Rising vitality meeting the world with generosity while remembering seasons shift."
+},
+"20": {
+"bits": "000011",
+"name": "The Now",
+"center": "throat",
+"keyword": "Awake presence and expressing what is true right now",
+"pinyin": "Guān",
+"title": "Contemplation (View)",
+"judgement": "Clear quiet observation from high vantage—revealing patterns through stillness."
+},
+"21": {
+"bits": "100101",
+"name": "The Hunter",
+"center": "heart",
+"keyword": "Material control, self-governance, and autonomous stewardship",
+"pinyin": "Shì Kè",
+"title": "Biting Through",
+"judgement": "Resolute action biting through obstacles to restore clean, fair order."
+},
+"22": {
+"bits": "101001",
+"name": "Openness",
+"center": "solarPlexus",
+"keyword": "Social openness, grace, and attentive listening when in mood",
+"pinyin": "Bì",
+"title": "Grace",
+"judgement": "Fire illuminating the foot of the mountain—beauty adorning substance without vanity."
+},
+"23": {
+"bits": "000001",
+"name": "Assimilation",
+"center": "throat",
+"keyword": "Assimilating insight into simple, clear language",
+"pinyin": "Bō",
+"title": "Splitting Apart",
+"judgement": "Shedding outdated outer structures cleanly while sheltering the living seed below."
+},
+"24": {
+"bits": "100000",
+"name": "Rationalization",
+"center": "ajna",
+"keyword": "Quiet mental recursion until silence yields insight",
+"pinyin": "Fù",
+"title": "Return (The Turning Point)",
+"judgement": "One yang line returning below—quiet organic renewal without forcing pace."
+},
+"25": {
+"bits": "100111",
+"name": "Spirit of the Self",
+"center": "g",
+"keyword": "Unconditional love and innocent spirit through shock",
+"pinyin": "Wú Wàng",
+"title": "Innocence (The Unexpected)",
+"judgement": "Spontaneous truth moving in alignment with nature rather than ulterior motive."
+},
+"26": {
+"bits": "111001",
+"name": "The Egoist",
+"center": "heart",
+"keyword": "Strategic storytelling, persuasion, and rested willpower",
+"pinyin": "Dà Chù",
+"title": "The Taming Power of the Great",
+"judgement": "Mountain holding heaven—accumulating deep strength and studying enduring wisdom."
+},
+"27": {
+"bits": "100001",
+"name": "Caring",
+"center": "sacral",
+"keyword": "Caring for life after anchoring your own nourishment",
+"pinyin": "Yí",
+"title": "Nourishment (Corners of the Mouth)",
+"judgement": "Attending carefully to what we take in and what words we nourish others with."
+},
+"28": {
+"bits": "011110",
+"name": "The Game Player",
+"center": "spleen",
+"keyword": "Facing fear in pursuit of authentic existential meaning",
+"pinyin": "Dà Guò",
+"title": "Preponderance of the Great",
+"judgement": "A beam bearing extraordinary weight—bold passage guided by stillness beneath."
+},
+"29": {
+"bits": "010010",
+"name": "The Abysmal",
+"center": "sacral",
+"keyword": "Total experiential commitment through an aligned 'Yes'",
+"pinyin": "Kǎn",
+"title": "The Abysmal (Water)",
+"judgement": "Water flowing endlessly through ravines—maintaining heart sincerity inside uncertainty."
+},
+"30": {
+"bits": "101101",
+"name": "Feelings",
+"center": "solarPlexus",
+"keyword": "Passionate longing and surrendering to lived experience",
+"pinyin": "Lí",
+"title": "The Clinging (Fire)",
+"judgement": "Luminosity depending on gentle fuel—radiant clarity rooted in receptivity."
+},
+"31": {
+"bits": "001110",
+"name": "Leading",
+"center": "throat",
+"keyword": "Democratic leadership speaking for future direction",
+"pinyin": "Xián",
+"title": "Influence (Wooing)",
+"judgement": "Lake atop mountain—receptive stillness welcoming authentic resonance and attraction."
+},
+"32": {
+"bits": "011100",
+"name": "Continuity",
+"center": "spleen",
+"keyword": "Instinctive nose for enduring value and steady continuity",
+"pinyin": "Héng",
+"title": "Duration",
+"judgement": "Thunder and wind in steady dance—enduring consistency inside ongoing motion."
+},
+"33": {
+"bits": "001111",
+"name": "Privacy",
+"center": "throat",
+"keyword": "Privacy, withdrawal, and distilling experience into memory",
+"pinyin": "Dùn",
+"title": "Retreat",
+"judgement": "Wise strategic stepping back before exhaustion, preserving strength and dignity."
+},
+"34": {
+"bits": "111100",
+"name": "Power",
+"center": "sacral",
+"keyword": "Raw sacral power awaiting genuine response",
+"pinyin": "Dà Zhuàng",
+"title": "The Power of the Great",
+"judgement": "Thunder above heaven—mighty force tempered by restraint and right timing."
+},
+"35": {
+"bits": "000101",
+"name": "Change",
+"center": "throat",
+"keyword": "Desire for new emotional experience and sharing the ride",
+"pinyin": "Jìn",
+"title": "Progress",
+"judgement": "Sun rising bright above earth—effortless expansion recognised in the open."
+},
+"36": {
+"bits": "101000",
+"name": "Crisis",
+"center": "solarPlexus",
+"keyword": "Crisis navigation leading to deep emotional maturity",
+"pinyin": "Míng Yí",
+"title": "Darkening of the Light",
+"judgement": "Guarding inner clarity quietly beneath heavy times through perseverance."
+},
+"37": {
+"bits": "101011",
+"name": "Friendship",
+"center": "solarPlexus",
+"keyword": "Warmth, loyalty, and reciprocal family/community bargains",
+"pinyin": "Jiā Rén",
+"title": "The Family (The Clan)",
+"judgement": "Warm inner order and sincere mutual trust anchoring outward action."
+},
+"38": {
+"bits": "110101",
+"name": "The Fighter",
+"center": "root",
+"keyword": "Stubborn individual struggle for meaningful purpose",
+"pinyin": "Kuí",
+"title": "Opposition",
+"judgement": "Fire rising while lake sinks—honouring distinct poles to find shared craft in small steps."
+},
+"39": {
+"bits": "001010",
+"name": "Provocation",
+"center": "root",
+"keyword": "Provocation stirring emotional spirit into awareness",
+"pinyin": "Jiǎn",
+"title": "Obstruction",
+"judgement": "Water above mountain—turning back to cultivate inner allies when the road blocks."
+},
+"40": {
+"bits": "010100",
+"name": "Aloneness",
+"center": "heart",
+"keyword": "Clear exchange balancing dedicated work with solitude",
+"pinyin": "Jiě",
+"title": "Deliverance",
+"judgement": "Thunder and rain releasing long tension—forgiving promptly and returning to ease."
+},
+"41": {
+"bits": "110001",
+"name": "Contraction",
+"center": "root",
+"keyword": "The start codon of human desire and experiential dreams",
+"pinyin": "Sǔn",
+"title": "Decrease",
+"judgement": "Paring away excess from below to enrich the higher vessel with simplicity."
+},
+"42": {
+"bits": "100011",
+"name": "Growth",
+"center": "sacral",
+"keyword": "Closing full cycles from entry through growth to release",
+"pinyin": "Yì",
+"title": "Increase",
+"judgement": "Wind and thunder mutually amplifying growth—generous overflow serving the whole."
+},
+"43": {
+"bits": "111110",
+"name": "Insight",
+"center": "ajna",
+"keyword": "Inner acoustic insight waiting for right invitation",
+"pinyin": "Guài",
+"title": "Breakthrough (Resoluteness)",
+"judgement": "Lake risen to heaven—decisive truth spoken cleanly without harsh violence."
+},
+"44": {
+"bits": "011111",
+"name": "Alertness",
+"center": "spleen",
+"keyword": "Instinctive alertness to past patterns and right allies",
+"pinyin": "Gòu",
+"title": "Coming to Meet",
+"judgement": "Gentle wind beneath heaven—meeting unexpected impulses with lucid awareness."
+},
+"45": {
+"bits": "000110",
+"name": "The Gatherer",
+"center": "throat",
+"keyword": "Coordinating tribal resources and material governance",
+"pinyin": "Cuì",
+"title": "Gathering Together",
+"judgement": "Lake above earth—uniting people around shared integrity and steady readiness."
+},
+"46": {
+"bits": "011000",
+"name": "Determination of the Self",
+"center": "g",
+"keyword": "Sensory love of the body and serendipity in the right place",
+"pinyin": "Shēng",
+"title": "Pushing Upward",
+"judgement": "Wood growing steadily from earth—patient step-by-step ascent without shortcuts."
+},
+"47": {
+"bits": "010110",
+"name": "Realization",
+"center": "ajna",
+"keyword": "Making sense of scattered memories into sudden realization",
+"pinyin": "Kùn",
+"title": "Oppression (Exhaustion)",
+"judgement": "Lake drained beneath water—testing sincerity and joy when outward means contract."
+},
+"48": {
+"bits": "011010",
+"name": "Depth",
+"center": "spleen",
+"keyword": "Intuitive depth and resourcefulness seeking mastery",
+"pinyin": "Jǐng",
+"title": "The Well",
+"judgement": "Wood drawing living water—unchanging community resource requiring clear maintenance."
+},
+"49": {
+"bits": "101110",
+"name": "Principles",
+"center": "solarPlexus",
+"keyword": "Sensitivity to principles, fairness, and relational revolutions",
+"pinyin": "Gé",
+"title": "Revolution (Molting)",
+"judgement": "Fire and water transforming one another—authentic renewal when the old skin is ready."
+},
+"50": {
+"bits": "011101",
+"name": "Values",
+"center": "spleen",
+"keyword": "Guarding communal values, laws, and sustaining care",
+"pinyin": "Dǐng",
+"title": "The Cauldron",
+"judgement": "Wood feeding fire inside a sacred vessel—refining raw experience into nourishing culture."
+},
+"51": {
+"bits": "100100",
+"name": "Shock",
+"center": "heart",
+"keyword": "Courageous initiation and steadiness through sudden shock",
+"pinyin": "Zhèn",
+"title": "The Arousing (Shock)",
+"judgement": "Double thunder—startling wakefulness dissolving into composed laughter and awe."
+},
+"52": {
+"bits": "001001",
+"name": "Stillness",
+"center": "root",
+"keyword": "Stillness that anchors pressure into sustained concentration",
+"pinyin": "Gèn",
+"title": "Keeping Still (Mountain)",
+"judgement": "Stillness resting upon stillness—quiet presence anchoring the whole nervous system."
+},
+"53": {
+"bits": "001011",
+"name": "Beginnings",
+"center": "root",
+"keyword": "Initiating gradual, organic cycles one step at a time",
+"pinyin": "Jiàn",
+"title": "Development (Gradual Progress)",
+"judgement": "Tree rooted steadily on the mountain—unhurried maturation building lasting bonds."
+},
+"54": {
+"bits": "110100",
+"name": "Drive",
+"center": "root",
+"keyword": "Drive for material rise and transformation through allies",
+"pinyin": "Guī Mèi",
+"title": "The Marrying Maiden",
+"judgement": "Honouring secondary roles and long-arc purpose within complex commitments."
+},
+"55": {
+"bits": "101100",
+"name": "Spirit",
+"center": "solarPlexus",
+"keyword": "Emotional and spiritual abundance born in changing moods",
+"pinyin": "Fēng",
+"title": "Abundance (Fullness)",
+"judgement": "Thunder and fire blazing together—radiant zenith lived cleanly without fear of eclipse."
+},
+"56": {
+"bits": "001101",
+"name": "Stimulation",
+"center": "throat",
+"keyword": "Storytelling from lived wandering that sparks reflection",
+"pinyin": "Lǚ",
+"title": "The Wanderer",
+"judgement": "Fire passing swiftly over the mountain—alert, light-footed poise across unfamiliar terrain."
+},
+"57": {
+"bits": "011011",
+"name": "Intuitive Clarity",
+"center": "spleen",
+"keyword": "Penetrating intuitive clarity in the acoustic present",
+"pinyin": "Xùn",
+"title": "The Gentle (Penetrating Wind)",
+"judgement": "Continuous gentle breeze—subtle persistence reaching deeper than blunt force."
+},
+"58": {
+"bits": "110110",
+"name": "Vitality",
+"center": "root",
+"keyword": "Vital joy in questioning and improving life's patterns",
+"pinyin": "Duì",
+"title": "The Joyous (Lake)",
+"judgement": "Lakes replenishing one another—shared delight, honest dialogue, and lightness of spirit."
+},
+"59": {
+"bits": "010011",
+"name": "Sexuality",
+"center": "sacral",
+"keyword": "Intimacy that dissolves aura barriers and sparks creation",
+"pinyin": "Huàn",
+"title": "Dispersion (Dissolution)",
+"judgement": "Wind over water—gently dissolving rigid barriers so stagnation flows again."
+},
+"60": {
+"bits": "110010",
+"name": "Acceptance",
+"center": "root",
+"keyword": "Accepting structure as the fertile vessel of innovation",
+"pinyin": "Jié",
+"title": "Limitation",
+"judgement": "Water held within lake banks—conscious structure turning boundless flow into craft."
+},
+"61": {
+"bits": "110011",
+"name": "Mystery",
+"center": "head",
+"keyword": "Mental contemplation of life's deep unknown mysteries",
+"pinyin": "Zhōng Fú",
+"title": "Inner Truth",
+"judgement": "Wind over lake—hollow open centre resonating with effortless sincerity."
+},
+"62": {
+"bits": "001100",
+"name": "Details",
+"center": "throat",
+"keyword": "Organizing factual details and naming concepts clearly",
+"pinyin": "Xiǎo Guò",
+"title": "Preponderance of the Small",
+"judgement": "Thunder above mountain—attending to modest, careful details while flying low."
+},
+"63": {
+"bits": "101010",
+"name": "Doubt",
+"center": "head",
+"keyword": "Logical doubt testing whether patterns actually hold",
+"pinyin": "Jì Jì",
+"title": "After Completion",
+"judgement": "Water and fire in exact alternation—alert poise just past peak achievement."
+},
+"64": {
+"bits": "010101",
+"name": "Confusion",
+"center": "head",
+"keyword": "Visual memory replay awaiting timeless insight",
+"pinyin": "Wèi Jì",
+"title": "Before Completion",
+"judgement": "Fire above water—calm careful ordering on the threshold of a new cycle."
+}
+},
+"trigrams": {
+"111": {
+"symbol": "☰",
+"pinyin": "Qián",
+"name": "The Creative",
+"image": "Heaven",
+"element": "Metal",
+"quality": "Strong, initiating, luminous clarity"
+},
+"000": {
+"symbol": "☷",
+"pinyin": "Kūn",
+"name": "The Receptive",
+"image": "Earth",
+"element": "Earth",
+"quality": "Yielding, sustaining, spacious container"
+},
+"100": {
+"symbol": "☳",
+"pinyin": "Zhèn",
+"name": "The Arousing",
+"image": "Thunder",
+"element": "Wood",
+"quality": "Sudden movement, awakening shock"
+},
+"010": {
+"symbol": "☵",
+"pinyin": "Kǎn",
+"name": "The Abysmal",
+"image": "Water",
+"element": "Water",
+"quality": "Flowing through depth, danger & courage"
+},
+"001": {
+"symbol": "☶",
+"pinyin": "Gèn",
+"name": "Keeping Still",
+"image": "Mountain",
+"element": "Earth",
+"quality": "Stillness, boundary, meditative pause"
+},
+"011": {
+"symbol": "☴",
+"pinyin": "Xùn",
+"name": "The Gentle",
+"image": "Wind / Wood",
+"element": "Wood",
+"quality": "Penetrating subtlety, steady influence"
+},
+"101": {
+"symbol": "☲",
+"pinyin": "Lí",
+"name": "The Clinging",
+"image": "Fire",
+"element": "Fire",
+"quality": "Clarity, radiance, interdependent warmth"
+},
+"110": {
+"symbol": "☱",
+"pinyin": "Duì",
+"name": "The Joyous",
+"image": "Lake",
+"element": "Metal",
+"quality": "Open expression, delight, reflection"
+}
+},
+"channels": [
+{
+"gates": [
+47,
+64
+],
+"name": "Abstraction",
+"circuit": "collective"
+},
+{
+"gates": [
+24,
+61
+],
+"name": "Awareness",
+"circuit": "individual"
+},
+{
+"gates": [
+4,
+63
+],
+"name": "Logic",
+"circuit": "collective"
+},
+{
+"gates": [
+17,
+62
+],
+"name": "Acceptance",
+"circuit": "collective"
+},
+{
+"gates": [
+23,
+43
+],
+"name": "Structuring",
+"circuit": "individual"
+},
+{
+"gates": [
+11,
+56
+],
+"name": "Curiosity",
+"circuit": "collective"
+},
+{
+"gates": [
+7,
+31
+],
+"name": "The Alpha",
+"circuit": "collective"
+},
+{
+"gates": [
+1,
+8
+],
+"name": "Inspiration",
+"circuit": "individual"
+},
+{
+"gates": [
+13,
+33
+],
+"name": "The Prodigal",
+"circuit": "collective"
+},
+{
+"gates": [
+10,
+20
+],
+"name": "Awakening",
+"circuit": "integration"
+},
+{
+"gates": [
+21,
+45
+],
+"name": "The Money Line",
+"circuit": "tribal"
+},
+{
+"gates": [
+12,
+22
+],
+"name": "Openness",
+"circuit": "individual"
+},
+{
+"gates": [
+35,
+36
+],
+"name": "Transitoriness",
+"circuit": "collective"
+},
+{
+"gates": [
+16,
+48
+],
+"name": "The Wavelength",
+"circuit": "collective"
+},
+{
+"gates": [
+20,
+57
+],
+"name": "The Brainwave",
+"circuit": "individual"
+},
+{
+"gates": [
+20,
+34
+],
+"name": "Charisma",
+"circuit": "integration"
+},
+{
+"gates": [
+25,
+51
+],
+"name": "Initiation",
+"circuit": "individual"
+},
+{
+"gates": [
+10,
+57
+],
+"name": "Perfected Form",
+"circuit": "integration"
+},
+{
+"gates": [
+5,
+15
+],
+"name": "Rhythm",
+"circuit": "collective"
+},
+{
+"gates": [
+2,
+14
+],
+"name": "The Beat",
+"circuit": "individual"
+},
+{
+"gates": [
+29,
+46
+],
+"name": "Discovery",
+"circuit": "collective"
+},
+{
+"gates": [
+10,
+34
+],
+"name": "Exploration",
+"circuit": "individual"
+},
+{
+"gates": [
+26,
+44
+],
+"name": "Surrender",
+"circuit": "tribal"
+},
+{
+"gates": [
+37,
+40
+],
+"name": "Community",
+"circuit": "tribal"
+},
+{
+"gates": [
+27,
+50
+],
+"name": "Preservation",
+"circuit": "tribal"
+},
+{
+"gates": [
+34,
+57
+],
+"name": "Power",
+"circuit": "integration"
+},
+{
+"gates": [
+6,
+59
+],
+"name": "Mating / Intimacy",
+"circuit": "tribal"
+},
+{
+"gates": [
+42,
+53
+],
+"name": "Maturation",
+"circuit": "collective"
+},
+{
+"gates": [
+3,
+60
+],
+"name": "Mutation",
+"circuit": "individual"
+},
+{
+"gates": [
+9,
+52
+],
+"name": "Concentration",
+"circuit": "collective"
+},
+{
+"gates": [
+18,
+58
+],
+"name": "Judgment",
+"circuit": "collective"
+},
+{
+"gates": [
+28,
+38
+],
+"name": "Struggle",
+"circuit": "individual"
+},
+{
+"gates": [
+32,
+54
+],
+"name": "Transformation",
+"circuit": "tribal"
+},
+{
+"gates": [
+19,
+49
+],
+"name": "Synthesis",
+"circuit": "tribal"
+},
+{
+"gates": [
+39,
+55
+],
+"name": "Emoting",
+"circuit": "individual"
+},
+{
+"gates": [
+30,
+41
+],
+"name": "Recognition",
+"circuit": "collective"
+}
+],
+"wheel": [
+41,
+19,
+13,
+49,
+30,
+55,
+37,
+63,
+22,
+36,
+25,
+17,
+21,
+51,
+42,
+3,
+27,
+24,
+2,
+23,
+8,
+20,
+16,
+35,
+45,
+12,
+15,
+52,
+39,
+53,
+62,
+56,
+31,
+33,
+7,
+4,
+29,
+59,
+40,
+64,
+47,
+6,
+46,
+18,
+48,
+57,
+32,
+50,
+28,
+44,
+1,
+43,
+14,
+34,
+9,
+5,
+26,
+11,
+10,
+58,
+38,
+54,
+61,
+60
+]
+}

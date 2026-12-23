@@ -1,0 +1,2 @@
+export interface Record_ { successes: number; failures: number; uses: number }
+export class PressureMesh { memory: Map<string, Record_>; register(id: string, o?: { availability?: number; competence?: number }): this; press(id: string, o?: { need?: number; urgency?: number; unresolved?: number; salience?: number }): number; release(id: string): void; memoryStrength(id: string): number; weight(from: string, to: string, resonance?: number): number; record(id: string, success: boolean): Record_ }

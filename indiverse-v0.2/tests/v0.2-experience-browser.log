@@ -1,0 +1,17 @@
+Interactive video: http://127.0.0.1:4173
+Prism Kotlin bridge on 127.0.0.1:8765
+PASS AutoNovel creates relational room, cast, objects and quest The Other Passport [
+  { id: 'object-0', name: 'message', parent: 'scene', portable: true }
+]
+PASS interactive user change, real consequence, articulated action shot, scene props and goal [
+  'Lin Shen picks up the message.',
+  'Lin Shen gives the message to Su Wan. The shared goal is fulfilled.'
+]
+PASS persistent addressed ATO recipes [
+  'macro:dimension=Evolution|gate=8|line=1|scope=Personal',
+  'macro:dimension=Evolution|gate=8|line=1|scope=Personal'
+]
+PASS replay and alternative consequence, analogous action reused
+PASS autonomous repeated decisions complete quest
+PASS persistence across reload
+PASS no uncaught browser exceptions

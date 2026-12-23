@@ -1,0 +1,30 @@
+../toonflow-morph-drama (4)(1).zip
+SHA256: b93b1f8981187c91e5647b9036f8cf179580b6ac9c42bc031c2872f3bb9044b6
+Unchanged original file entries: 149
+Modified:
+toonflow-morph-drama/src/components/MorphDramaView.tsx
+toonflow-morph-drama/src/index.css
+toonflow-morph-drama/src/swarm/stage.ts
+toonflow-morph-drama/index.html
+toonflow-morph-drama/server.ts
+../procedural-visual-keyboard-dec-14-2026-10-59-34-pm.zip
+SHA256: 6311ec7df356182c62fd5a88b1641804249857b7c962b849392cdf6e2a19d9e2
+Unchanged original file entries: 79
+Modified:
+
+Original archives preserved outside this derived source tree. No source removed.
+All Klein vendor code, narrative, physiology, Mind/PressureMesh, Human Design and voice source files byte-identical to source archive. Five original Kotlin engine files compiled unchanged. Stage changes are additive integration hooks; original rendering, animation and recording algorithms retained.
+
+V0.2 baseline Synthia-Interactive-Video-Engine-v0.1.zip SHA256 219e73027aa8ad9ffec8deba1eebee675fd38baba54b776711910a363973d462
+Unchanged non-generated baseline entries: 240
+Modified:
+README.md
+prism-bridge/src/Bridge.kt
+toonflow-morph-drama/src/components/MorphDramaView.tsx
+toonflow-morph-drama/src/interactive/branch.ts
+toonflow-morph-drama/src/interactive/prism.ts
+toonflow-morph-drama/src/swarm/body.ts
+toonflow-morph-drama/src/swarm/stage.ts
+Missing:
+
+Original archives are untouched; no .git histories were present in ZIPs; no Git history was rewritten.

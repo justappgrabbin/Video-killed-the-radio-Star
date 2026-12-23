@@ -1,0 +1,2 @@
+export interface Felt { dominantWant: string; wantStrength: number; topThreat: string | null; threatStrength: number; tonic: number; phasic: number; feltState: string }
+export class PhysiologyMetabolism { step(o?: { inputText?: string; environment?: { fieldCoherence?: number; gapPressure?: number; hypothesisMass?: number; transitActivation?: number; stageProgress?: number } }): Felt; observationMade(gate?: number): Felt; satiate(motive: string, amount?: number): Felt; feltState(): Felt }

@@ -1,0 +1,552 @@
+[
+  {
+    "path": "keyboard/.aistudio/artifacts/brain/8eb4dccc-66e2-4a56-953f-ba8010a0a2e5/.system_generated/logs/media/step_1_media_0.txt",
+    "sha256": "fef169a88e20d6e2a0e30304947c5e27bd9942cdc42d004b0ece091a8811a1c1",
+    "bytes": 25142
+  },
+  {
+    "path": "keyboard/public/assets/aistudio/Paste_December_14__2026_-_10_38PM_fef169a8",
+    "sha256": "fef169a88e20d6e2a0e30304947c5e27bd9942cdc42d004b0ece091a8811a1c1",
+    "bytes": 25142
+  },
+  {
+    "path": "prism-bridge/build/prism.jar",
+    "sha256": "9ff2c033cec643de4a17235f7a062425558908d8fc8c45feadb9f5756a42edb1",
+    "bytes": 234458
+  },
+  {
+    "path": "prism-bridge/build/runtime/annotations-13.0.jar",
+    "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+    "bytes": 17536
+  },
+  {
+    "path": "prism-bridge/build/runtime/kotlin-reflect-2.1.20.jar",
+    "sha256": "419778f2b7a826bad6ee2ca1e4bdebe639ab306d2904fa3ef2a308ecfaab3811",
+    "bytes": 3081304
+  },
+  {
+    "path": "prism-bridge/build/runtime/kotlin-stdlib-2.1.20.jar",
+    "sha256": "1bcc74e8ce84e2c25eaafde10f1248349cce3062b6e36978cbeec610db1e930a",
+    "bytes": 1724057
+  },
+  {
+    "path": "prism-bridge/build/runtime/moshi-1.15.2.jar",
+    "sha256": "767f7592c6c61eb693549a26d333c121f5383826bd287b899867aa326dae55e4",
+    "bytes": 162258
+  },
+  {
+    "path": "prism-bridge/build/runtime/moshi-kotlin-1.15.2.jar",
+    "sha256": "5c39cd77e83b111af9c54708173af96a89fd3b09d15019a11da355e83e97d75a",
+    "bytes": 19519
+  },
+  {
+    "path": "prism-bridge/build/runtime/okio-jvm-3.7.0.jar",
+    "sha256": "d8b35adc28768f43ae5afe6a7d1aa2a878ba51e0b96a4f308811f3b1f5b13e55",
+    "bytes": 360630
+  },
+  {
+    "path": "tests/v0.2-android-build.log",
+    "sha256": "86092d894bea08f180c927eb7e760b42e1b7bdb451e7eb21f2a44c310dccba39",
+    "bytes": 597703
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/acoustic-indie-BbdSnnuj.mp3",
+    "sha256": "54bec59f6146fd3823bb57ff8aecbae2e20b33eb3d8bd7827071bb85d09601c3",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/char_lin_shen_1797875238266.matte-Ba7w4ciL.png",
+    "sha256": "b2bd50744f33e5df1bf01d1497a4f417ebb84ea7804b8a011601c79b5e6ad9d1",
+    "bytes": 6999
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/char_su_wan_1797875238416.matte-DXuQsCaU.png",
+    "sha256": "8b33d413922ad6b3672d0e4adf0d003b4c065808b95454b98599b147140a1ded",
+    "bytes": 6900
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/cinematic-sorrow-Dfk2Ls1Y.mp3",
+    "sha256": "60cd3d6cb57519bf26af05bb6f2b4a91dd5d6767c3c8d98912f0ec14dbf36c4f",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/codex-B2LoIBSP.jpg",
+    "sha256": "498171739a428e383af1764d7e962f8e15a2d48ceefa3fb74331303451aa4622",
+    "bytes": 103280
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/codex.matte-CNJ8du0I.png",
+    "sha256": "7bfb2160205be9ec99297554cb7bfc2b3c59b669001ceefdf61a4abda7356826",
+    "bytes": 4458
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/copilot-D2jAiKa4.jpg",
+    "sha256": "85583b1a15dd7441555ef6fa09549d7bab8064c749fd68b9b7d76c50c6e5e4f3",
+    "bytes": 136185
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/copilot.matte-CbJSms2I.png",
+    "sha256": "4bd7412852743844693b24102281c1c017381d9a739213e23293f4b192601f6a",
+    "bytes": 5861
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/dark-ambient-CJxWfZ8X.mp3",
+    "sha256": "275a8d1018c9c9f29906d5982cf3246223f949a4ea0858fdc872343899887603",
+    "bytes": 420616
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/gemini-BEPAiEqH.jpg",
+    "sha256": "7e71bba4350aae98741a40a9fc4841a2bcd078baf391069e9df510909c86b538",
+    "bytes": 169188
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/gemini.matte-DUKXFOV4.png",
+    "sha256": "34059ad2c942d50664129014cc3a2f2911bb2a12cb17edfaffd1022a8975be58",
+    "bytes": 6572
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/gpt-ByN3X4lQ.jpg",
+    "sha256": "0b759753bccf87107d4b5e34b0640be816a00e8c7c12728f340a84631ea52393",
+    "bytes": 199431
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/gpt.matte-CY9jx0-p.png",
+    "sha256": "4374a7cf9bf419b68115c313f0b65a89bdcc0954efd67656819cc81b5eb70132",
+    "bytes": 6547
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/grok-BrLWE0xL.jpg",
+    "sha256": "8e469b479c86190988d96a37cef04c1a9cde8cb522b19d64982bdf2910daaa4a",
+    "bytes": 86206
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/grok.matte-BelL4d0J.png",
+    "sha256": "2e1cb5b46e15dc57edb7f2c33dc4d7abda253354814fa14092957a8c3ed07412",
+    "bytes": 4231
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/index-Bmxv1LDu.js",
+    "sha256": "7ac8aed931f0fefc2e4d3de664d593afd2c114c2aaf526035e3e610a5b8e374f",
+    "bytes": 1806122
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/index-RYxN_7FT.css",
+    "sha256": "2e65665bf70ec47fb192ec33df3a6fe2987632f2366a58a7a07b3c2cc105a0d5",
+    "bytes": 63638
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/kimmy-B4-wsetm.jpg",
+    "sha256": "4995329daabfc859c1d9004309d59f04d544ada3514d7ba286d04d582c64d25b",
+    "bytes": 151893
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/kimmy.matte-C-F61ecS.png",
+    "sha256": "04c9840207e17c569ef8d9909cf1c4af0ad3315f011cbcd70023f986c8b00585",
+    "bytes": 5772
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/larry-claude-txluNDm8.jpg",
+    "sha256": "e9c2f70ecadfc47dce0dc1cb014ceb77f9b39eb343fc2a3b86906eebb5b873da",
+    "bytes": 168472
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/larry-claude.matte-DkMtsIc2.png",
+    "sha256": "5ff2f58395f9c03e020bd7d00e8a72efd75ad6fb628769875d02113751ab0c2b",
+    "bytes": 5055
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/pdf-rO2GdHpu.js",
+    "sha256": "d655400d58653adb32e53b7dd5d8d36a8bebf3f3a47d6f3b4200f8328e6e3914",
+    "bytes": 329104
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/pdf.worker.min-yatZIOMy.mjs",
+    "sha256": "1baa1844c89c80a5b2797c916e75ab29254be46d8e9cb53cb6364d7aad84be36",
+    "bytes": 1375838
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-1-BdPvokJC.mp3",
+    "sha256": "bc9eba32b95792ec28b0060310bdcb4dac839229ac47fddb3343f43b703dc7ef",
+    "bytes": 52845
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-2-4nuLD-GS.mp3",
+    "sha256": "b17ecdb9f8e5b4791472db8fd5ee74b675e57c2af64e54e919efb97b3c5caa94",
+    "bytes": 27885
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-3-6GApNEjh.mp3",
+    "sha256": "4f3cfa165b3aa29e12a15ec94bb2dd6997f0613794adceec651b2806de4e35c2",
+    "bytes": 26349
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-4-V3Fzas-P.mp3",
+    "sha256": "ead81d63489c9cbbd9bc991a4f9c2dbdb69e0cb0c4d4cbb5b5dae6e82eee3c78",
+    "bytes": 29229
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-5-Co7d7Ttk.mp3",
+    "sha256": "cdfb0744e86f047102606a24c88c3fd7152cf8c0cf70e7225b7d207fd3088ec3",
+    "bytes": 26925
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-6-5i_prTl5.mp3",
+    "sha256": "53db632c23faa0aba8e23fb2ca88835a64573b8b7751f8860ebf89557eb44f6e",
+    "bytes": 25965
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/take-7-CLQa5Pck.mp3",
+    "sha256": "4b3cf422afe0ff454b2fefcc30015219d051021d70a3154618bfdef2864e7fa4",
+    "bytes": 31725
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/tense-electronic-BYyPUKND.mp3",
+    "sha256": "b9f1618bf433d8e161d5d2e129d570adc4cb0ccac761852d927831857011c25c",
+    "bytes": 241155
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/upbeat-pop-gjCE7V2C.mp3",
+    "sha256": "c181a188a1e48d804892028c0a59b547f2a107bbae2d9ec83337496200aceae8",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/work-crew-BNDhUBOK.jpg",
+    "sha256": "e86ff03d117bafb8118ecd862bff6ae311ba86c34117b8bde81bee3f81603e02",
+    "bytes": 112593
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/work-crew.matte-BWEr50jW.png",
+    "sha256": "4c40ea8dbcacda1b002be5aa9b999f667a26e91114d4b0b6f1c7722b852b9457",
+    "bytes": 4983
+  },
+  {
+    "path": "toonflow-morph-drama/dist/assets/worker-CIS_a7rn.js",
+    "sha256": "7bf79703a1356ee1a7f4b2db23e79f8e57e41c83f7f9f1518d4492fe3a359a6d",
+    "bytes": 1368029
+  },
+  {
+    "path": "toonflow-morph-drama/dist/fonts/inter.ttf",
+    "sha256": "db2007cac3f58427030755b0ff368cceef98dc503cf6d3d2aa366a4743f9749f",
+    "bytes": 66592
+  },
+  {
+    "path": "toonflow-morph-drama/dist/fonts/jetbrains_mono.ttf",
+    "sha256": "a187c78346862e42584d87a3b9d681b4f76860e8ccf0227ac970b1ccdc9df25c",
+    "bytes": 57404
+  },
+  {
+    "path": "toonflow-morph-drama/dist/fonts/space_grotesk.ttf",
+    "sha256": "fb761573c86732cc6a62fbdb7ac2134d532e683df3c9f969c50dee586aea834d",
+    "bytes": 31964
+  },
+  {
+    "path": "toonflow-morph-drama/dist/index.html",
+    "sha256": "dee427e2058997e5a04ee72aeced28fa8610b76ecf7f212ee2a1ad128b947803",
+    "bytes": 998
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/cheer.txt",
+    "sha256": "4a5dae6d60748f9686898be8c3bf1f6324e57f32d966089be4a5fcf42d84da1e",
+    "bytes": 61255
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/chicken.txt",
+    "sha256": "bbd87afc71b14d7a2112fb71026c3b0a1ffea0bfc82606b7ca70e2ea52675693",
+    "bytes": 120986
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/chuckle.txt",
+    "sha256": "23303ddb2486a332aa069e662114831715b2eda52790ff54033c5bd79e772668",
+    "bytes": 76482
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/cry.txt",
+    "sha256": "e354b76fbb80966a2618107ad4b332c33e5490521ad173f931e552e4888cca7f",
+    "bytes": 84504
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/explain.txt",
+    "sha256": "e41fddc2b9555d13563754a48f1398bd6042b289879c25b936381d54c4cdb2d3",
+    "bytes": 191095
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/happy.txt",
+    "sha256": "aed5d74a09adb09bfda34b58b34a717d515d94208807eecbdf6901ff1a42f8a1",
+    "bytes": 69960
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/hip.txt",
+    "sha256": "8fcc5c4c8d4c0d885a9b0e9a3462f9588980045b60b4ac6f014123754382af32",
+    "bytes": 108259
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/laugh.txt",
+    "sha256": "7b0dddd5056a1c15f310fc1f2fcb29fd58d522bbe75d085423ed88268f049194",
+    "bytes": 64722
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/quarrel.txt",
+    "sha256": "5fa3c9336fe6620c2cb1620ed689c927f92b01819a5e291407f23c5b2541a249",
+    "bytes": 80866
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/sad.txt",
+    "sha256": "73f643f9d5a3dbaa6572f2cd249f417910ad8a76a96b148b02422d2d16b007b3",
+    "bytes": 63660
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/sadwalk.txt",
+    "sha256": "74daedec9873335c66e53e9da34968f5b09513683fad66cb216b531bef177d3f",
+    "bytes": 55130
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/salsa.txt",
+    "sha256": "681c1f624496277f98981993b83bb92978986b31885570def25d2a2ae5c32113",
+    "bytes": 169712
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/scared.txt",
+    "sha256": "f23ee30b2a3be6223d1bc0118b2c066201a2fc8597785d9739ed29397bcfbf57",
+    "bytes": 67320
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/stand.txt",
+    "sha256": "c52ac2a29854a2d03928fd2f78c45a05646796053dc3a10fc5fe21e0c36fb513",
+    "bytes": 91485
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/wait.txt",
+    "sha256": "a3038b93216802bee339c5527decd5322a8a0e2d7ed249b5703da7911143db1d",
+    "bytes": 124291
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/walk.txt",
+    "sha256": "9197cbdb6b9e4ed6e73fd03f1a1c4f85595eb7231653fd87c239021a5aa14369",
+    "bytes": 30721
+  },
+  {
+    "path": "toonflow-morph-drama/dist/lessons/zombie.txt",
+    "sha256": "8e8fd84e0b92250ccdf41a3d0a946e054018ab82d3c3f7984c3114fb5ed4ffb9",
+    "bytes": 22610
+  },
+  {
+    "path": "toonflow-morph-drama/dist/logo.png",
+    "sha256": "f7dcd68febfad3733a6613b3950123f83edd77718d93aff0ce4a4cec4e957e8b",
+    "bytes": 56414
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/audio/acoustic-indie.mp3",
+    "sha256": "54bec59f6146fd3823bb57ff8aecbae2e20b33eb3d8bd7827071bb85d09601c3",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/audio/cinematic-sorrow.mp3",
+    "sha256": "60cd3d6cb57519bf26af05bb6f2b4a91dd5d6767c3c8d98912f0ec14dbf36c4f",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/audio/dark-ambient.mp3",
+    "sha256": "275a8d1018c9c9f29906d5982cf3246223f949a4ea0858fdc872343899887603",
+    "bytes": 420616
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/audio/tense-electronic.mp3",
+    "sha256": "b9f1618bf433d8e161d5d2e129d570adc4cb0ccac761852d927831857011c25c",
+    "bytes": 241155
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/audio/upbeat-pop.mp3",
+    "sha256": "c181a188a1e48d804892028c0a59b547f2a107bbae2d9ec83337496200aceae8",
+    "bytes": 400763
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/codex.jpg",
+    "sha256": "498171739a428e383af1764d7e962f8e15a2d48ceefa3fb74331303451aa4622",
+    "bytes": 103280
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/codex.matte.png",
+    "sha256": "7bfb2160205be9ec99297554cb7bfc2b3c59b669001ceefdf61a4abda7356826",
+    "bytes": 4458
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/copilot.jpg",
+    "sha256": "85583b1a15dd7441555ef6fa09549d7bab8064c749fd68b9b7d76c50c6e5e4f3",
+    "bytes": 136185
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/copilot.matte.png",
+    "sha256": "4bd7412852743844693b24102281c1c017381d9a739213e23293f4b192601f6a",
+    "bytes": 5861
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/gemini.jpg",
+    "sha256": "7e71bba4350aae98741a40a9fc4841a2bcd078baf391069e9df510909c86b538",
+    "bytes": 169188
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/gemini.matte.png",
+    "sha256": "34059ad2c942d50664129014cc3a2f2911bb2a12cb17edfaffd1022a8975be58",
+    "bytes": 6572
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/gpt.jpg",
+    "sha256": "0b759753bccf87107d4b5e34b0640be816a00e8c7c12728f340a84631ea52393",
+    "bytes": 199431
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/gpt.matte.png",
+    "sha256": "4374a7cf9bf419b68115c313f0b65a89bdcc0954efd67656819cc81b5eb70132",
+    "bytes": 6547
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/grok.jpg",
+    "sha256": "8e469b479c86190988d96a37cef04c1a9cde8cb522b19d64982bdf2910daaa4a",
+    "bytes": 86206
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/grok.matte.png",
+    "sha256": "2e1cb5b46e15dc57edb7f2c33dc4d7abda253354814fa14092957a8c3ed07412",
+    "bytes": 4231
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/kimmy.jpg",
+    "sha256": "4995329daabfc859c1d9004309d59f04d544ada3514d7ba286d04d582c64d25b",
+    "bytes": 151893
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/kimmy.matte.png",
+    "sha256": "04c9840207e17c569ef8d9909cf1c4af0ad3315f011cbcd70023f986c8b00585",
+    "bytes": 5772
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/larry-claude.jpg",
+    "sha256": "e9c2f70ecadfc47dce0dc1cb014ceb77f9b39eb343fc2a3b86906eebb5b873da",
+    "bytes": 168472
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/larry-claude.matte.png",
+    "sha256": "5ff2f58395f9c03e020bd7d00e8a72efd75ad6fb628769875d02113751ab0c2b",
+    "bytes": 5055
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-1.mp3",
+    "sha256": "bc9eba32b95792ec28b0060310bdcb4dac839229ac47fddb3343f43b703dc7ef",
+    "bytes": 52845
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-2.mp3",
+    "sha256": "b17ecdb9f8e5b4791472db8fd5ee74b675e57c2af64e54e919efb97b3c5caa94",
+    "bytes": 27885
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-3.mp3",
+    "sha256": "4f3cfa165b3aa29e12a15ec94bb2dd6997f0613794adceec651b2806de4e35c2",
+    "bytes": 26349
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-4.mp3",
+    "sha256": "ead81d63489c9cbbd9bc991a4f9c2dbdb69e0cb0c4d4cbb5b5dae6e82eee3c78",
+    "bytes": 29229
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-5.mp3",
+    "sha256": "cdfb0744e86f047102606a24c88c3fd7152cf8c0cf70e7225b7d207fd3088ec3",
+    "bytes": 26925
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-6.mp3",
+    "sha256": "53db632c23faa0aba8e23fb2ca88835a64573b8b7751f8860ebf89557eb44f6e",
+    "bytes": 25965
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/take-7.mp3",
+    "sha256": "4b3cf422afe0ff454b2fefcc30015219d051021d70a3154618bfdef2864e7fa4",
+    "bytes": 31725
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/work-crew.jpg",
+    "sha256": "e86ff03d117bafb8118ecd862bff6ae311ba86c34117b8bde81bee3f81603e02",
+    "bytes": 112593
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/cast/work-crew.matte.png",
+    "sha256": "4c40ea8dbcacda1b002be5aa9b999f667a26e91114d4b0b6f1c7722b852b9457",
+    "bytes": 4983
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/char_lin_shen_1797875238266.jpg",
+    "sha256": "6d6de903158022c7a45edbe5555c894ef83d343e2831595f6be8876d4b1f1041",
+    "bytes": 629948
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/char_lin_shen_1797875238266.matte.png",
+    "sha256": "b2bd50744f33e5df1bf01d1497a4f417ebb84ea7804b8a011601c79b5e6ad9d1",
+    "bytes": 6999
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/char_su_wan_1797875238416.jpg",
+    "sha256": "45004c11dc15889e4c06944e356be88e00a57dec1b6f1b5d2b4f3b76f5eebceb",
+    "bytes": 708925
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/char_su_wan_1797875238416.matte.png",
+    "sha256": "8b33d413922ad6b3672d0e4adf0d003b4c065808b95454b98599b147140a1ded",
+    "bytes": 6900
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/drama_jiangnan_cover_1797875239148.jpg",
+    "sha256": "c12ab51e288fd74c7906c5c74dabe9ddf53a0d2131c714d742f85e5bdc49ff25",
+    "bytes": 883554
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/drama_neon_courier_1797875239276.jpg",
+    "sha256": "e2da63fdc28f6d6027feaf78d412976f718ccf74c5e7e3e194c6038e707734ed",
+    "bytes": 998933
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/scene_courtyard_rain_1797875239543.jpg",
+    "sha256": "ca879343af09b6e2491497bcfbf15e23f9e506e75a55062d9397ae644fc952e8",
+    "bytes": 975817
+  },
+  {
+    "path": "toonflow-morph-drama/dist/src/assets/images/storyboard_roof_chase_1797875241028.jpg",
+    "sha256": "7576a606e6cc093b82f3b31f57845c3ca2ba2f6f9b0f0442df85aa00adc4e7ae",
+    "bytes": 919922
+  },
+  {
+    "path": "toonflow-morph-drama/dist/voice/kitten.onnx",
+    "sha256": "f7b0afcbee92870b32b8e0276d855b954dc25470c9f051b376ac7eee537c76fc",
+    "bytes": 24369971
+  },
+  {
+    "path": "toonflow-morph-drama/dist/voice/ort-glue.js",
+    "sha256": "745eb7c0ce6f18a6aa521971b2877babc7ffb27eecb58ab3bc6e5ef4692672e8",
+    "bytes": 24618
+  },
+  {
+    "path": "toonflow-morph-drama/dist/voice/ort.wasm",
+    "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+    "bytes": 11246032
+  },
+  {
+    "path": "toonflow-morph-drama/dist/voice/voices.bin",
+    "sha256": "9b416b8dea5b4ff098339c04856509b21b42a4274d12af3265f99c5fc06e6392",
+    "bytes": 3276800
+  },
+  {
+    "path": "toonflow-morph-drama/public/voice/kitten.onnx",
+    "sha256": "f7b0afcbee92870b32b8e0276d855b954dc25470c9f051b376ac7eee537c76fc",
+    "bytes": 24369971
+  },
+  {
+    "path": "toonflow-morph-drama/public/voice/ort.wasm",
+    "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+    "bytes": 11246032
+  },
+  {
+    "path": "toonflow-morph-drama/public/voice/voices.bin",
+    "sha256": "9b416b8dea5b4ff098339c04856509b21b42a4274d12af3265f99c5fc06e6392",
+    "bytes": 3276800
+  }
+]

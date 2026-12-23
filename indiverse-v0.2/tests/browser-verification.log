@@ -1,0 +1,10 @@
+Interactive video: http://127.0.0.1:4173
+Prism Kotlin bridge on 127.0.0.1:8765
+PASS original Kotlin linguistic/pattern engines {"language":"en","confidence":0.99,"predictions":[],"grammar":[],"patterns":[{"title":"Constant-Difference Progression (Δ = 2.0)","category":"NUMERICAL_SEQUENCE","status":"Mathematically Verified","confidence":0.97},{"title":"Cross-Domain Structural Comparison","category":"STRUCTURAL_ISOMORPHISM","status":"Weak / Superficial Similarity — Do Not Overclaim","confidence":0.2857142857142857}],"hash":"fad364e7"}
+PASS original Kotlin procedural generation and recipe roundtrip
+PASS stage actually rendered 129000
+PASS live UI branching preserves first shot and changes future 14 13
+PASS live procedural asset insertion and removal
+PASS playback stays running during second live branch
+PASS no uncaught browser errors
+PASS original bundled Kitten voice actually synthesizes audio { samples: 77800, peak: 0.700477659702301 }
