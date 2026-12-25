@@ -3,9 +3,11 @@ import express from 'express';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { GoogleGenAI } from '@google/genai';
+import { createCultivationHost } from './cultivation/local-host.mjs';
+import * as cultivationWorldOps from './src/interactive/world';
 
 const PORT = Number(process.env.PORT || 3000);
-const HOST = '0.0.0.0';
+const HOST = process.env.SYNTHIA_HOME && process.env.SYNTHIA_CULTIVATION_STATE ? '127.0.0.1' : '0.0.0.0';
 const MODEL_TEXT = 'gemini-helium';
 
 function getAiClient(): GoogleGenAI {
@@ -63,6 +65,18 @@ function extractErrorMessage(err: unknown): string {
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '12mb' }));
+  const cultivation = createCultivationHost({ ops: cultivationWorldOps });
+  app.post('/api/cultivation/:operation', async (req, res) => {
+    // One explicitly local, private training residence. Never expose through a public proxy.
+    const remote = req.socket.remoteAddress;
+    if (!['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(remote ?? '') || !/^localhost(?::\d+)?$|^127\.0\.0\.1(?::\d+)?$|^\[::1\](?::\d+)?$/.test(req.get('host') ?? '') || !req.is('application/json')) {
+      res.status(403).json({ error: 'Cultivation is local-only.' }); return;
+    }
+    const origin = req.get('origin');
+    if (origin && origin !== `http://${req.get('host')}`) { res.status(403).json({ error: 'Cross-origin cultivation is not permitted.' }); return; }
+    try { res.json(await cultivation(req.params.operation, req.body)); }
+    catch (error) { res.status(409).json({ error: extractErrorMessage(error) }); }
+  });
 
   app.post('/api/prism/:operation', async (req, res) => {
     if (!['analyze', 'visual'].includes(req.params.operation)) { res.status(404).json({error:'Unknown Prism operation'}); return; }
