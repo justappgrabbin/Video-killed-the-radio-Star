@@ -9,7 +9,10 @@
     "start": "NODE_ENV=production node server.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "synthia:body": "node tools/build-synthia-body.mjs",
+    "test:town": "node --import tsx --test tests/town.test.ts",
+    "test:synthia": "node --experimental-transform-types --test cultivation/world-port.test.mjs cultivation/town-port.test.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

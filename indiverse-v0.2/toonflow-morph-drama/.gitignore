@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Her body is built from her own source and never committed (tools/build-synthia-body.mjs)
+public/synthia/

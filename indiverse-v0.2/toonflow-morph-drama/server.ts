@@ -5,6 +5,7 @@ import path from 'node:path';
 import { GoogleGenAI } from '@google/genai';
 import { createCultivationHost } from './cultivation/local-host.mjs';
 import * as cultivationWorldOps from './src/interactive/world';
+import * as townOps from './src/town/town';
 
 const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.SYNTHIA_HOME && process.env.SYNTHIA_CULTIVATION_STATE ? '127.0.0.1' : '0.0.0.0';
@@ -65,7 +66,7 @@ function extractErrorMessage(err: unknown): string {
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '12mb' }));
-  const cultivation = createCultivationHost({ ops: cultivationWorldOps });
+  const cultivation = createCultivationHost({ ops: cultivationWorldOps, townOps });
   app.post('/api/cultivation/:operation', async (req, res) => {
     // One explicitly local, private training residence. Never expose through a public proxy.
     const remote = req.socket.remoteAddress;

@@ -39,6 +39,8 @@ export interface Beat {
   as?: [string | null, string | null];
   /** How the lead's and the co-star's bodies are doing: how threatened, and how stirred up. */
   body?: [{ threat: number; charge: number }, { threat: number; charge: number }];
+  /** The place in the town where it happens (town/places.ts), painted over the ground of its gate. */
+  place?: import('../town/places').Place;
   /** Set when the line came from something the swarm was taught. */
   learned?: boolean;
 }

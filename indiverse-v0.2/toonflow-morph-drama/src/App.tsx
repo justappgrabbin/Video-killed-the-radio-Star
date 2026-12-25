@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   Box,
   Clapperboard,
+  UsersRound,
   Compass,
   FolderKanban,
   Home,
@@ -39,14 +40,14 @@ import { WorkspaceView } from './components/WorkspaceView';
 import { MorphDramaView } from './components/MorphDramaView';
 import type { Drama } from './swarm/drama';
 
-type HomeSection = 'home' | 'projects' | 'assets' | 'explore' | 'trumanMap' | 'morph';
+type HomeSection = 'home' | 'projects' | 'assets' | 'explore' | 'trumanMap' | 'morph' | 'town';
 
 export default function App() {
   const [theme, setTheme] = useState<'light' | 'dark'>(() => loadTheme());
   const [projects, setProjects] = useState<ToonflowProject[]>(() => loadProjects());
   const [globalAssets, setGlobalAssets] = useState<AssetItem[]>(() => loadGlobalAssets());
   const [activeProjectId, setActiveProjectId] = useState<string | null>(null);
-  const [section, setSection] = useState<HomeSection>('home');
+  const [section, setSection] = useState<HomeSection>(() => (location.hash === '#town' ? 'town' : 'home'));
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const [isGeneratingProject, setIsGeneratingProject] = useState(false);
   const [generationError, setGenerationError] = useState<string | null>(null);
@@ -413,6 +414,7 @@ export default function App() {
   const navItems: Array<{ id: HomeSection; label: string; shortLabel: string; icon: typeof Home }> = [
     { id: 'home', label: 'Home', shortLabel: 'Home', icon: Home },
     { id: 'morph', label: 'Morph Drama', shortLabel: 'Morph', icon: Clapperboard },
+    { id: 'town', label: 'The Town', shortLabel: 'Town', icon: UsersRound },
     { id: 'projects', label: 'Projects', shortLabel: 'Projects', icon: FolderKanban },
     { id: 'assets', label: 'Asset Library', shortLabel: 'Assets', icon: Layers },
     { id: 'explore', label: 'Explore', shortLabel: 'Explore', icon: Compass },
@@ -541,6 +543,10 @@ export default function App() {
           <MorphDramaView assets={globalAssets} onSaveProject={handleSaveDrama} />
         )}
 
+        {section === 'town' && (
+          <MorphDramaView key="town" open="town" assets={globalAssets} onSaveProject={handleSaveDrama} />
+        )}
+
         {section === 'projects' && (
           <ProjectsView
             projects={projects}
@@ -607,7 +613,7 @@ export default function App() {
       {/* Mobile Fixed Bottom Thumb Navigation (< md) */}
       <nav
         aria-label="Mobile bottom navigation"
-        className="pb-safe fixed bottom-0 left-0 right-0 z-40 grid h-[60px] grid-cols-6 border-t border-slate-200/90 bg-white/95 backdrop-blur-md dark:border-slate-800/90 dark:bg-[#161922]/95 md:hidden"
+        className="pb-safe fixed bottom-0 left-0 right-0 z-40 grid h-[60px] grid-cols-7 border-t border-slate-200/90 bg-white/95 backdrop-blur-md dark:border-slate-800/90 dark:bg-[#161922]/95 md:hidden"
       >
         {navItems.map((item) => {
           const Icon = item.icon;

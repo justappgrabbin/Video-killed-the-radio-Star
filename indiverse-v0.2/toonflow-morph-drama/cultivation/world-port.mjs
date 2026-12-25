@@ -18,15 +18,16 @@ function taste(recipe, prior) {
 const fail = message => { throw new Error(message); };
 
 export class IndiverseWorldAdapter {
-  constructor({ organism, ops, world, recipes = [] }) {
+  constructor({ organism, ops, world, recipes = [], beside = null }) {
     if (!organism?.worldPort || !organism?.swarm || !organism?.physiology) fail('Existing Synthia world port is required');
     if (!ops?.learn || !ops?.verifyRecipe || !ops?.actions) fail('Existing INDIVERSE world operations are required');
     if (world?.version !== 1 || !validGate(world.actors?.lead?.gate) || !validGate(world.actors?.other?.gate) || !Array.isArray(world.rooms) || !Array.isArray(world.objects) || !Number.isInteger(world.turn)) fail('Invalid INDIVERSE world');
     this.organism = organism; this.ops = ops; this.world = clone(world);
     this.recipes = clone(recipes); this.listeners = new Set(); this.id = KIND;
+    this.beside = beside; // the town she may also live in (town-port.mjs), kept and never touched here
   }
   subscribe(listener) { this.listeners.add(listener); return () => this.listeners.delete(listener); }
-  snapshot() { return { kind: KIND, agentSlot: SLOT, world: clone(this.world), recipes: clone(this.recipes) }; }
+  snapshot() { return { kind: KIND, agentSlot: SLOT, world: clone(this.world), recipes: clone(this.recipes), ...(this.beside ? { beside: clone(this.beside) } : {}) }; }
   #observe(recipe) {
     const event = { id: recipe.id, type: 'indiverse.verified-action', source: KIND,
       gate: this.world.actors[recipe.action.actor].gate,
@@ -74,11 +75,12 @@ export class CultivationSession {
     if (consent !== true) fail('Explicit cultivation consent is required.');
     if (this.failed) fail('Session requires recovery after a persistence error.');
     if (this.adapter) return this.#state();
-    const saved = this.organism.worldPort.snapshot().externalSnapshot;
+    const last = this.organism.worldPort.snapshot().externalSnapshot, town = last?.kind === 'indiverse-town-v1' ? { ...last, beside: undefined } : last?.beside ?? null;
+    const saved = last?.kind === 'indiverse-town-v1' ? last.beside ?? null : last;
     const restored = saved?.kind === KIND ? saved : null;
     if (saved && !restored) fail('Another habitat already owns the saved world.');
     if (this.organism.worldPort.adapter) fail('Another habitat is already connected.');
-    this.adapter = new IndiverseWorldAdapter({ organism: this.organism, ops: this.ops, world: restored?.world ?? world, recipes: restored?.recipes ?? [] });
+    this.adapter = new IndiverseWorldAdapter({ organism: this.organism, ops: this.ops, world: restored?.world ?? world, recipes: restored?.recipes ?? [], beside: town });
     this.organism.worldPort.attach(this.adapter);
     try { await this.adapter.save(); } catch (err) { this.failed = true; throw err; }
     return this.#state();

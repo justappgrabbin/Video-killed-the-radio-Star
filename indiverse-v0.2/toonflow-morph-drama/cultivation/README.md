@@ -70,3 +70,7 @@ mapping, actual language acquisition and agent-driven decision-making are next.
 The user's Her APK needs its true source and state before it can be migrated.
 Use the existing donor language and capability architecture; never hide a fixed
 reply behind a character. No plugin/provider integrations have been added yet.
+
+## The town
+A whole cast she can live among, beside this two-room practice: see `../src/town/README.md`.
+`npm run dev` now opens her files exactly as written. Before, tsx sent one of them round in a circle and she could not wake there.

@@ -27,6 +27,9 @@ import { direct } from '../swarm/director';
 import { meet, rememberedFace, studyFace } from '../swarm/study';
 import { hairLessons, unlearnHair } from '../swarm/grow';
 import { forget as unshow, known as movesKnown, school, show as showMove } from '../swarm/taught';
+import { townDrama } from '../town/episode';
+import { TownPanel } from '../town/TownPanel';
+import { useTown } from '../town/useTown';
 import { InteractiveControls } from '../interactive/InteractiveControls';
 import { branchDrama } from '../interactive/branch';
 import { imageFor, type Prop } from '../interactive/prism';
@@ -38,6 +41,8 @@ import suMatte from '../assets/images/char_su_wan_1797875238416.matte.png';
 interface Props {
   assets: AssetItem[];
   onSaveProject: (drama: Drama, stills: string[], characters: string[]) => void;
+  /** Which story it opens on. */
+  open?: Kind;
 }
 
 const card = 'rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-[#161922]';
@@ -98,9 +103,10 @@ function FaceDots({ picture, onChange, label }: { picture: Picture; onChange: (a
 }
 
 const BUILDS: Array<[string, Build]> = [['Slim', { full: -1.8, curvy: 0 }], ['Curvy', { full: -0.2, curvy: 2.6 }], ['Straight', { full: -0.6, curvy: -2.2 }], ['Soft', { full: 1.3, curvy: 1.2 }], ['Big', { full: 2.7, curvy: 0 }]];
-type Kind = 'script' | 'iching' | 'novel' | 'episode' | 'reflection';
+type Kind = 'script' | 'iching' | 'novel' | 'episode' | 'reflection' | 'town';
 const KINDS: Array<[Kind, string, string]> = [
   ['novel', 'AutoNovel', 'Makes one up, or uses your idea'],
+  ['town', 'The town', 'A whole cast living, and you among them'],
   ['script', 'My script', 'You write it, they act it'],
   ['iching', 'I Ching', 'Straight from the book, line by line'],
   ['episode', 'Gate and line', 'Soap plots picked by the gate'],
@@ -119,7 +125,7 @@ function LineEditor({ text, changed, onSave, onReset }: { text: string; changed:
   );
 }
 
-export function MorphDramaView({ assets, onSaveProject }: Props) {
+export function MorphDramaView({ assets, onSaveProject, open: opening }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const stage = useRef<Stage | null>(null);
   const memory = useRef<SwarmMemory | null>(null);
@@ -137,7 +143,9 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
   const [lead, setLead] = useState(0);
   const [gate, setGate] = useState(sun.gate);
   const [line, setLine] = useState(sun.line);
-  const [kind, setKind] = useState<Kind>('novel');
+  const [kind, setKind] = useState<Kind>(opening ?? 'novel');
+  const town = useTown(kind === 'town'), inTown = kind === 'town';
+  const [going, setGoing] = useState(false); // the town goes on by itself
   const [flavor, setFlavor] = useState<Flavor>('drama');
   const [look, setLook] = useState<Look>('real');
   const [seed, setSeed] = useState(() => 1 + Math.floor(Math.random() * 99999));
@@ -201,13 +209,15 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
   const page = useMemo(() => readScript(script), [script]);
   // who plays each part: your choice, else the character with that name, else whoever is still free
   const roleOf = useMemo(() => { const used = new Set<string>(), out: Record<string, string> = {}, same = (a: string, b: string) => a.toLowerCase().replace(/[^a-z0-9]/g, '') === b.toLowerCase().replace(/[^a-z0-9]/g, ''); for (const r of page.roles) { const own = cast.find((c) => same(c.name, r)); if (own) { out[r] = own.name; used.add(own.name); } } for (const r of page.roles) if (!out[r]) { const c = cast.find((q) => !used.has(q.name)) ?? cast[0]; if (c) { out[r] = c.name; used.add(c.name); } } for (const r of page.roles) { const p = parts[r]; if (p && (cast.some((c) => c.name === p) || (p === '*you' && you) || (p === '*them' && them))) out[r] = p; } return out; }, [page, parts, cast, you, them]);
-  const here = kind === 'novel' ? `novel-${seed}` : `${kind}-${gate}-${line}`, storyKey = `${here}-${flavor}-${book.id}-${request}`;
+  // in the town everybody has a name and a face of their own
+  const dwellers = town.now?.dwellers, faceOf = useMemo<Record<string, string>>(() => (inTown ? Object.fromEntries((dwellers ?? []).map((d) => [d.name.trim(), d.face])) : roleOf), [inTown, dwellers, roleOf]);
+  const here = inTown ? `town-${town.now?.life.start.seed ?? 0}-${town.now?.town.turn ?? 0}` : kind === 'novel' ? `novel-${seed}` : `${kind}-${gate}-${line}`, storyKey = `${here}-${flavor}-${book.id}-${request}`;
   const baseDrama = useMemo<Drama>(() => {
     const last = before?.key === here ? before.text : undefined, names = { lead: leadName, other: otherName };
-    const d = kind === 'script' ? buildScript(page, mem.resonance(script)[0].gate, sun.line, flavor) : kind === 'novel' ? buildNovel({ seed, flavor, names, request, taste: mem, before: last }) : kind === 'iching' ? buildOracle(gate, line, book, flavor, last) : { ...(kind === 'episode' ? buildEpisode(gate, line, names, mem, last) : buildDrama(gate, line, mem)), flavor };
+    const d = inTown && town.steps.length ? townDrama(town.steps, { mine: (dwellers ?? []).filter((q) => q.by !== 'self').map((q) => q.id), flavor, title: town.title }) : kind === 'script' ? buildScript(page, mem.resonance(script)[0].gate, sun.line, flavor) : kind === 'novel' ? buildNovel({ seed, flavor, names, request, taste: mem, before: last }) : kind === 'iching' ? buildOracle(gate, line, book, flavor, last) : { ...(kind === 'episode' ? buildEpisode(gate, line, names, mem, last) : buildDrama(gate, line, mem)), flavor };
     const quiet = (b: { id: string }) => kind === 'script' && !page.lines[Number(b.id.slice(1))]?.how; // no direction given: the body decides
     return direct(act(feel({ ...d, beats: d.beats.map((b) => { const t = edits[`${storyKey}/${b.id}`]; return t === undefined ? b : { ...b, text: t, seconds: Math.max(b.act ? 3.6 : 2.6, Math.min(12, 1.6 + t.split(/\s+/).length * 0.37)) }; }) }, quiet), mind, { ...typeOf, '*0': typeOf['*lead'], '*1': typeOf['*other'] }));
-  }, [kind, seed, flavor, request, book, gate, line, leadName, otherName, mem, taught, before, here, storyKey, edits, page, script, sun.line, mind, typeOf]);
+  }, [kind, seed, flavor, request, book, gate, line, leadName, otherName, mem, taught, before, here, storyKey, edits, page, script, sun.line, mind, typeOf, inTown, town.steps, town.title, dwellers]);
   const [branch, setBranch] = useState<{base: Drama; drama: Drama; revision: number} | null>(null);
   const activeBranch = branch?.base === baseDrama ? branch : null;
   const drama = activeBranch?.drama ?? baseDrama;
@@ -261,14 +271,15 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
 
   useEffect(() => {
     const s = stage.current;
-    if (!s || !cast.length) return;
+    if (!s || !cast.length || (inTown && !town.steps.length)) return;
     const l = cast[lead] ?? cast[0];
     const other = themSelf ?? drawnOther ?? l;
     setPlaying(false); setEnded(false); setProgress(0); setRated(false); setWasGood(null);
     const shape = (who: string, name?: string): Build => BUILDS.find(([n]) => n === buildOf[who])?.[1] ?? CREW.find((q) => q.name === name)?.build ?? (name === 'Lin Shen' ? { full: -1, curvy: -2 } : name === 'Su Wan' ? { full: -1.5, curvy: 1.5 } : { full: -0.3, curvy: 0.6 });
     const extras: Record<string, Player> = {};
     if (kind === 'script') for (const role of page.roles) { const p = roleOf[role], drawn = cast.find((c) => c.name === p) ?? l; extras[role] = p === '*you' && you ? { character: { ...you, name: role, matte: matteFromEdges(you.canvas, you.anchors, true) }, you: null, amount: 1, photo: true, label: role, build: shape(role) } : p === '*them' && them ? { character: { ...them, name: role, matte: matteFromEdges(them.canvas, them.anchors, true) }, you: null, amount: 1, photo: true, label: role, build: shape(role) } : { character: drawn, you: null, amount: 0, photo: false, label: role, build: shape(role, drawn.name) }; }
-    const L = self ?? l, everybody = [...new Set<Picture>([...(kind === 'script' ? Object.values(extras).map((q) => q.character) : [L, other]), ...(self ? [] : you ? [you] : []), ...(themSelf ? [] : them ? [them] : [])])];
+    if (inTown) for (const d of dwellers ?? []) { const role = d.name.trim(), drawn = cast.find((c) => c.name === d.face) ?? l; if (drama.beats.some((b) => b.as?.includes(role))) extras[role] = d.face === '*you' && you ? { character: { ...you, name: role, matte: matteFromEdges(you.canvas, you.anchors, true) }, you: null, amount: 1, photo: true, label: role, build: shape(role) } : { character: drawn, you: null, amount: 0, photo: false, label: role, build: shape(role, drawn.name) }; }
+    const L = self ?? l, everybody = [...new Set<Picture>([...(kind === 'script' || inTown ? Object.values(extras).map((q) => q.character) : [L, other]), ...(self ? [] : you ? [you] : []), ...(themSelf ? [] : them ? [them] : [])])];
     const drawn = <T extends Picture>(q: T): T => ({ ...q, canvas: rememberedFace(q)?.canvas ?? q.canvas }), missing = everybody.filter((q) => !rememberedFace(q)); if (missing.length) { let live = true; void (async () => { for (const q of missing) { await studyFace(q); if (!live) return; } setFaces((n) => n + 1); })(); return () => { live = false; }; } // nobody goes on stage before the swarm has studied them
     for (const k in extras) extras[k] = { ...extras[k], character: drawn(extras[k].character) };
     const wait = window.setTimeout(() => { s.load(drama, { extras, bodies, builds: [shape('*lead', self ? undefined : l.name), shape('*other', themSelf ? undefined : other.name)], you: self ? null : you && drawn(you), lead: drawn(L), other: drawn(other), them: themSelf ? null : them && drawn(them), amount, photos: [!!you, !!them], labels: [youName.trim() || 'You', otherName || 'Co-star'], look }); setLoads((n) => n + 1); }, 120);
@@ -278,10 +289,10 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
   // voices: a line at a time, in the order they are said
   const voiceFor = useCallback((who: string): VoiceName => {
     if (voiceOf[who]) return voiceOf[who]; if (who === 'Narrator') return 'Hugo';
-    const crew = CREW.find((p) => p.name === (roleOf[who] ?? (who === '*lead' ? cast[lead]?.name : drawnOther?.name))); if (crew) return crew.voice;
+    const crew = CREW.find((p) => p.name === (faceOf[who] ?? (who === '*lead' ? cast[lead]?.name : drawnOther?.name))); if (crew) return crew.voice;
     if (who === '*lead') return 'Jasper'; if (who === '*other') return 'Luna'; return VOICES[Math.max(0, page.roles.indexOf(who)) % VOICES.length];
-  }, [voiceOf, roleOf, cast, lead, drawnOther, page]);
-  const speakers: Array<[string, string]> = kind === 'script' ? [...page.roles.map((r): [string, string] => [r, r]), ...(page.lines.some((l) => isNarrator(l.who)) ? [['Narrator', 'Narrator'] as [string, string]] : [])] : [['*lead', leadName || 'You'], ['*other', otherName || 'Co-star'], ['Narrator', 'Narrator']];
+  }, [voiceOf, faceOf, cast, lead, drawnOther, page]);
+  const speakers: Array<[string, string]> = inTown ? [...(dwellers ?? []).map((d): [string, string] => [d.name.trim(), d.name.trim()]), ['Narrator', 'Narrator']] : kind === 'script' ? [...page.roles.map((r): [string, string] => [r, r]), ...(page.lines.some((l) => isNarrator(l.who)) ? [['Narrator', 'Narrator'] as [string, string]] : [])] : [['*lead', leadName || 'You'], ['*other', otherName || 'Co-star'], ['Narrator', 'Narrator']];
   const open = voices.state === 'open' || voices.state === 'opening', canSay = open || voices.server;
   useEffect(() => {
     const s = stage.current; if (!s || !loads) return; let live = true;
@@ -355,6 +366,7 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
   };
   const surprise = () => { setNote(''); setBefore(null); if (kind === 'novel') { setRequest(''); setSeed(1 + Math.floor(Math.random() * 99999)); } else { setGate(1 + Math.floor(Math.random() * 64)); setLine(1 + Math.floor(Math.random() * 6)); } };
   const nextEpisode = () => {
+    if (inTown) { void town.next(); return; }
     const text = drama.hook ?? drama.beats.find((b) => b.id === 'twist')?.text ?? '';
     if (kind === 'novel') { setBefore({ key: `novel-${seed + 1}`, text }); setRequest(''); setSeed(seed + 1); } else { setBefore({ key: `${kind}-${drama.result}-${line}`, text }); setGate(drama.result); }
   };
@@ -386,9 +398,14 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
       const a = document.createElement('a'); a.href = film.url; a.download = film.name; a.click();
     } catch { setNote('The video was not saved. Try again.'); }
   };
-  const saveProject = () => { const s = stage.current; if (!s) return; s.pause(); onSaveProject(drama, drama.beats.map((_, i) => s.still(i)), kind === 'script' ? page.roles : [leadName || 'You', otherName || 'Co-star']); };
+  const saveProject = () => { const s = stage.current; if (!s) return; s.pause(); onSaveProject(drama, drama.beats.map((_, i) => s.still(i)), inTown ? (dwellers ?? []).map((d) => d.name.trim()) : kind === 'script' ? page.roles : [leadName || 'You', otherName || 'Co-star']); };
   const keepShow = async () => { if (!film) return; const n = shows.filter((f) => f.title === drama.title).length + 1; try { await keepFilm({ id: `${Date.now()}`, title: drama.title, label: `Episode ${n}`, blob: film.blob, at: Date.now() }); setShows(await keptFilms()); setKept(true); } catch { setNote('This browser would not keep it. Save the video instead.'); } };
 
+  // going on by itself: when an episode ends the town lives its next part, and plays it
+  const goOn = useRef(false);
+  useEffect(() => { if (!inTown || !going || !ended || recording || town.busy) return; const t = window.setTimeout(() => { goOn.current = true; void town.next(); }, 900); return () => window.clearTimeout(t); }, [inTown, going, ended, recording, town.busy]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!goOn.current || !loads) return; goOn.current = false; const s = stage.current; if (going && s) { s.play(); setPlaying(true); } }, [loads]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (inTown && town.note && going) setGoing(false); }, [inTown, town.note, going]);
   const drag = useRef<{ x: number; y: number } | null>(null);
   const endDrag = useCallback(() => { drag.current = null; stage.current?.release(); }, []);
   const now = drama.beats[beat] ?? drama.beats[0];
@@ -440,7 +457,7 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
         </div>
         <p className="text-center text-sm text-slate-500 dark:text-slate-400" aria-live="polite">{now.label}{now.move ? ` · ${now.move.word ? nameOf(now.move.word) : MOVES[now.move.type].says}` : ''}{now.learned ? ' · learned from you' : ''}</p>
         {now.move?.word && !playing ? <p className="text-center text-sm text-slate-500 dark:text-slate-400" data-testid="word">{piecesOf(now.move.word).join(' + ')}</p> : null}
-        {kind !== 'script' && now.text && now.speaker !== 'title' && !playing && !recording && <LineEditor key={`${storyKey}/${now.id}/${now.text}`} text={now.text} changed={edits[`${storyKey}/${now.id}`] !== undefined} onSave={(t) => rewrite(now.id, t)} onReset={() => rewrite(now.id, null)} />}
+        {kind !== 'script' && !inTown && now.text && now.speaker !== 'title' && !playing && !recording && <LineEditor key={`${storyKey}/${now.id}/${now.text}`} text={now.text} changed={edits[`${storyKey}/${now.id}`] !== undefined} onSave={(t) => rewrite(now.id, t)} onReset={() => rewrite(now.id, null)} />}
         <div className="mt-2 flex flex-wrap justify-center gap-2">
           <button type="button" className={primary} onClick={togglePlay} disabled={!cast.length || !!recording}>{playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}{playing ? 'Pause' : progress > 0.99 ? 'Replay' : 'Play'}</button>
           <button type="button" className={button} onClick={() => setVoice((v) => !v)} aria-pressed={voice}>{voice ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}Sound</button>
@@ -458,8 +475,11 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
       </section>
 
       <div className="min-w-0 space-y-4">
+        {inTown && <TownPanel town={town} cast={cast.map((c) => c.name)} hasPhoto={!!you} going={going} onGoing={(v) => { setGoing(v); if (v && !playing) togglePlay(); }} />}
+        <div className="space-y-4" hidden={inTown}>
         <ExperienceControls drama={baseDrama} seed={seed} request={request} names={{lead:leadName,other:otherName}} types={{lead:typeOf['*lead'],other:typeOf['*other']}} disabled={!loads || !cast.length || !!recording || kind !== 'novel'} onBranch={intervene} onVisual={visual=>setProps(old=>[...old.filter(p=>!p.id.startsWith('world-')), ...visual])} onSkin={(slot,skin)=>stage.current?.setSkin(slot,skin)} onReplay={()=>{const s=stage.current;if(!s)return;s.jump(0);s.replaceFuture(baseDrama);setBranch(null);setEnded(false);}}/>
         <InteractiveControls disabled={!loads || !cast.length || !!recording || kind !== 'novel'} assetDisabled={!loads || !!recording} context={now.text} onBranch={intervene} props={props} onProps={setProps} revision={activeBranch?.revision ?? 0}/>
+        </div>
         <section className={card}>
           <h2 className="font-display text-lg font-semibold">The story</h2>
           <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label="Where the story comes from">
@@ -502,7 +522,7 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
               </div>
               <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{request ? `On stage: ${request}` : 'On stage: one AutoNovel made up.'}{mem.tales().length ? ` It knows ${mem.tales().length} ${mem.tales().length === 1 ? 'story' : 'stories'} from you and can bring them back.` : ''}</p>
             </div>
-          ) : (
+          ) : inTown ? <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">Everything on stage happened in the town. The flavor only changes how it is shown.</p> : (
             <>
             <div className="mt-3 flex gap-2">
               <select aria-label="Gate" className={field} value={gate} onChange={(e) => setGate(Number(e.target.value))}>
@@ -617,7 +637,7 @@ export function MorphDramaView({ assets, onSaveProject }: Props) {
 
         <section className={card}>
           <h2 className="font-display text-lg font-semibold">Who you become</h2>
-          <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+          <div className="relative mt-3 flex gap-2 overflow-x-auto pb-1">
             {you && <button type="button" aria-pressed={!!self} onClick={() => setAsSelf(true)} className={`w-24 shrink-0 overflow-hidden rounded-xl border-2 text-left ${self ? 'border-blue-600' : 'border-transparent'}`}><CastThumb character={{ ...you, name: 'You', matte: new Uint8Array() }} /><span className="block truncate px-1.5 py-1 text-sm">As yourself</span></button>}
             {cast.map((c, i) => (
               <button key={`${c.name}-${i}`} type="button" aria-pressed={i === lead && !self} onClick={() => { setLead(i); setAsSelf(false); }} className={`w-24 shrink-0 overflow-hidden rounded-xl border-2 text-left ${i === lead && !self ? 'border-blue-600' : 'border-transparent'}`}>

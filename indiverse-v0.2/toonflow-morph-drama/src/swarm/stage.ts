@@ -21,6 +21,7 @@ import { MOVES } from './mind';
 import { dotOf, grow } from './grow';
 import { has } from './verb';
 import { drawProps, type SceneProp } from '../interactive/prism';
+import { paintPlace, type Place } from '../town/places';
 import { Body, clothAt, faceOf, type Build } from './body';
 
 interface State5D { code: number; vector: Record<string, number>; setCode(c: number, s?: string): void; measure(s: unknown, t: number): void }
@@ -143,9 +144,9 @@ export class Stage {
     for (let k = 0; k < count; k++) { const j = Math.floor((k * m) / count) * 2, x = list[j], y = list[j + 1]; put(from + k, x, y, (y | 0) * W + (x | 0)); }
     return step;
   }
-  private scene(t: Target, gate: number, dim: number): void {
+  private scene(t: Target, gate: number, dim: number, place?: Place): void {
     const { W, H, B } = this, over = 1.38, w = Math.round(W * 1.02), h = Math.round(H * 1.02);
-    const c = makeCanvas(w, h), g = ctxOf(c); paintScene(g, w, h, gate); drawProps(g, w, h, this.sceneProps);
+    const c = makeCanvas(w, h), g = ctxOf(c); paintScene(g, w, h, gate); if (place) paintPlace(g, w, h, place); drawProps(g, w, h, this.sceneProps);
     const d = g.getImageData(0, 0, w, h).data, learned = this.memory.paletteFor(gate);
     if (learned) { // a picture it was shown: the scene takes on those colours
       const own = tones(d, w, h, HORIZON), cut = h * HORIZON;
@@ -264,7 +265,7 @@ export class Stage {
         for (let i = 0; i < B; i++) { const x = ((i % cols) + 0.5) * (W / cols), y = Math.min(H - 1, (Math.floor(i / cols) + 0.5) * (H / rows)), j = ((y | 0) * W + (x | 0)) * 4; t.x[i] = (x - W / 2) * 1.12; t.y[i] = (y - H / 2) * 1.12; t.z[i] = -W * 0.2; for (let k = 0; k < 3; k++) t.c[i * 3 + k] = seen[j + k]; }
       } else { this.scene(t, gate, 1); this.person(t, frameCharacter(c.lead, null, 0, this.W, this.H, 'medium'), 0, 1, c.lead); }
     } else {
-      this.scene(t, gate, b.figure === 'glyph' ? 0.42 : b.shot === 'close' ? 0.8 : 0.94);
+      this.scene(t, gate, b.figure === 'glyph' ? 0.42 : b.shot === 'close' ? 0.8 : 0.94, b.place);
       if (b.figure === 'glyph') this.glyph(t, gate);
       else if (this.whole3(b)) { const w = this.whole3(b) as 'two' | 'full' | 'knees'; if (w === 'two') [0, 1].forEach((k) => this.bodied(t, k, 2, this.player(b, k), w)); else this.bodied(t, 0, 1, this.player(b, b.figure === 'you' ? 0 : 1), w); }
       else if (b.figure === 'two') (b.as ? [{ x: 0.23, rise: 0.56 }, { x: 0.8, rise: 0.6 }] : [{ x: 0.27, rise: 0.585 }, { x: 0.74, rise: 0.57 }]).forEach((at, k) => { const p = this.player(b, k); this.person(t, frameCharacter(p.character, p.you, p.amount, this.W, this.H, 'wide', at), k, 2, p.you ? undefined : p.character); });
